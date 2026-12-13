@@ -78,12 +78,13 @@ CREATE OR REPLACE PACKAGE BODY pkg_truck_rental AS
     -- RECORD (ejercicio RECORD_VARRAY, bloque 1) + cursor explicito
     -- -----------------------------------------------------------------
     PROCEDURE sp_reporte_demanda IS
+        -- Ojo: los campos no pueden llamarse igual que la tabla de su %TYPE (PLS-00320)
         TYPE t_camion IS RECORD (
-            patente    camion.nro_patente%TYPE,
-            marca      marca.nombre_marca%TYPE,
-            tipo       tipo_camion.nombre_tipo_camion%TYPE,
-            valor_dia  camion.valor_arriendo_dia%TYPE,
-            total      NUMBER
+            patente       camion.nro_patente%TYPE,
+            nombre_marca  marca.nombre_marca%TYPE,
+            nombre_tipo   tipo_camion.nombre_tipo_camion%TYPE,
+            valor_dia     camion.valor_arriendo_dia%TYPE,
+            total         NUMBER
         );
         v_camion t_camion;
 
@@ -102,7 +103,7 @@ CREATE OR REPLACE PACKAGE BODY pkg_truck_rental AS
             FETCH cur_flota INTO v_camion;
             EXIT WHEN cur_flota%NOTFOUND;
             INSERT INTO demanda_camion
-            VALUES (v_camion.patente, v_camion.marca, v_camion.tipo, v_camion.valor_dia,
+            VALUES (v_camion.patente, v_camion.nombre_marca, v_camion.nombre_tipo, v_camion.valor_dia,
                     v_camion.total, fn_clasificar_demanda(v_camion.total), SYSDATE);
         END LOOP;
         CLOSE cur_flota;
