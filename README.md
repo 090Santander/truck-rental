@@ -168,7 +168,7 @@ xdg-open target/site/jacoco/index.html
 | Archivo | Contenido |
 |---|---|
 | `docs/Informe_EP3_TRUCK_RENTAL.docx` | Informe del EP3 |
-| `docs/TRUCK_RENTAL_EP3_Presentacion.pptx` | Presentación con notas del orador |
+| `docs/TRUCK_RENTAL_EFT_Presentacion.pptx` | Presentación con notas del orador |
 | `postman/` | Colección de Postman y archivo `.http` |
 
 ## Equipo
