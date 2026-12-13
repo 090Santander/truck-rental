@@ -37,6 +37,9 @@ public class Camion {
     @Field("empleado_responsable")
     private Responsable empleadoResponsable;
 
+    /** Ruta de la imagen del camión (opcional; si falta, la web usa una por tipo). */
+    private String imagen;
+
     @Data
     @Builder
     @NoArgsConstructor

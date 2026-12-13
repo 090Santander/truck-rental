@@ -19,6 +19,28 @@ services:
       retries: 10
       interval: 10s
 
+  oracle-truckrental:
+    image: gvenzl/oracle-free:23-slim
+    container_name: oracle-truckrental
+    restart: always
+    environment:
+      ORACLE_PASSWORD: oracle123
+      APP_USER: truck
+      APP_USER_PASSWORD: truck123
+    ports:
+      - "1521:1521"
+    volumes:
+      - ./docker/oracle/init:/container-entrypoint-initdb.d
+      - oracle-data:/opt/oracle/oradata
+    networks:
+      - microservices
+    healthcheck:
+      test: ["CMD", "healthcheck.sh"]
+      interval: 15s
+      timeout: 10s
+      retries: 40
+      start_period: 60s
+
   eurekaserver:
     build:
       context: ./eurekaserver
@@ -78,6 +100,28 @@ services:
       retries: 10
       interval: 10s
 
+  reportes:
+    build:
+      context: ./reportes
+    image: truckrental-reportes:1.0
+    container_name: reportes
+    environment:
+      SPRING_PROFILES_ACTIVE: docker
+    depends_on:
+      oracle-truckrental:
+        condition: service_healthy
+      eurekaserver:
+        condition: service_healthy
+    ports:
+      - "8084:8084"
+    networks:
+      - microservices
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8084/actuator/health"]
+      timeout: 10s
+      retries: 10
+      interval: 10s
+
   apigateway:
     build:
       context: ./apigateway
@@ -119,3 +163,4 @@ networks:
 
 volumes:
   mongo-data:
+  oracle-data:

@@ -23,6 +23,9 @@ management:
         include: "health,info"
 
 eureka:
+  instance:
+    # En Docker el nombre de host del contenedor no siempre se resuelve: se registra la IP
+    prefer-ip-address: true
   client:
     service-url:
       defaultZone: http://eurekaserver:8761/eureka/

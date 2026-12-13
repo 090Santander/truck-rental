@@ -71,6 +71,7 @@ public class CamionService {
                 .valorArriendoDia(c.getValorArriendoDia())
                 .valorGarantiaDia(c.getValorGarantiaDia())
                 .empleadoResponsable(c.getEmpleadoResponsable())
+                .imagen(c.getImagen())
                 .build();
     }
 

@@ -13,12 +13,26 @@ spring:
               uri: lb://CLIENTES
               predicates:
                 - Path=/api/clientes/**
+            - id: auth-service
+              uri: lb://CLIENTES
+              predicates:
+                - Path=/api/auth/**
+            - id: dashboard-service
+              uri: lb://CLIENTES
+              predicates:
+                - Path=/api/dashboard/**
+            - id: reportes-service
+              uri: lb://REPORTES
+              predicates:
+                - Path=/api/oracle/**
             - id: camiones-service
               uri: lb://CAMIONES
               predicates:
                 - Path=/api/camiones/**
 
 eureka:
+  instance:
+    prefer-ip-address: true
   client:
     service-url:
       defaultZone: http://eurekaserver:8761/eureka/

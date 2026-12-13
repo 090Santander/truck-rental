@@ -52,6 +52,12 @@
 			<artifactId>spring-boot-starter-data-mongodb</artifactId>
 		</dependency>
 
+		<!-- SECURITY -->
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-security</artifactId>
+		</dependency>
+
 		<!-- EUREKA -->
 		<dependency>
 			<groupId>org.springframework.cloud</groupId>
@@ -83,6 +89,11 @@
 			<artifactId>spring-boot-starter-webmvc-test</artifactId>
 			<scope>test</scope>
 		</dependency>
+		<dependency>
+			<groupId>org.springframework.security</groupId>
+			<artifactId>spring-security-test</artifactId>
+			<scope>test</scope>
+		</dependency>
 	</dependencies>
 
 	<build>
@@ -95,6 +106,7 @@
 					<excludes>
 						<exclude>cl/duoc/camiones/exception/GlobalExceptionHandler*</exclude>
 						<exclude>cl/duoc/camiones/*Application*</exclude>
+						<exclude>cl/duoc/camiones/config/*</exclude>
 					</excludes>
 				</configuration>
 				<executions>

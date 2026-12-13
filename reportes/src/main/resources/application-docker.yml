@@ -1,0 +1,35 @@
+spring:
+  application:
+    name: reportes
+
+  datasource:
+    url: ${ORACLE_URL:jdbc:oracle:thin:@//oracle-truckrental:1521/FREEPDB1}
+    username: ${ORACLE_USER:truck}
+    password: ${ORACLE_PASSWORD:truck123}
+    driver-class-name: oracle.jdbc.OracleDriver
+
+server:
+  port: 8084
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "health,info"
+
+eureka:
+  instance:
+    prefer-ip-address: true
+  client:
+    service-url:
+      defaultZone: http://eurekaserver:8761/eureka/
+    register-with-eureka: true
+    fetch-registry: true
+
+logging:
+  level:
+    cl.duoc.reportes: INFO

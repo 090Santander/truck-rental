@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: test.reportes
+
+  datasource:
+    url: jdbc:oracle:thin:@//localhost:1521/FREEPDB1
+    username: ${ORACLE_USER:truck}
+    password: ${ORACLE_PASSWORD:truck123}
+    driver-class-name: oracle.jdbc.OracleDriver
+
+server:
+  port: 0
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "health,info"
+
+eureka:
+  client:
+    enabled: false
+    register-with-eureka: false
+    fetch-registry: false
+
+logging:
+  level:
+    cl.duoc.reportes: INFO

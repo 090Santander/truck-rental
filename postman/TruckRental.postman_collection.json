@@ -11,26 +11,79 @@
   ],
   "item": [
     {
-      "name": "Camiones",
+      "name": "Login",
       "item": [
         {
-          "name": "1. Catálogo completo (más barato primero)",
+          "name": "1. Login: valida credenciales y devuelve roles",
           "request": {
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "{{baseUrl}}/camiones",
+              "raw": "{{baseUrl}}/auth/me",
               "host": [
                 "{{baseUrl}}"
               ],
               "path": [
-                "camiones"
+                "auth",
+                "me"
+              ]
+            },
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "username",
+                  "value": "admin",
+                  "type": "string"
+                },
+                {
+                  "key": "password",
+                  "value": "admin123",
+                  "type": "string"
+                }
               ]
             }
           }
         },
         {
-          "name": "2. Frigoríficos, más caro primero (R1 del informe)",
+          "name": "2. Error esperado: credenciales incorrectas -> 401",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/auth/me",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "me"
+              ]
+            },
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "username",
+                  "value": "admin",
+                  "type": "string"
+                },
+                {
+                  "key": "password",
+                  "value": "malaclave",
+                  "type": "string"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Camiones (MongoDB)",
+      "item": [
+        {
+          "name": "3. Catálogo (todos los roles)",
           "request": {
             "method": "GET",
             "header": [],
@@ -52,11 +105,26 @@
                   "value": "precio_desc"
                 }
               ]
+            },
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "username",
+                  "value": "cliente",
+                  "type": "string"
+                },
+                {
+                  "key": "password",
+                  "value": "cliente123",
+                  "type": "string"
+                }
+              ]
             }
           }
         },
         {
-          "name": "3. Un camión por patente",
+          "name": "4. Un camión por patente",
           "request": {
             "method": "GET",
             "header": [],
@@ -69,22 +137,20 @@
                 "camiones",
                 "AA1001"
               ]
-            }
-          }
-        },
-        {
-          "name": "4. Tipos y marcas para los filtros",
-          "request": {
-            "method": "GET",
-            "header": [],
-            "url": {
-              "raw": "{{baseUrl}}/camiones/tipos",
-              "host": [
-                "{{baseUrl}}"
-              ],
-              "path": [
-                "camiones",
-                "tipos"
+            },
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "username",
+                  "value": "cliente",
+                  "type": "string"
+                },
+                {
+                  "key": "password",
+                  "value": "cliente123",
+                  "type": "string"
+                }
               ]
             }
           }
@@ -92,10 +158,10 @@
       ]
     },
     {
-      "name": "Clientes",
+      "name": "Clientes (MongoDB)",
       "item": [
         {
-          "name": "5. Listar clientes",
+          "name": "5. Error esperado: el rol CLIENTE no puede ver clientes -> 403",
           "request": {
             "method": "GET",
             "header": [],
@@ -107,16 +173,31 @@
               "path": [
                 "clientes"
               ]
+            },
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "username",
+                  "value": "cliente",
+                  "type": "string"
+                },
+                {
+                  "key": "password",
+                  "value": "cliente123",
+                  "type": "string"
+                }
+              ]
             }
           }
         },
         {
-          "name": "6. Filtrar clientes Platinum de La Reina",
+          "name": "6. Listar clientes (ADMIN o EMPLEADO)",
           "request": {
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "{{baseUrl}}/clientes?categoria=PLATINUM&comuna=La Reina",
+              "raw": "{{baseUrl}}/clientes?categoria=PLATINUM",
               "host": [
                 "{{baseUrl}}"
               ],
@@ -127,17 +208,28 @@
                 {
                   "key": "categoria",
                   "value": "PLATINUM"
+                }
+              ]
+            },
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "username",
+                  "value": "empleado",
+                  "type": "string"
                 },
                 {
-                  "key": "comuna",
-                  "value": "La Reina"
+                  "key": "password",
+                  "value": "empleado123",
+                  "type": "string"
                 }
               ]
             }
           }
         },
         {
-          "name": "7. CREATE cliente (C1 del informe) -> 201",
+          "name": "7. CREATE cliente -> 201",
           "request": {
             "method": "POST",
             "header": [
@@ -155,6 +247,21 @@
                 "clientes"
               ]
             },
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "username",
+                  "value": "empleado",
+                  "type": "string"
+                },
+                {
+                  "key": "password",
+                  "value": "empleado123",
+                  "type": "string"
+                }
+              ]
+            },
             "body": {
               "mode": "raw",
               "raw": "{\n  \"id\": 20111222,\n  \"dv\": \"3\",\n  \"nombre\": { \"primer\": \"JUAN\", \"apPaterno\": \"PEREZ\", \"apMaterno\": \"SOTO\" },\n  \"direccion\": \"AV. PAJARITOS 1234\",\n  \"comuna\": \"Maipú\",\n  \"telefonos\": { \"celular\": 987654321 },\n  \"renta\": 500000,\n  \"fechaNacimiento\": \"1995-05-10\",\n  \"categoria\": \"BRONCE\",\n  \"estadoCivil\": \"SOLTERO\"\n}",
@@ -167,24 +274,7 @@
           }
         },
         {
-          "name": "8. READ cliente creado",
-          "request": {
-            "method": "GET",
-            "header": [],
-            "url": {
-              "raw": "{{baseUrl}}/clientes/20111222",
-              "host": [
-                "{{baseUrl}}"
-              ],
-              "path": [
-                "clientes",
-                "20111222"
-              ]
-            }
-          }
-        },
-        {
-          "name": "9. UPDATE cliente -> 200",
+          "name": "8. UPDATE cliente -> 200",
           "request": {
             "method": "PUT",
             "header": [
@@ -203,9 +293,24 @@
                 "20111222"
               ]
             },
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "username",
+                  "value": "empleado",
+                  "type": "string"
+                },
+                {
+                  "key": "password",
+                  "value": "empleado123",
+                  "type": "string"
+                }
+              ]
+            },
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"dv\": \"3\",\n  \"nombre\": { \"primer\": \"JUAN\", \"apPaterno\": \"PEREZ\", \"apMaterno\": \"SOTO\" },\n  \"direccion\": \"AV. PAJARITOS 1234\",\n  \"comuna\": \"Maipú\",\n  \"telefonos\": { \"celular\": 987654321 },\n  \"renta\": 650000,\n  \"fechaNacimiento\": \"1995-05-10\",\n  \"categoria\": \"GOLD\",\n  \"estadoCivil\": \"CASADO\"\n}",
+              "raw": "{\n  \"dv\": \"3\",\n  \"nombre\": { \"primer\": \"JUAN\", \"apPaterno\": \"PEREZ\", \"apMaterno\": \"SOTO\" },\n  \"comuna\": \"Maipú\",\n  \"renta\": 650000,\n  \"categoria\": \"GOLD\",\n  \"estadoCivil\": \"CASADO\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -215,7 +320,7 @@
           }
         },
         {
-          "name": "10. DELETE cliente -> 204",
+          "name": "9. Error esperado: EMPLEADO no puede eliminar -> 403",
           "request": {
             "method": "DELETE",
             "header": [],
@@ -228,11 +333,58 @@
                 "clientes",
                 "20111222"
               ]
+            },
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "username",
+                  "value": "empleado",
+                  "type": "string"
+                },
+                {
+                  "key": "password",
+                  "value": "empleado123",
+                  "type": "string"
+                }
+              ]
             }
           }
         },
         {
-          "name": "11. Error esperado: borrar cliente con arriendos -> 409",
+          "name": "10. DELETE cliente (ADMIN) -> 204",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/clientes/20111222",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "clientes",
+                "20111222"
+              ]
+            },
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "username",
+                  "value": "admin",
+                  "type": "string"
+                },
+                {
+                  "key": "password",
+                  "value": "admin123",
+                  "type": "string"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "11. Error esperado: cliente con arriendos -> 409",
           "request": {
             "method": "DELETE",
             "header": [],
@@ -244,6 +396,21 @@
               "path": [
                 "clientes",
                 "10639521"
+              ]
+            },
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "username",
+                  "value": "admin",
+                  "type": "string"
+                },
+                {
+                  "key": "password",
+                  "value": "admin123",
+                  "type": "string"
+                }
               ]
             }
           }
@@ -267,6 +434,21 @@
                 "clientes"
               ]
             },
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "username",
+                  "value": "admin",
+                  "type": "string"
+                },
+                {
+                  "key": "password",
+                  "value": "admin123",
+                  "type": "string"
+                }
+              ]
+            },
             "body": {
               "mode": "raw",
               "raw": "{ \"id\": 1, \"nombre\": { \"primer\": \"\" } }",
@@ -275,6 +457,404 @@
                   "language": "json"
                 }
               }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Dashboards",
+      "item": [
+        {
+          "name": "13. Dashboard ADMIN",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/dashboard/admin",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "dashboard",
+                "admin"
+              ]
+            },
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "username",
+                  "value": "admin",
+                  "type": "string"
+                },
+                {
+                  "key": "password",
+                  "value": "admin123",
+                  "type": "string"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "14. Dashboard EMPLEADO",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/dashboard/empleado",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "dashboard",
+                "empleado"
+              ]
+            },
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "username",
+                  "value": "empleado",
+                  "type": "string"
+                },
+                {
+                  "key": "password",
+                  "value": "empleado123",
+                  "type": "string"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "15. Error esperado: EMPLEADO no puede ver el dashboard ADMIN -> 403",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/dashboard/admin",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "dashboard",
+                "admin"
+              ]
+            },
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "username",
+                  "value": "empleado",
+                  "type": "string"
+                },
+                {
+                  "key": "password",
+                  "value": "empleado123",
+                  "type": "string"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Oracle PL/SQL",
+      "item": [
+        {
+          "name": "16. Oracle: demanda (sp_reporte_demanda + fn_clasificar_demanda)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/oracle/demanda",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "oracle",
+                "demanda"
+              ]
+            },
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "username",
+                  "value": "empleado",
+                  "type": "string"
+                },
+                {
+                  "key": "password",
+                  "value": "empleado123",
+                  "type": "string"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "17. Oracle: resumen por categoría (cursores anidados)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/oracle/categorias",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "oracle",
+                "categorias"
+              ]
+            },
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "username",
+                  "value": "empleado",
+                  "type": "string"
+                },
+                {
+                  "key": "password",
+                  "value": "empleado123",
+                  "type": "string"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "18. Oracle: clientes bajo el promedio (sp_clientes_menos_promedio)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/oracle/clientes-menos-promedio",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "oracle",
+                "clientes-menos-promedio"
+              ]
+            },
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "username",
+                  "value": "admin",
+                  "type": "string"
+                },
+                {
+                  "key": "password",
+                  "value": "admin123",
+                  "type": "string"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "19. Oracle: valor de un camión (fn_valor_camion)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/oracle/camiones/AA1001/valor",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "oracle",
+                "camiones",
+                "AA1001",
+                "valor"
+              ]
+            },
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "username",
+                  "value": "admin",
+                  "type": "string"
+                },
+                {
+                  "key": "password",
+                  "value": "admin123",
+                  "type": "string"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "20. Error esperado: patente inexistente, NO_DATA_FOUND -> 404",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/oracle/camiones/ZZ9999/valor",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "oracle",
+                "camiones",
+                "ZZ9999",
+                "valor"
+              ]
+            },
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "username",
+                  "value": "admin",
+                  "type": "string"
+                },
+                {
+                  "key": "password",
+                  "value": "admin123",
+                  "type": "string"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "21. Oracle: actualizar tarifa (sp_actualizar_tarifa + triggers) -> 200",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/oracle/camiones/AA1001/tarifa",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "oracle",
+                "camiones",
+                "AA1001",
+                "tarifa"
+              ]
+            },
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "username",
+                  "value": "admin",
+                  "type": "string"
+                },
+                {
+                  "key": "password",
+                  "value": "admin123",
+                  "type": "string"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{ \"valor\": 25000 }",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "22. Error esperado: excepción ex_tarifa_invalida, ORA-20002 -> 400",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/oracle/camiones/AA1001/tarifa",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "oracle",
+                "camiones",
+                "AA1001",
+                "tarifa"
+              ]
+            },
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "username",
+                  "value": "admin",
+                  "type": "string"
+                },
+                {
+                  "key": "password",
+                  "value": "admin123",
+                  "type": "string"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{ \"valor\": -5000 }",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "23. Oracle: auditoría generada por trg_auditoria_tarifa",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/oracle/auditoria",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "oracle",
+                "auditoria"
+              ]
+            },
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "username",
+                  "value": "admin",
+                  "type": "string"
+                },
+                {
+                  "key": "password",
+                  "value": "admin123",
+                  "type": "string"
+                }
+              ]
             }
           }
         }
@@ -333,6 +913,25 @@
                 "localhost"
               ],
               "port": "8083",
+              "path": [
+                "actuator",
+                "health"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Health Reportes",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8084/actuator/health",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8084",
               "path": [
                 "actuator",
                 "health"

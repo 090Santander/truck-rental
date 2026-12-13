@@ -1,26 +1,37 @@
 ### Truck Rental API (por API Gateway :8081) — extensión REST Client de VS Code
+### Usuarios: admin/admin123 · empleado/empleado123 · cliente/cliente123
 @base = http://localhost:8081/api
+@admin = Basic admin admin123
+@empleado = Basic empleado empleado123
+@cliente = Basic cliente cliente123
 
-### 1. Catálogo completo (más barato primero)
-GET {{base}}/camiones
+### 1. Login: valida credenciales y devuelve roles
+GET {{base}}/auth/me
+Authorization: {{admin}}
 
-### 2. Frigoríficos, más caro primero (R1 del informe)
+### 2. Error esperado: credenciales incorrectas -> 401
+GET {{base}}/auth/me
+Authorization: Basic admin malaclave
+
+### 3. Catálogo (todos los roles)
 GET {{base}}/camiones?tipo=Frigorífico&orden=precio_desc
+Authorization: {{cliente}}
 
-### 3. Un camión por patente
+### 4. Un camión por patente
 GET {{base}}/camiones/AA1001
+Authorization: {{cliente}}
 
-### 4. Tipos y marcas para los filtros
-GET {{base}}/camiones/tipos
-
-### 5. Listar clientes
+### 5. Error esperado: el rol CLIENTE no puede ver clientes -> 403
 GET {{base}}/clientes
+Authorization: {{cliente}}
 
-### 6. Filtrar clientes Platinum de La Reina
-GET {{base}}/clientes?categoria=PLATINUM&comuna=La Reina
+### 6. Listar clientes (ADMIN o EMPLEADO)
+GET {{base}}/clientes?categoria=PLATINUM
+Authorization: {{empleado}}
 
-### 7. CREATE cliente (C1 del informe) -> 201
+### 7. CREATE cliente -> 201
 POST {{base}}/clientes
+Authorization: {{empleado}}
 Content-Type: application/json
 
 {
@@ -36,33 +47,85 @@ Content-Type: application/json
   "estadoCivil": "SOLTERO"
 }
 
-### 8. READ cliente creado
-GET {{base}}/clientes/20111222
-
-### 9. UPDATE cliente -> 200
+### 8. UPDATE cliente -> 200
 PUT {{base}}/clientes/20111222
+Authorization: {{empleado}}
 Content-Type: application/json
 
 {
   "dv": "3",
   "nombre": { "primer": "JUAN", "apPaterno": "PEREZ", "apMaterno": "SOTO" },
-  "direccion": "AV. PAJARITOS 1234",
   "comuna": "Maipú",
-  "telefonos": { "celular": 987654321 },
   "renta": 650000,
-  "fechaNacimiento": "1995-05-10",
   "categoria": "GOLD",
   "estadoCivil": "CASADO"
 }
 
-### 10. DELETE cliente -> 204
+### 9. Error esperado: EMPLEADO no puede eliminar -> 403
 DELETE {{base}}/clientes/20111222
+Authorization: {{empleado}}
 
-### 11. Error esperado: borrar cliente con arriendos -> 409
+### 10. DELETE cliente (ADMIN) -> 204
+DELETE {{base}}/clientes/20111222
+Authorization: {{admin}}
+
+### 11. Error esperado: cliente con arriendos -> 409
 DELETE {{base}}/clientes/10639521
+Authorization: {{admin}}
 
 ### 12. Error esperado: datos inválidos -> 400
 POST {{base}}/clientes
+Authorization: {{admin}}
 Content-Type: application/json
 
 { "id": 1, "nombre": { "primer": "" } }
+
+### 13. Dashboard ADMIN
+GET {{base}}/dashboard/admin
+Authorization: {{admin}}
+
+### 14. Dashboard EMPLEADO
+GET {{base}}/dashboard/empleado
+Authorization: {{empleado}}
+
+### 15. Error esperado: EMPLEADO no puede ver el dashboard ADMIN -> 403
+GET {{base}}/dashboard/admin
+Authorization: {{empleado}}
+
+### 16. Oracle: demanda (sp_reporte_demanda + fn_clasificar_demanda)
+GET {{base}}/oracle/demanda
+Authorization: {{empleado}}
+
+### 17. Oracle: resumen por categoría (cursores anidados)
+GET {{base}}/oracle/categorias
+Authorization: {{empleado}}
+
+### 18. Oracle: clientes bajo el promedio (sp_clientes_menos_promedio)
+GET {{base}}/oracle/clientes-menos-promedio
+Authorization: {{admin}}
+
+### 19. Oracle: valor de un camión (fn_valor_camion)
+GET {{base}}/oracle/camiones/AA1001/valor
+Authorization: {{admin}}
+
+### 20. Error esperado: patente inexistente, NO_DATA_FOUND -> 404
+GET {{base}}/oracle/camiones/ZZ9999/valor
+Authorization: {{admin}}
+
+### 21. Oracle: actualizar tarifa (sp_actualizar_tarifa + triggers) -> 200
+PUT {{base}}/oracle/camiones/AA1001/tarifa
+Authorization: {{admin}}
+Content-Type: application/json
+
+{ "valor": 25000 }
+
+### 22. Error esperado: excepción ex_tarifa_invalida, ORA-20002 -> 400
+PUT {{base}}/oracle/camiones/AA1001/tarifa
+Authorization: {{admin}}
+Content-Type: application/json
+
+{ "valor": -5000 }
+
+### 23. Oracle: auditoría generada por trg_auditoria_tarifa
+GET {{base}}/oracle/auditoria
+Authorization: {{admin}}

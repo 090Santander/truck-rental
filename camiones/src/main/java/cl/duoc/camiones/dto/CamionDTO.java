@@ -27,4 +27,6 @@ public class CamionDTO {
     private Double valorArriendoDia;
     private Double valorGarantiaDia;
     private Camion.Responsable empleadoResponsable;
+    @Schema(example = "/img/camiones/trailer.png")
+    private String imagen;
 }

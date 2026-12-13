@@ -9,7 +9,6 @@ const vacio = {
   categoria: "BRONCE", estadoCivil: "SOLTERO",
 };
 
-// Convierte el documento de la API a campos planos del formulario y viceversa
 const aForm = (c) => ({
   ...vacio,
   id: c.id, dv: c.dv || "",
@@ -22,14 +21,12 @@ const aForm = (c) => ({
 });
 
 const num = (v) => (v === "" || v == null ? undefined : Number(v));
+const up = (v) => (v ? v.toUpperCase() : undefined);
 
 const aDocumento = (f) => ({
   id: num(f.id),
-  dv: f.dv || undefined,
-  nombre: {
-    primer: f.primer.toUpperCase(), segundo: f.segundo ? f.segundo.toUpperCase() : undefined,
-    apPaterno: f.apPaterno.toUpperCase(), apMaterno: f.apMaterno ? f.apMaterno.toUpperCase() : undefined,
-  },
+  dv: f.dv ? f.dv.toUpperCase() : undefined,
+  nombre: { primer: up(f.primer), segundo: up(f.segundo), apPaterno: up(f.apPaterno), apMaterno: up(f.apMaterno) },
   direccion: f.direccion || undefined,
   comuna: f.comuna,
   telefonos: f.celular ? { celular: num(f.celular) } : undefined,
@@ -44,62 +41,54 @@ export default function ClienteForm({ cliente, onGuardar, onCancelar }) {
   const [f, setF] = useState(editando ? aForm(cliente) : vacio);
   const [error, setError] = useState("");
   const [guardando, setGuardando] = useState(false);
-
   const set = (k) => (e) => setF({ ...f, [k]: e.target.value });
 
   const enviar = async (e) => {
     e.preventDefault();
-    setGuardando(true);
-    setError("");
-    try {
-      await onGuardar(aDocumento(f));
-    } catch (err) {
-      setError(err.message);
-    } finally {
-      setGuardando(false);
-    }
+    setGuardando(true); setError("");
+    try { await onGuardar(aDocumento(f)); }
+    catch (err) { setError(err.message); }
+    finally { setGuardando(false); }
   };
 
   return (
-    <div className="modal-bg" onClick={onCancelar}>
-      <form className="modal" onSubmit={enviar} onClick={(e) => e.stopPropagation()}>
-        <h2>{editando ? "Editar cliente" : "Nuevo cliente"}</h2>
-        {error && <div className="alert error">{error}</div>}
+    <form onSubmit={enviar}>
+      {error && <p className="mb-4 rounded-xl bg-red-500/10 px-4 py-2.5 text-sm text-red-300">{error}</p>}
+      <div className="grid grid-cols-4 gap-3">
+        <Campo label="RUN (sin DV)" span={2}><input type="number" value={f.id} onChange={set("id")} required disabled={editando} className={INPUT} /></Campo>
+        <Campo label="DV"><input value={f.dv} onChange={set("dv")} maxLength={1} className={INPUT} /></Campo>
+        <Campo label="Categoría">
+          <select value={f.categoria} onChange={set("categoria")} className={INPUT}>{CATEGORIAS.map((c) => <option key={c}>{c}</option>)}</select>
+        </Campo>
+        <Campo label="Primer nombre" span={2}><input value={f.primer} onChange={set("primer")} required className={INPUT} /></Campo>
+        <Campo label="Segundo nombre" span={2}><input value={f.segundo} onChange={set("segundo")} className={INPUT} /></Campo>
+        <Campo label="Apellido paterno" span={2}><input value={f.apPaterno} onChange={set("apPaterno")} required className={INPUT} /></Campo>
+        <Campo label="Apellido materno" span={2}><input value={f.apMaterno} onChange={set("apMaterno")} className={INPUT} /></Campo>
+        <Campo label="Dirección" span={2}><input value={f.direccion} onChange={set("direccion")} className={INPUT} /></Campo>
+        <Campo label="Comuna" span={2}><input value={f.comuna} onChange={set("comuna")} required className={INPUT} /></Campo>
+        <Campo label="Celular" span={2}><input type="number" value={f.celular} onChange={set("celular")} className={INPUT} /></Campo>
+        <Campo label="Renta" span={2}><input type="number" value={f.renta} onChange={set("renta")} className={INPUT} /></Campo>
+        <Campo label="Fecha de nacimiento" span={2}><input type="date" value={f.fechaNacimiento} onChange={set("fechaNacimiento")} className={`${INPUT} [color-scheme:dark]`} /></Campo>
+        <Campo label="Estado civil" span={2}>
+          <select value={f.estadoCivil} onChange={set("estadoCivil")} className={INPUT}>{ESTADOS.map((s) => <option key={s}>{s}</option>)}</select>
+        </Campo>
+      </div>
+      <div className="mt-6 flex justify-end gap-3">
+        <button type="button" onClick={onCancelar} className="rounded-xl border border-white/10 px-5 py-2.5 text-sm text-mist/75 transition hover:text-white">Cancelar</button>
+        <button disabled={guardando} className="rounded-xl bg-gradient-to-r from-leaf to-mint px-6 py-2.5 text-sm font-semibold text-navy glow-leaf disabled:opacity-60">
+          {guardando ? "Guardando…" : editando ? "Guardar cambios" : "Registrar cliente"}
+        </button>
+      </div>
+    </form>
+  );
+}
 
-        <div className="form-grid">
-          <label className="span2">RUN (sin DV)
-            <input type="number" value={f.id} onChange={set("id")} required disabled={editando} />
-          </label>
-          <label className="span1">DV<input value={f.dv} onChange={set("dv")} maxLength={1} /></label>
-          <label className="span1">Categoría
-            <select value={f.categoria} onChange={set("categoria")}>
-              {CATEGORIAS.map((c) => <option key={c}>{c}</option>)}
-            </select>
-          </label>
+const INPUT = "w-full rounded-xl border border-white/10 bg-white/[0.04] px-3 py-2.5 text-sm text-white transition focus:border-leaf/60 focus:bg-leaf/5 focus:outline-none disabled:opacity-50";
 
-          <label>Primer nombre<input value={f.primer} onChange={set("primer")} required /></label>
-          <label>Segundo nombre<input value={f.segundo} onChange={set("segundo")} /></label>
-          <label>Apellido paterno<input value={f.apPaterno} onChange={set("apPaterno")} required /></label>
-          <label>Apellido materno<input value={f.apMaterno} onChange={set("apMaterno")} /></label>
-
-          <label className="span2">Dirección<input value={f.direccion} onChange={set("direccion")} /></label>
-          <label className="span2">Comuna<input value={f.comuna} onChange={set("comuna")} required /></label>
-
-          <label>Celular<input type="number" value={f.celular} onChange={set("celular")} /></label>
-          <label>Renta<input type="number" value={f.renta} onChange={set("renta")} /></label>
-          <label>Nacimiento<input type="date" value={f.fechaNacimiento} onChange={set("fechaNacimiento")} /></label>
-          <label>Estado civil
-            <select value={f.estadoCivil} onChange={set("estadoCivil")}>
-              {ESTADOS.map((s) => <option key={s}>{s}</option>)}
-            </select>
-          </label>
-        </div>
-
-        <div className="actions">
-          <button type="button" className="btn ghost" onClick={onCancelar}>Cancelar</button>
-          <button className="btn" disabled={guardando}>{guardando ? "Guardando…" : "Guardar"}</button>
-        </div>
-      </form>
-    </div>
+function Campo({ label, span = 1, children }) {
+  return (
+    <label className={`flex flex-col gap-1.5 text-xs text-mist/55 ${span === 2 ? "col-span-4 sm:col-span-2" : "col-span-2 sm:col-span-1"}`}>
+      {label}{children}
+    </label>
   );
 }

@@ -21,7 +21,7 @@ jobs:
 
     strategy:
       matrix:
-        servicio: [eurekaserver, apigateway, clientes, camiones, frontend]
+        servicio: [eurekaserver, apigateway, clientes, camiones, reportes, frontend]
 
     steps:
       - name: Checkout repository
