@@ -1,0 +1,365 @@
+{
+  "info": {
+    "name": "Truck Rental API (Gateway)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8081/api"
+    }
+  ],
+  "item": [
+    {
+      "name": "Camiones",
+      "item": [
+        {
+          "name": "1. Catálogo completo (más barato primero)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/camiones",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "camiones"
+              ]
+            }
+          }
+        },
+        {
+          "name": "2. Frigoríficos, más caro primero (R1 del informe)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/camiones?tipo=Frigorífico&orden=precio_desc",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "camiones"
+              ],
+              "query": [
+                {
+                  "key": "tipo",
+                  "value": "Frigorífico"
+                },
+                {
+                  "key": "orden",
+                  "value": "precio_desc"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "3. Un camión por patente",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/camiones/AA1001",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "camiones",
+                "AA1001"
+              ]
+            }
+          }
+        },
+        {
+          "name": "4. Tipos y marcas para los filtros",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/camiones/tipos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "camiones",
+                "tipos"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Clientes",
+      "item": [
+        {
+          "name": "5. Listar clientes",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/clientes",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "clientes"
+              ]
+            }
+          }
+        },
+        {
+          "name": "6. Filtrar clientes Platinum de La Reina",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/clientes?categoria=PLATINUM&comuna=La Reina",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "clientes"
+              ],
+              "query": [
+                {
+                  "key": "categoria",
+                  "value": "PLATINUM"
+                },
+                {
+                  "key": "comuna",
+                  "value": "La Reina"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "7. CREATE cliente (C1 del informe) -> 201",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/clientes",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "clientes"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id\": 20111222,\n  \"dv\": \"3\",\n  \"nombre\": { \"primer\": \"JUAN\", \"apPaterno\": \"PEREZ\", \"apMaterno\": \"SOTO\" },\n  \"direccion\": \"AV. PAJARITOS 1234\",\n  \"comuna\": \"Maipú\",\n  \"telefonos\": { \"celular\": 987654321 },\n  \"renta\": 500000,\n  \"fechaNacimiento\": \"1995-05-10\",\n  \"categoria\": \"BRONCE\",\n  \"estadoCivil\": \"SOLTERO\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "8. READ cliente creado",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/clientes/20111222",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "clientes",
+                "20111222"
+              ]
+            }
+          }
+        },
+        {
+          "name": "9. UPDATE cliente -> 200",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/clientes/20111222",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "clientes",
+                "20111222"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"dv\": \"3\",\n  \"nombre\": { \"primer\": \"JUAN\", \"apPaterno\": \"PEREZ\", \"apMaterno\": \"SOTO\" },\n  \"direccion\": \"AV. PAJARITOS 1234\",\n  \"comuna\": \"Maipú\",\n  \"telefonos\": { \"celular\": 987654321 },\n  \"renta\": 650000,\n  \"fechaNacimiento\": \"1995-05-10\",\n  \"categoria\": \"GOLD\",\n  \"estadoCivil\": \"CASADO\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "10. DELETE cliente -> 204",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/clientes/20111222",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "clientes",
+                "20111222"
+              ]
+            }
+          }
+        },
+        {
+          "name": "11. Error esperado: borrar cliente con arriendos -> 409",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/clientes/10639521",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "clientes",
+                "10639521"
+              ]
+            }
+          }
+        },
+        {
+          "name": "12. Error esperado: datos inválidos -> 400",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/clientes",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "clientes"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{ \"id\": 1, \"nombre\": { \"primer\": \"\" } }",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Health checks",
+      "item": [
+        {
+          "name": "Health Gateway",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8081/actuator/health",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "actuator",
+                "health"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Health Clientes",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8082/actuator/health",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8082",
+              "path": [
+                "actuator",
+                "health"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Health Camiones",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8083/actuator/health",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8083",
+              "path": [
+                "actuator",
+                "health"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Health Eureka",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8761/actuator/health",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8761",
+              "path": [
+                "actuator",
+                "health"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+services:
+
+  mongo-truckrental:
+    image: mongo:7
+    container_name: mongo-truckrental
+    restart: always
+    environment:
+      MONGO_INITDB_DATABASE: truck_rental
+    ports:
+      - "27017:27017"
+    volumes:
+      - ./docker/mongo/init:/docker-entrypoint-initdb.d
+      - mongo-data:/data/db
+    networks:
+      - microservices
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping')"]
+      timeout: 10s
+      retries: 10
+      interval: 10s
+
+  eurekaserver:
+    build:
+      context: ./eurekaserver
+    image: truckrental-eurekaserver:1.0
+    container_name: eurekaserver
+    ports:
+      - "8761:8761"
+    networks:
+      - microservices
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8761/actuator/health"]
+      timeout: 10s
+      retries: 10
+      interval: 10s
+
+  clientes:
+    build:
+      context: ./clientes
+    image: truckrental-clientes:1.0
+    container_name: clientes
+    environment:
+      SPRING_PROFILES_ACTIVE: docker
+    depends_on:
+      mongo-truckrental:
+        condition: service_healthy
+      eurekaserver:
+        condition: service_healthy
+    ports:
+      - "8082:8082"
+    networks:
+      - microservices
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8082/actuator/health"]
+      timeout: 10s
+      retries: 10
+      interval: 10s
+
+  camiones:
+    build:
+      context: ./camiones
+    image: truckrental-camiones:1.0
+    container_name: camiones
+    environment:
+      SPRING_PROFILES_ACTIVE: docker
+    depends_on:
+      mongo-truckrental:
+        condition: service_healthy
+      eurekaserver:
+        condition: service_healthy
+    ports:
+      - "8083:8083"
+    networks:
+      - microservices
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8083/actuator/health"]
+      timeout: 10s
+      retries: 10
+      interval: 10s
+
+  apigateway:
+    build:
+      context: ./apigateway
+    image: truckrental-apigateway:1.0
+    container_name: apigateway
+    environment:
+      SPRING_PROFILES_ACTIVE: docker
+    depends_on:
+      clientes:
+        condition: service_healthy
+      camiones:
+        condition: service_healthy
+    ports:
+      - "8081:8081"
+    networks:
+      - microservices
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8081/actuator/health"]
+      timeout: 10s
+      retries: 10
+      interval: 10s
+
+  frontend:
+    build:
+      context: ./frontend
+    image: truckrental-frontend:1.0
+    container_name: frontend
+    depends_on:
+      apigateway:
+        condition: service_healthy
+    ports:
+      - "3000:80"
+    networks:
+      - microservices
+
+networks:
+  microservices:
+    driver: bridge
+
+volumes:
+  mongo-data:

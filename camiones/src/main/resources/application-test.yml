@@ -1,0 +1,33 @@
+spring:
+  application:
+    name: test.camiones
+
+  # Spring Boot 4 usa spring.mongodb.*; se deja también spring.data.mongodb.* por compatibilidad
+  mongodb:
+    uri: mongodb://localhost:27017/test_truck_rental
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/test_truck_rental
+
+server:
+  port: 0
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "health,info"
+
+eureka:
+  client:
+    enabled: false
+    register-with-eureka: false
+    fetch-registry: false
+
+logging:
+  level:
+    cl.duoc.camiones: INFO

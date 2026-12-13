@@ -1,0 +1,68 @@
+### Truck Rental API (por API Gateway :8081) — extensión REST Client de VS Code
+@base = http://localhost:8081/api
+
+### 1. Catálogo completo (más barato primero)
+GET {{base}}/camiones
+
+### 2. Frigoríficos, más caro primero (R1 del informe)
+GET {{base}}/camiones?tipo=Frigorífico&orden=precio_desc
+
+### 3. Un camión por patente
+GET {{base}}/camiones/AA1001
+
+### 4. Tipos y marcas para los filtros
+GET {{base}}/camiones/tipos
+
+### 5. Listar clientes
+GET {{base}}/clientes
+
+### 6. Filtrar clientes Platinum de La Reina
+GET {{base}}/clientes?categoria=PLATINUM&comuna=La Reina
+
+### 7. CREATE cliente (C1 del informe) -> 201
+POST {{base}}/clientes
+Content-Type: application/json
+
+{
+  "id": 20111222,
+  "dv": "3",
+  "nombre": { "primer": "JUAN", "apPaterno": "PEREZ", "apMaterno": "SOTO" },
+  "direccion": "AV. PAJARITOS 1234",
+  "comuna": "Maipú",
+  "telefonos": { "celular": 987654321 },
+  "renta": 500000,
+  "fechaNacimiento": "1995-05-10",
+  "categoria": "BRONCE",
+  "estadoCivil": "SOLTERO"
+}
+
+### 8. READ cliente creado
+GET {{base}}/clientes/20111222
+
+### 9. UPDATE cliente -> 200
+PUT {{base}}/clientes/20111222
+Content-Type: application/json
+
+{
+  "dv": "3",
+  "nombre": { "primer": "JUAN", "apPaterno": "PEREZ", "apMaterno": "SOTO" },
+  "direccion": "AV. PAJARITOS 1234",
+  "comuna": "Maipú",
+  "telefonos": { "celular": 987654321 },
+  "renta": 650000,
+  "fechaNacimiento": "1995-05-10",
+  "categoria": "GOLD",
+  "estadoCivil": "CASADO"
+}
+
+### 10. DELETE cliente -> 204
+DELETE {{base}}/clientes/20111222
+
+### 11. Error esperado: borrar cliente con arriendos -> 409
+DELETE {{base}}/clientes/10639521
+
+### 12. Error esperado: datos inválidos -> 400
+POST {{base}}/clientes
+Content-Type: application/json
+
+{ "id": 1, "nombre": { "primer": "" } }

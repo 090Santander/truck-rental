@@ -1,0 +1,34 @@
+spring:
+  application:
+    name: clientes
+
+  # Spring Boot 4 usa spring.mongodb.*; se deja también spring.data.mongodb.* por compatibilidad
+  mongodb:
+    uri: ${MONGODB_URI}
+  data:
+    mongodb:
+      uri: ${MONGODB_URI}
+
+server:
+  port: ${PORT:8082}
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "health,info"
+
+eureka:
+  client:
+    service-url:
+      defaultZone: ${EUREKA_CLIENT_SERVICEURL_DEFAULTZONE}
+    register-with-eureka: true
+    fetch-registry: true
+
+logging:
+  level:
+    cl.duoc.clientes: INFO

@@ -1,0 +1,32 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      server:
+        webmvc:
+          routes:
+            - id: clientes-service
+              uri: lb://CLIENTES
+              predicates:
+                - Path=/api/clientes/**
+            - id: camiones-service
+              uri: lb://CAMIONES
+              predicates:
+                - Path=/api/camiones/**
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://eurekaserver:8761/eureka/
+    register-with-eureka: true
+    fetch-registry: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "health,info,gateway"
