@@ -27,7 +27,7 @@ public class GlobalExceptionHandler {
 
         HttpStatus status = switch (codigo) {
             case OracleErrors.NO_EXISTE -> HttpStatus.NOT_FOUND;
-            case OracleErrors.TARIFA_INVALIDA -> HttpStatus.BAD_REQUEST;
+            case OracleErrors.TARIFA_INVALIDA, OracleErrors.FUERA_DE_RANGO -> HttpStatus.BAD_REQUEST;
             case OracleErrors.SIN_DATOS -> HttpStatus.CONFLICT;
             default -> HttpStatus.INTERNAL_SERVER_ERROR;
         };

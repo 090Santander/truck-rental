@@ -7,7 +7,8 @@ public final class OracleErrors {
 
     public static final int NO_EXISTE = 20001;        // fn_valor_camion / sp_actualizar_tarifa
     public static final int TARIFA_INVALIDA = 20002;  // ex_tarifa_invalida / trg_valida_tarifa
-    public static final int SIN_DATOS = 20003;        // sp_clientes_menos_promedio
+    public static final int SIN_DATOS = 20003;        // ex_sin_arriendos en sp_clientes_menos_promedio
+    public static final int FUERA_DE_RANGO = 20004;   // ORA-01438 / VALUE_ERROR en sp_actualizar_tarifa
 
     private OracleErrors() {
     }

@@ -1,0 +1,783 @@
+[
+  {
+    "_id": 11745244,
+    "dv": "3",
+    "nombre": {
+      "primer": "KARINA",
+      "segundo": "SOFIA",
+      "ap_paterno": "VENEGAS",
+      "ap_materno": "SOTO"
+    },
+    "sexo": "F",
+    "direccion": "ARICA 3850",
+    "comuna": "Ñuñoa",
+    "telefonos": {
+      "celular": 52794874,
+      "fijo": 27790734
+    },
+    "fecha_nacimiento": {
+      "$date": "1970-08-23T00:00:00Z"
+    },
+    "fecha_contrato": {
+      "$date": "1993-08-14T00:00:00Z"
+    },
+    "sueldo_base": 1439042,
+    "salud": {
+      "tipo": "Isapre",
+      "pct_sueldo": 8.3
+    },
+    "estado_civil": "SOLTERO",
+    "categoria": "Encargado Arriendo",
+    "bonificaciones_mensuales": []
+  },
+  {
+    "_id": 13948399,
+    "dv": "5",
+    "nombre": {
+      "primer": "CATALINA",
+      "ap_paterno": "RAMIREZ",
+      "ap_materno": "VERGARA"
+    },
+    "sexo": "F",
+    "direccion": "MANUEL MONTT 7686",
+    "comuna": "Ñuñoa",
+    "telefonos": {
+      "celular": 51382615,
+      "fijo": 23756362
+    },
+    "fecha_nacimiento": {
+      "$date": "1985-10-04T00:00:00Z"
+    },
+    "fecha_contrato": {
+      "$date": "1996-01-02T00:00:00Z"
+    },
+    "sueldo_base": 683442,
+    "salud": {
+      "tipo": "Isapre",
+      "pct_sueldo": 8.3
+    },
+    "estado_civil": "SOLTERA",
+    "categoria": "Encargado Arriendo",
+    "bonificaciones_mensuales": [
+      {
+        "anno_mes": 202602,
+        "total_arriendos": 2,
+        "bonificacion": 28780
+      },
+      {
+        "anno_mes": 202610,
+        "total_arriendos": 4,
+        "bonificacion": 57560
+      }
+    ]
+  },
+  {
+    "_id": 9183417,
+    "dv": "0",
+    "nombre": {
+      "primer": "FERNANDA",
+      "segundo": "DANIELA",
+      "ap_paterno": "GONZALEZ",
+      "ap_materno": "VEGA"
+    },
+    "sexo": "F",
+    "direccion": "GRECIA 6953",
+    "comuna": "Puente Alto",
+    "telefonos": {
+      "celular": 86094345,
+      "fijo": 26263927
+    },
+    "fecha_nacimiento": {
+      "$date": "1966-01-13T00:00:00Z"
+    },
+    "fecha_contrato": {
+      "$date": "2004-06-25T00:00:00Z"
+    },
+    "sueldo_base": 889151,
+    "salud": {
+      "tipo": "Fonasa",
+      "pct_sueldo": 7
+    },
+    "estado_civil": "SOLTERA",
+    "categoria": "Encargado Arriendo",
+    "bonificaciones_mensuales": []
+  },
+  {
+    "_id": 16292849,
+    "dv": "K",
+    "nombre": {
+      "primer": "LUIS",
+      "segundo": "GONZALO",
+      "ap_paterno": "VEGA",
+      "ap_materno": "SOTO"
+    },
+    "sexo": "M",
+    "direccion": "TOBALABA 3329",
+    "comuna": "La Reina",
+    "telefonos": {
+      "celular": 86115277
+    },
+    "fecha_nacimiento": {
+      "$date": "1992-01-09T00:00:00Z"
+    },
+    "fecha_contrato": {
+      "$date": "2009-07-22T00:00:00Z"
+    },
+    "sueldo_base": 1599634,
+    "salud": {
+      "tipo": "Fonasa",
+      "pct_sueldo": 7
+    },
+    "estado_civil": "VIUDO",
+    "categoria": "Encargado Arriendo",
+    "bonificaciones_mensuales": [
+      {
+        "anno_mes": 202605,
+        "total_arriendos": 9,
+        "bonificacion": 129510
+      },
+      {
+        "anno_mes": 202606,
+        "total_arriendos": 7,
+        "bonificacion": 100730
+      },
+      {
+        "anno_mes": 202609,
+        "total_arriendos": 9,
+        "bonificacion": 129510
+      }
+    ]
+  },
+  {
+    "_id": 9256727,
+    "dv": "3",
+    "nombre": {
+      "primer": "PAULA",
+      "segundo": "ISIDORA",
+      "ap_paterno": "FERNANDEZ",
+      "ap_materno": "TORO"
+    },
+    "sexo": "F",
+    "direccion": "IRARRAZAVAL 7652",
+    "comuna": "La Florida",
+    "telefonos": {
+      "celular": 94896891,
+      "fijo": 24412412
+    },
+    "fecha_nacimiento": {
+      "$date": "1970-03-06T00:00:00Z"
+    },
+    "fecha_contrato": {
+      "$date": "2001-06-04T00:00:00Z"
+    },
+    "sueldo_base": 1331170,
+    "salud": {
+      "tipo": "Fonasa",
+      "pct_sueldo": 7
+    },
+    "estado_civil": "VIUDA",
+    "categoria": "Encargado Arriendo",
+    "bonificaciones_mensuales": [
+      {
+        "anno_mes": 202601,
+        "total_arriendos": 8,
+        "bonificacion": 115120
+      },
+      {
+        "anno_mes": 202602,
+        "total_arriendos": 3,
+        "bonificacion": 43170
+      },
+      {
+        "anno_mes": 202610,
+        "total_arriendos": 8,
+        "bonificacion": 115120
+      }
+    ]
+  },
+  {
+    "_id": 16482958,
+    "dv": "8",
+    "nombre": {
+      "primer": "LUIS",
+      "ap_paterno": "VEGA",
+      "ap_materno": "MARTINEZ"
+    },
+    "sexo": "M",
+    "direccion": "GRECIA 1703",
+    "comuna": "Independencia",
+    "telefonos": {
+      "celular": 99519192,
+      "fijo": 22081548
+    },
+    "fecha_nacimiento": {
+      "$date": "1984-07-24T00:00:00Z"
+    },
+    "fecha_contrato": {
+      "$date": "2020-02-14T00:00:00Z"
+    },
+    "sueldo_base": 675976,
+    "salud": {
+      "tipo": "Isapre",
+      "pct_sueldo": 8.3
+    },
+    "estado_civil": "CASADO",
+    "categoria": "Encargado Arriendo",
+    "bonificaciones_mensuales": []
+  },
+  {
+    "_id": 8273316,
+    "dv": "7",
+    "nombre": {
+      "primer": "SANDRA",
+      "segundo": "FERNANDA",
+      "ap_paterno": "FIGUEROA",
+      "ap_materno": "SEPULVEDA"
+    },
+    "sexo": "F",
+    "direccion": "GRECIA 4842",
+    "comuna": "Quilicura",
+    "telefonos": {
+      "celular": 74185914,
+      "fijo": 22364888
+    },
+    "fecha_nacimiento": {
+      "$date": "1985-09-17T00:00:00Z"
+    },
+    "fecha_contrato": {
+      "$date": "2011-07-20T00:00:00Z"
+    },
+    "sueldo_base": 706117,
+    "salud": {
+      "tipo": "Fonasa",
+      "pct_sueldo": 7
+    },
+    "estado_civil": "DIVORCIADA",
+    "categoria": "Encargado Arriendo",
+    "bonificaciones_mensuales": [
+      {
+        "anno_mes": 202604,
+        "total_arriendos": 3,
+        "bonificacion": 43170
+      },
+      {
+        "anno_mes": 202605,
+        "total_arriendos": 3,
+        "bonificacion": 43170
+      }
+    ]
+  },
+  {
+    "_id": 18100482,
+    "dv": "7",
+    "nombre": {
+      "primer": "PATRICIA",
+      "segundo": "VALENTINA",
+      "ap_paterno": "GUTIERREZ",
+      "ap_materno": "ARAYA"
+    },
+    "sexo": "F",
+    "direccion": "LAS PARCELAS 5561",
+    "comuna": "La Reina",
+    "telefonos": {
+      "celular": 65602497,
+      "fijo": 25641226
+    },
+    "fecha_nacimiento": {
+      "$date": "1971-03-26T00:00:00Z"
+    },
+    "fecha_contrato": {
+      "$date": "2015-09-28T00:00:00Z"
+    },
+    "sueldo_base": 567685,
+    "salud": {
+      "tipo": "Fonasa",
+      "pct_sueldo": 7
+    },
+    "estado_civil": "SOLTERA",
+    "categoria": "Encargado Arriendo",
+    "bonificaciones_mensuales": [
+      {
+        "anno_mes": 202602,
+        "total_arriendos": 7,
+        "bonificacion": 100730
+      },
+      {
+        "anno_mes": 202605,
+        "total_arriendos": 5,
+        "bonificacion": 71950
+      },
+      {
+        "anno_mes": 202607,
+        "total_arriendos": 9,
+        "bonificacion": 129510
+      }
+    ]
+  },
+  {
+    "_id": 8092110,
+    "dv": "1",
+    "nombre": {
+      "primer": "CARLOS",
+      "segundo": "GONZALO",
+      "ap_paterno": "GONZALEZ",
+      "ap_materno": "SANCHEZ"
+    },
+    "sexo": "M",
+    "direccion": "LOS LEONES 5796",
+    "comuna": "Vitacura",
+    "telefonos": {
+      "celular": 61859432,
+      "fijo": 27066166
+    },
+    "fecha_nacimiento": {
+      "$date": "1973-05-17T00:00:00Z"
+    },
+    "fecha_contrato": {
+      "$date": "2019-02-03T00:00:00Z"
+    },
+    "sueldo_base": 642064,
+    "salud": {
+      "tipo": "Fonasa",
+      "pct_sueldo": 7
+    },
+    "estado_civil": "DIVORCIADO",
+    "categoria": "Administrativo"
+  },
+  {
+    "_id": 15831506,
+    "dv": "8",
+    "nombre": {
+      "primer": "SEBASTIAN",
+      "segundo": "VICENTE",
+      "ap_paterno": "GOMEZ",
+      "ap_materno": "GONZALEZ"
+    },
+    "sexo": "M",
+    "direccion": "AV. OSSA 9399",
+    "comuna": "Ñuñoa",
+    "telefonos": {
+      "celular": 56952487,
+      "fijo": 23248153
+    },
+    "fecha_nacimiento": {
+      "$date": "1976-10-16T00:00:00Z"
+    },
+    "fecha_contrato": {
+      "$date": "2012-11-26T00:00:00Z"
+    },
+    "sueldo_base": 636718,
+    "salud": {
+      "tipo": "Fonasa",
+      "pct_sueldo": 7
+    },
+    "estado_civil": "DIVORCIADO",
+    "categoria": "Administrativo"
+  },
+  {
+    "_id": 9449553,
+    "dv": "9",
+    "nombre": {
+      "primer": "CARLOS",
+      "segundo": "MATIAS",
+      "ap_paterno": "GOMEZ",
+      "ap_materno": "RAMIREZ"
+    },
+    "sexo": "M",
+    "direccion": "LOS LEONES 7207",
+    "comuna": "La Florida",
+    "telefonos": {
+      "celular": 57175579
+    },
+    "fecha_nacimiento": {
+      "$date": "1980-12-18T00:00:00Z"
+    },
+    "fecha_contrato": {
+      "$date": "1997-12-13T00:00:00Z"
+    },
+    "sueldo_base": 736618,
+    "salud": {
+      "tipo": "Fonasa",
+      "pct_sueldo": 7
+    },
+    "estado_civil": "DIVORCIADO",
+    "categoria": "Administrativo"
+  },
+  {
+    "_id": 10860312,
+    "dv": "7",
+    "nombre": {
+      "primer": "BENJAMIN",
+      "ap_paterno": "GONZALEZ",
+      "ap_materno": "RODRIGUEZ"
+    },
+    "sexo": "M",
+    "direccion": "AV. VICUÑA MACKENNA 5713",
+    "comuna": "Independencia",
+    "telefonos": {
+      "celular": 53244992
+    },
+    "fecha_nacimiento": {
+      "$date": "1972-03-06T00:00:00Z"
+    },
+    "fecha_contrato": {
+      "$date": "2012-05-27T00:00:00Z"
+    },
+    "sueldo_base": 1452764,
+    "salud": {
+      "tipo": "Isapre",
+      "pct_sueldo": 8.3
+    },
+    "estado_civil": "DIVORCIADO",
+    "categoria": "Administrativo"
+  },
+  {
+    "_id": 16185118,
+    "dv": "3",
+    "nombre": {
+      "primer": "MACARENA",
+      "ap_paterno": "BRAVO",
+      "ap_materno": "RODRIGUEZ"
+    },
+    "sexo": "F",
+    "direccion": "AV. VICUÑA MACKENNA 9025",
+    "comuna": "Ñuñoa",
+    "telefonos": {
+      "celular": 57229475
+    },
+    "fecha_nacimiento": {
+      "$date": "1990-07-06T00:00:00Z"
+    },
+    "fecha_contrato": {
+      "$date": "2014-07-04T00:00:00Z"
+    },
+    "sueldo_base": 681598,
+    "salud": {
+      "tipo": "Isapre",
+      "pct_sueldo": 8.3
+    },
+    "estado_civil": "SOLTERA",
+    "categoria": "Administrativo"
+  },
+  {
+    "_id": 10156608,
+    "dv": "0",
+    "nombre": {
+      "primer": "LORENA",
+      "segundo": "CATALINA",
+      "ap_paterno": "CORTES",
+      "ap_materno": "FERNANDEZ"
+    },
+    "sexo": "F",
+    "direccion": "TOBALABA 7418",
+    "comuna": "Santiago",
+    "telefonos": {
+      "celular": 75281703
+    },
+    "fecha_nacimiento": {
+      "$date": "1979-04-09T00:00:00Z"
+    },
+    "fecha_contrato": {
+      "$date": "1995-09-21T00:00:00Z"
+    },
+    "sueldo_base": 993305,
+    "salud": {
+      "tipo": "Isapre",
+      "pct_sueldo": 8.3
+    },
+    "estado_civil": "SOLTERA",
+    "categoria": "Administrativo"
+  },
+  {
+    "_id": 17192100,
+    "dv": "7",
+    "nombre": {
+      "primer": "SEBASTIAN",
+      "ap_paterno": "MORALES",
+      "ap_materno": "VERGARA"
+    },
+    "sexo": "M",
+    "direccion": "MANUEL MONTT 1271",
+    "comuna": "Providencia",
+    "telefonos": {
+      "celular": 89047131,
+      "fijo": 23767073
+    },
+    "fecha_nacimiento": {
+      "$date": "1973-12-01T00:00:00Z"
+    },
+    "fecha_contrato": {
+      "$date": "2001-06-15T00:00:00Z"
+    },
+    "sueldo_base": 793597,
+    "salud": {
+      "tipo": "Isapre",
+      "pct_sueldo": 8.3
+    },
+    "estado_civil": "SOLTERO",
+    "categoria": "Administrativo"
+  },
+  {
+    "_id": 10526494,
+    "dv": "1",
+    "nombre": {
+      "primer": "IGNACIO",
+      "ap_paterno": "MUÑOZ",
+      "ap_materno": "SEPULVEDA"
+    },
+    "sexo": "M",
+    "direccion": "LOS LEONES 3283",
+    "comuna": "Peñalolén",
+    "telefonos": {
+      "celular": 50574988,
+      "fijo": 23693659
+    },
+    "fecha_nacimiento": {
+      "$date": "1993-05-14T00:00:00Z"
+    },
+    "fecha_contrato": {
+      "$date": "2007-09-13T00:00:00Z"
+    },
+    "sueldo_base": 1249536,
+    "salud": {
+      "tipo": "Isapre",
+      "pct_sueldo": 8.3
+    },
+    "estado_civil": "CASADO",
+    "categoria": "Administrativo"
+  },
+  {
+    "_id": 14296268,
+    "dv": "3",
+    "nombre": {
+      "primer": "FRANCISCO",
+      "ap_paterno": "VERA",
+      "ap_materno": "CORTES"
+    },
+    "sexo": "M",
+    "direccion": "ARICA 3818",
+    "comuna": "Providencia",
+    "telefonos": {
+      "celular": 84295281,
+      "fijo": 25754187
+    },
+    "fecha_nacimiento": {
+      "$date": "1998-04-17T00:00:00Z"
+    },
+    "fecha_contrato": {
+      "$date": "2014-02-14T00:00:00Z"
+    },
+    "sueldo_base": 916692,
+    "salud": {
+      "tipo": "Fonasa",
+      "pct_sueldo": 7
+    },
+    "estado_civil": "VIUDO",
+    "categoria": "Administrativo"
+  },
+  {
+    "_id": 16018536,
+    "dv": "8",
+    "nombre": {
+      "primer": "MARIA",
+      "ap_paterno": "SANCHEZ",
+      "ap_materno": "HERNANDEZ"
+    },
+    "sexo": "F",
+    "direccion": "GRECIA 8593",
+    "comuna": "San Miguel",
+    "telefonos": {
+      "celular": 91940692,
+      "fijo": 28802860
+    },
+    "fecha_nacimiento": {
+      "$date": "1968-07-13T00:00:00Z"
+    },
+    "fecha_contrato": {
+      "$date": "2001-07-01T00:00:00Z"
+    },
+    "sueldo_base": 1539224,
+    "salud": {
+      "tipo": "Fonasa",
+      "pct_sueldo": 7
+    },
+    "estado_civil": "VIUDA",
+    "categoria": "Administrativo"
+  },
+  {
+    "_id": 9041467,
+    "dv": "4",
+    "nombre": {
+      "primer": "MANUEL",
+      "segundo": "TOMAS",
+      "ap_paterno": "VERGARA",
+      "ap_materno": "FIGUEROA"
+    },
+    "sexo": "M",
+    "direccion": "AV. PAJARITOS 8900",
+    "comuna": "Providencia",
+    "telefonos": {
+      "celular": 92457778,
+      "fijo": 24559338
+    },
+    "fecha_nacimiento": {
+      "$date": "1984-06-19T00:00:00Z"
+    },
+    "fecha_contrato": {
+      "$date": "2002-06-27T00:00:00Z"
+    },
+    "sueldo_base": 1051926,
+    "salud": {
+      "tipo": "Isapre",
+      "pct_sueldo": 8.3
+    },
+    "estado_civil": "VIUDO",
+    "categoria": "Administrativo"
+  },
+  {
+    "_id": 10490251,
+    "dv": "0",
+    "nombre": {
+      "primer": "LORENA",
+      "ap_paterno": "CAMPOS",
+      "ap_materno": "FLORES"
+    },
+    "sexo": "F",
+    "direccion": "LAS PARCELAS 4333",
+    "comuna": "Ñuñoa",
+    "telefonos": {
+      "celular": 71265385,
+      "fijo": 25105245
+    },
+    "fecha_nacimiento": {
+      "$date": "1971-01-02T00:00:00Z"
+    },
+    "fecha_contrato": {
+      "$date": "2020-06-07T00:00:00Z"
+    },
+    "sueldo_base": 980762,
+    "salud": {
+      "tipo": "Isapre",
+      "pct_sueldo": 8.3
+    },
+    "estado_civil": "CASADA",
+    "categoria": "Administrativo"
+  },
+  {
+    "_id": 14022496,
+    "dv": "0",
+    "nombre": {
+      "primer": "PEDRO",
+      "ap_paterno": "NAVARRO",
+      "ap_materno": "GUTIERREZ"
+    },
+    "sexo": "M",
+    "direccion": "AV. VICUÑA MACKENNA 4521",
+    "comuna": "Peñalolén",
+    "telefonos": {
+      "celular": 71481537,
+      "fijo": 24860924
+    },
+    "fecha_nacimiento": {
+      "$date": "1993-07-09T00:00:00Z"
+    },
+    "fecha_contrato": {
+      "$date": "2003-05-17T00:00:00Z"
+    },
+    "sueldo_base": 1024836,
+    "salud": {
+      "tipo": "Isapre",
+      "pct_sueldo": 8.3
+    },
+    "estado_civil": "VIUDO",
+    "categoria": "Administrativo"
+  },
+  {
+    "_id": 14645137,
+    "dv": "3",
+    "nombre": {
+      "primer": "IGNACIO",
+      "segundo": "FELIPE",
+      "ap_paterno": "GUTIERREZ",
+      "ap_materno": "ESPINOZA"
+    },
+    "sexo": "M",
+    "direccion": "AV. VICUÑA MACKENNA 550",
+    "comuna": "La Florida",
+    "telefonos": {
+      "celular": 85595116,
+      "fijo": 28909713
+    },
+    "fecha_nacimiento": {
+      "$date": "1987-12-11T00:00:00Z"
+    },
+    "fecha_contrato": {
+      "$date": "2003-11-25T00:00:00Z"
+    },
+    "sueldo_base": 698499,
+    "salud": {
+      "tipo": "Isapre",
+      "pct_sueldo": 8.3
+    },
+    "estado_civil": "DIVORCIADO",
+    "categoria": "Administrativo"
+  },
+  {
+    "_id": 15734182,
+    "dv": "0",
+    "nombre": {
+      "primer": "PEDRO",
+      "segundo": "MATIAS",
+      "ap_paterno": "PIZARRO",
+      "ap_materno": "TORO"
+    },
+    "sexo": "M",
+    "direccion": "GRECIA 2138",
+    "comuna": "Providencia",
+    "telefonos": {
+      "celular": 52625697
+    },
+    "fecha_nacimiento": {
+      "$date": "1967-12-09T00:00:00Z"
+    },
+    "fecha_contrato": {
+      "$date": "2008-07-01T00:00:00Z"
+    },
+    "sueldo_base": 1278158,
+    "salud": {
+      "tipo": "Fonasa",
+      "pct_sueldo": 7
+    },
+    "estado_civil": "SOLTERO",
+    "categoria": "Administrativo"
+  },
+  {
+    "_id": 13127825,
+    "dv": "K",
+    "nombre": {
+      "primer": "PAULA",
+      "segundo": "XIMENA",
+      "ap_paterno": "SANCHEZ",
+      "ap_materno": "REYES"
+    },
+    "sexo": "F",
+    "direccion": "AV. PAJARITOS 3894",
+    "comuna": "Maipú",
+    "telefonos": {
+      "celular": 65339166
+    },
+    "fecha_nacimiento": {
+      "$date": "1996-07-09T00:00:00Z"
+    },
+    "fecha_contrato": {
+      "$date": "2022-04-10T00:00:00Z"
+    },
+    "sueldo_base": 1143789,
+    "salud": {
+      "tipo": "Fonasa",
+      "pct_sueldo": 7
+    },
+    "estado_civil": "VIUDA",
+    "categoria": "Administrativo"
+  }
+]

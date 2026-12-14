@@ -47,11 +47,23 @@ public class PlsqlController {
     }
 
     @PutMapping("/camiones/{patente}/tarifa")
-    @Operation(summary = "Actualizar tarifa (solo ADMIN)", description = "Procedimiento sp_actualizar_tarifa; dispara trg_valida_tarifa y trg_auditoria_tarifa")
-    @ApiResponse(responseCode = "400", description = "ORA-20002: excepción ex_tarifa_invalida (valor ≤ 0)")
+    @Operation(summary = "Actualizar tarifa (solo ADMIN)", description = "Procedimiento sp_actualizar_tarifa; dispara trg_valida_tarifa, trg_auditoria_tarifa (fila) y trg_control_camion (sentencia)")
+    @ApiResponse(responseCode = "400", description = "ORA-20002: ex_tarifa_invalida (valor ≤ 0) · ORA-20004: valor fuera de rango")
     @ApiResponse(responseCode = "404", description = "ORA-20001: la patente no existe")
     public ResponseEntity<Map<String, Object>> tarifa(@PathVariable String patente, @Valid @RequestBody TarifaRequest body) {
         return ResponseEntity.ok(plsqlService.actualizarTarifa(patente, body.getValor()));
+    }
+
+    @GetMapping("/promedio-arriendos")
+    @Operation(summary = "Promedio de arriendos por cliente", description = "Función sin parámetros fn_promedio_arriendos usada en un SELECT")
+    public ResponseEntity<Map<String, Object>> promedio() {
+        return ResponseEntity.ok(plsqlService.promedioArriendos());
+    }
+
+    @GetMapping("/log")
+    @Operation(summary = "Bitácora de procesos", description = "LOG_PROCESO: procedimiento privado pr_registrar_log y trigger de sentencia trg_control_camion")
+    public ResponseEntity<List<Map<String, Object>>> log() {
+        return ResponseEntity.ok(plsqlService.logProcesos());
     }
 
     @GetMapping("/auditoria")

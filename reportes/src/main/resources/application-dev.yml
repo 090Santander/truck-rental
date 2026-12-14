@@ -3,7 +3,7 @@ spring:
     name: reportes
 
   datasource:
-    url: ${ORACLE_URL:jdbc:oracle:thin:@//localhost:1521/FREEPDB1}
+    url: ${ORACLE_URL:jdbc:oracle:thin:@//localhost:1522/FREEPDB1}
     username: ${ORACLE_USER:truck}
     password: ${ORACLE_PASSWORD:truck123}
     driver-class-name: oracle.jdbc.OracleDriver

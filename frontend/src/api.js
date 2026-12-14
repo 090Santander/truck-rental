@@ -56,5 +56,7 @@ export const api = {
   oCategorias: () => request("/oracle/categorias"),
   oMenosPromedio: () => request("/oracle/clientes-menos-promedio"),
   oAuditoria: () => request("/oracle/auditoria"),
+  oPromedio: () => request("/oracle/promedio-arriendos"),
+  oLog: () => request("/oracle/log"),
   oTarifa: (patente, valor) => request(`/oracle/camiones/${patente}/tarifa`, { method: "PUT", body: JSON.stringify({ valor }) }),
 };

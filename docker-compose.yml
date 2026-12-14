@@ -28,7 +28,7 @@ services:
       APP_USER: truck
       APP_USER_PASSWORD: truck123
     ports:
-      - "1521:1521"
+      - "1522:1521"
     volumes:
       - ./docker/oracle/init:/container-entrypoint-initdb.d
       - oracle-data:/opt/oracle/oradata

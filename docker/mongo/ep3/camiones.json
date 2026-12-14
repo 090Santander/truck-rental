@@ -1,0 +1,613 @@
+[
+  {
+    "_id": "AA1001",
+    "color": "Rojo",
+    "motor": "2.6",
+    "anio": 2016,
+    "marca": "Toyota",
+    "tipo": {
+      "codigo": "D",
+      "nombre": "Trailer"
+    },
+    "valor_arriendo_dia": 23000,
+    "valor_garantia_dia": 52000,
+    "empleado_responsable": {
+      "numrun": 11745244,
+      "nombre": "KARINA VENEGAS SOTO"
+    },
+    "historial_anual": [
+      {
+        "anno": 2024,
+        "total_veces_arrendado": 4
+      },
+      {
+        "anno": 2025,
+        "total_veces_arrendado": 5
+      }
+    ]
+  },
+  {
+    "_id": "AXDD23",
+    "color": "Blanco",
+    "motor": "3.0",
+    "anio": 2020,
+    "marca": "Ford",
+    "tipo": {
+      "codigo": "F",
+      "nombre": "Frigorífico"
+    },
+    "valor_arriendo_dia": 60000,
+    "valor_garantia_dia": 120000,
+    "empleado_responsable": {
+      "numrun": 18100482,
+      "nombre": "PATRICIA GUTIERREZ ARAYA"
+    },
+    "historial_anual": [
+      {
+        "anno": 2024,
+        "total_veces_arrendado": 6
+      },
+      {
+        "anno": 2025,
+        "total_veces_arrendado": 1
+      }
+    ]
+  },
+  {
+    "_id": "FFDD23",
+    "color": "Gris",
+    "motor": "3.0",
+    "anio": 2021,
+    "marca": "Mercedes Benz",
+    "tipo": {
+      "codigo": "F",
+      "nombre": "Frigorífico"
+    },
+    "valor_arriendo_dia": 60000,
+    "valor_garantia_dia": 120000,
+    "empleado_responsable": {
+      "numrun": 11745244,
+      "nombre": "KARINA VENEGAS SOTO"
+    },
+    "historial_anual": [
+      {
+        "anno": 2024,
+        "total_veces_arrendado": 3
+      },
+      {
+        "anno": 2025,
+        "total_veces_arrendado": 3
+      }
+    ]
+  },
+  {
+    "_id": "GHJK45",
+    "color": "Blanco",
+    "motor": "3.2",
+    "anio": 2022,
+    "marca": "Volvo",
+    "tipo": {
+      "codigo": "F",
+      "nombre": "Frigorífico"
+    },
+    "valor_arriendo_dia": 60000,
+    "valor_garantia_dia": 120000,
+    "empleado_responsable": {
+      "numrun": 18100482,
+      "nombre": "PATRICIA GUTIERREZ ARAYA"
+    },
+    "historial_anual": [
+      {
+        "anno": 2024,
+        "total_veces_arrendado": 1
+      },
+      {
+        "anno": 2025,
+        "total_veces_arrendado": 1
+      }
+    ]
+  },
+  {
+    "_id": "LMNP67",
+    "color": "Azul",
+    "motor": "3.2",
+    "anio": 2021,
+    "marca": "Scania",
+    "tipo": {
+      "codigo": "F",
+      "nombre": "Frigorífico"
+    },
+    "valor_arriendo_dia": 60000,
+    "valor_garantia_dia": 120000,
+    "empleado_responsable": {
+      "numrun": 18100482,
+      "nombre": "PATRICIA GUTIERREZ ARAYA"
+    },
+    "historial_anual": [
+      {
+        "anno": 2024,
+        "total_veces_arrendado": 1
+      }
+    ]
+  },
+  {
+    "_id": "QRST89",
+    "color": "Blanco",
+    "motor": "3.0",
+    "anio": 2023,
+    "marca": "Hyundai",
+    "tipo": {
+      "codigo": "F",
+      "nombre": "Frigorífico"
+    },
+    "valor_arriendo_dia": 60000,
+    "empleado_responsable": {
+      "numrun": 16482958,
+      "nombre": "LUIS VEGA MARTINEZ"
+    },
+    "historial_anual": [
+      {
+        "anno": 2024,
+        "total_veces_arrendado": 2
+      },
+      {
+        "anno": 2025,
+        "total_veces_arrendado": 1
+      }
+    ]
+  },
+  {
+    "_id": "BC1002",
+    "color": "Blanco",
+    "motor": "2.8",
+    "anio": 2018,
+    "marca": "Toyota",
+    "tipo": {
+      "codigo": "F",
+      "nombre": "Frigorífico"
+    },
+    "valor_arriendo_dia": 24000,
+    "valor_garantia_dia": 48000,
+    "empleado_responsable": {
+      "numrun": 16292849,
+      "nombre": "LUIS VEGA SOTO"
+    },
+    "historial_anual": [
+      {
+        "anno": 2024,
+        "total_veces_arrendado": 1
+      },
+      {
+        "anno": 2025,
+        "total_veces_arrendado": 1
+      }
+    ]
+  },
+  {
+    "_id": "FR2001",
+    "color": "Plata",
+    "motor": "2.8",
+    "anio": 2017,
+    "marca": "Nissan",
+    "tipo": {
+      "codigo": "F",
+      "nombre": "Frigorífico"
+    },
+    "valor_arriendo_dia": 24000,
+    "valor_garantia_dia": 48000,
+    "empleado_responsable": {
+      "numrun": 11745244,
+      "nombre": "KARINA VENEGAS SOTO"
+    },
+    "historial_anual": [
+      {
+        "anno": 2024,
+        "total_veces_arrendado": 2
+      },
+      {
+        "anno": 2025,
+        "total_veces_arrendado": 1
+      }
+    ]
+  },
+  {
+    "_id": "FR2002",
+    "color": "Blanco",
+    "motor": "2.8",
+    "anio": 2018,
+    "marca": "Kia",
+    "tipo": {
+      "codigo": "F",
+      "nombre": "Frigorífico"
+    },
+    "valor_arriendo_dia": 24000,
+    "valor_garantia_dia": 48000,
+    "empleado_responsable": {
+      "numrun": 9256727,
+      "nombre": "PAULA FERNANDEZ TORO"
+    },
+    "historial_anual": [
+      {
+        "anno": 2024,
+        "total_veces_arrendado": 1
+      },
+      {
+        "anno": 2025,
+        "total_veces_arrendado": 1
+      }
+    ]
+  },
+  {
+    "_id": "FR2003",
+    "color": "Gris",
+    "motor": "2.6",
+    "anio": 2016,
+    "marca": "Ford",
+    "tipo": {
+      "codigo": "F",
+      "nombre": "Frigorífico"
+    },
+    "valor_arriendo_dia": 24000,
+    "valor_garantia_dia": 48000,
+    "empleado_responsable": {
+      "numrun": 9256727,
+      "nombre": "PAULA FERNANDEZ TORO"
+    },
+    "historial_anual": []
+  },
+  {
+    "_id": "FR2004",
+    "color": "Blanco",
+    "motor": "2.8",
+    "anio": 2019,
+    "marca": "Chevrolet",
+    "tipo": {
+      "codigo": "F",
+      "nombre": "Frigorífico"
+    },
+    "valor_arriendo_dia": 24000,
+    "valor_garantia_dia": 48000,
+    "empleado_responsable": {
+      "numrun": 9256727,
+      "nombre": "PAULA FERNANDEZ TORO"
+    },
+    "historial_anual": []
+  },
+  {
+    "_id": "TY1003",
+    "color": "Azul",
+    "motor": "2.4",
+    "anio": 2015,
+    "marca": "Lada",
+    "tipo": {
+      "codigo": "A",
+      "nombre": "Tradicional 6 Toneladas"
+    },
+    "valor_arriendo_dia": 21000,
+    "empleado_responsable": {
+      "numrun": 16482958,
+      "nombre": "LUIS VEGA MARTINEZ"
+    },
+    "historial_anual": [
+      {
+        "anno": 2024,
+        "total_veces_arrendado": 12
+      },
+      {
+        "anno": 2025,
+        "total_veces_arrendado": 10
+      }
+    ]
+  },
+  {
+    "_id": "VR1003",
+    "color": "Blanco",
+    "motor": "2.6",
+    "anio": 2017,
+    "marca": "Mercedes Benz",
+    "tipo": {
+      "codigo": "A",
+      "nombre": "Tradicional 6 Toneladas"
+    },
+    "valor_arriendo_dia": 27000,
+    "valor_garantia_dia": 54000,
+    "empleado_responsable": {
+      "numrun": 8273316,
+      "nombre": "SANDRA FIGUEROA SEPULVEDA"
+    },
+    "historial_anual": [
+      {
+        "anno": 2024,
+        "total_veces_arrendado": 10
+      },
+      {
+        "anno": 2025,
+        "total_veces_arrendado": 5
+      }
+    ]
+  },
+  {
+    "_id": "TR3001",
+    "color": "Rojo",
+    "motor": "2.5",
+    "anio": 2019,
+    "marca": "Hyundai",
+    "tipo": {
+      "codigo": "A",
+      "nombre": "Tradicional 6 Toneladas"
+    },
+    "valor_arriendo_dia": 25000,
+    "valor_garantia_dia": 50000,
+    "empleado_responsable": {
+      "numrun": 9256727,
+      "nombre": "PAULA FERNANDEZ TORO"
+    },
+    "historial_anual": [
+      {
+        "anno": 2025,
+        "total_veces_arrendado": 1
+      }
+    ]
+  },
+  {
+    "_id": "TR3002",
+    "color": "Negro",
+    "motor": "2.6",
+    "anio": 2020,
+    "marca": "Toyota",
+    "tipo": {
+      "codigo": "A",
+      "nombre": "Tradicional 6 Toneladas"
+    },
+    "valor_arriendo_dia": 26000,
+    "valor_garantia_dia": 52000,
+    "empleado_responsable": {
+      "numrun": 8273316,
+      "nombre": "SANDRA FIGUEROA SEPULVEDA"
+    },
+    "historial_anual": [
+      {
+        "anno": 2024,
+        "total_veces_arrendado": 2
+      }
+    ]
+  },
+  {
+    "_id": "AHEW11",
+    "color": "Negro",
+    "motor": "2.9",
+    "anio": 2019,
+    "marca": "Kia",
+    "tipo": {
+      "codigo": "D",
+      "nombre": "Trailer"
+    },
+    "valor_arriendo_dia": 35000,
+    "valor_garantia_dia": 70000,
+    "empleado_responsable": {
+      "numrun": 13948399,
+      "nombre": "CATALINA RAMIREZ VERGARA"
+    },
+    "historial_anual": [
+      {
+        "anno": 2024,
+        "total_veces_arrendado": 5
+      },
+      {
+        "anno": 2025,
+        "total_veces_arrendado": 11
+      }
+    ]
+  },
+  {
+    "_id": "TL4001",
+    "color": "Gris",
+    "motor": "3.0",
+    "anio": 2021,
+    "marca": "Volvo",
+    "tipo": {
+      "codigo": "D",
+      "nombre": "Trailer"
+    },
+    "valor_arriendo_dia": 38000,
+    "valor_garantia_dia": 76000,
+    "empleado_responsable": {
+      "numrun": 11745244,
+      "nombre": "KARINA VENEGAS SOTO"
+    },
+    "historial_anual": [
+      {
+        "anno": 2024,
+        "total_veces_arrendado": 2
+      },
+      {
+        "anno": 2025,
+        "total_veces_arrendado": 2
+      }
+    ]
+  },
+  {
+    "_id": "TL4002",
+    "color": "Rojo",
+    "motor": "3.2",
+    "anio": 2022,
+    "marca": "Scania",
+    "tipo": {
+      "codigo": "D",
+      "nombre": "Trailer"
+    },
+    "valor_arriendo_dia": 40000,
+    "empleado_responsable": {
+      "numrun": 16482958,
+      "nombre": "LUIS VEGA MARTINEZ"
+    },
+    "historial_anual": [
+      {
+        "anno": 2024,
+        "total_veces_arrendado": 5
+      },
+      {
+        "anno": 2025,
+        "total_veces_arrendado": 2
+      }
+    ]
+  },
+  {
+    "_id": "BT1002",
+    "color": "Plata",
+    "motor": "2.5",
+    "anio": 2019,
+    "marca": "Nissan",
+    "tipo": {
+      "codigo": "B",
+      "nombre": "Camión 3/4"
+    },
+    "valor_arriendo_dia": 19000,
+    "valor_garantia_dia": 38000,
+    "empleado_responsable": {
+      "numrun": 16482958,
+      "nombre": "LUIS VEGA MARTINEZ"
+    },
+    "historial_anual": [
+      {
+        "anno": 2024,
+        "total_veces_arrendado": 2
+      },
+      {
+        "anno": 2025,
+        "total_veces_arrendado": 2
+      }
+    ]
+  },
+  {
+    "_id": "NM3307",
+    "color": "Blanco",
+    "motor": "2.5",
+    "anio": 2021,
+    "marca": "Hyundai",
+    "tipo": {
+      "codigo": "B",
+      "nombre": "Camión 3/4"
+    },
+    "valor_arriendo_dia": 21000,
+    "valor_garantia_dia": 42000,
+    "empleado_responsable": {
+      "numrun": 8273316,
+      "nombre": "SANDRA FIGUEROA SEPULVEDA"
+    },
+    "historial_anual": [
+      {
+        "anno": 2024,
+        "total_veces_arrendado": 1
+      }
+    ]
+  },
+  {
+    "_id": "CT5001",
+    "color": "Azul",
+    "motor": "2.4",
+    "anio": 2018,
+    "marca": "Chevrolet",
+    "tipo": {
+      "codigo": "B",
+      "nombre": "Camión 3/4"
+    },
+    "valor_arriendo_dia": 18000,
+    "valor_garantia_dia": 36000,
+    "empleado_responsable": {
+      "numrun": 9256727,
+      "nombre": "PAULA FERNANDEZ TORO"
+    },
+    "historial_anual": []
+  },
+  {
+    "_id": "CT5002",
+    "color": "Blanco",
+    "motor": "2.5",
+    "anio": 2020,
+    "marca": "Kia",
+    "tipo": {
+      "codigo": "B",
+      "nombre": "Camión 3/4"
+    },
+    "valor_arriendo_dia": 20000,
+    "valor_garantia_dia": 40000,
+    "empleado_responsable": {
+      "numrun": 18100482,
+      "nombre": "PATRICIA GUTIERREZ ARAYA"
+    },
+    "historial_anual": [
+      {
+        "anno": 2024,
+        "total_veces_arrendado": 1
+      }
+    ]
+  },
+  {
+    "_id": "KJ2201",
+    "color": "Amarillo",
+    "motor": "3.2",
+    "anio": 2022,
+    "marca": "Volvo",
+    "tipo": {
+      "codigo": "E",
+      "nombre": "Tolva"
+    },
+    "valor_arriendo_dia": 52000,
+    "valor_garantia_dia": 104000,
+    "empleado_responsable": {
+      "numrun": 18100482,
+      "nombre": "PATRICIA GUTIERREZ ARAYA"
+    },
+    "historial_anual": [
+      {
+        "anno": 2024,
+        "total_veces_arrendado": 1
+      }
+    ]
+  },
+  {
+    "_id": "TV6001",
+    "color": "Naranjo",
+    "motor": "3.0",
+    "anio": 2019,
+    "marca": "Mercedes Benz",
+    "tipo": {
+      "codigo": "E",
+      "nombre": "Tolva"
+    },
+    "valor_arriendo_dia": 48000,
+    "empleado_responsable": {
+      "numrun": 8273316,
+      "nombre": "SANDRA FIGUEROA SEPULVEDA"
+    },
+    "historial_anual": [
+      {
+        "anno": 2024,
+        "total_veces_arrendado": 3
+      },
+      {
+        "anno": 2025,
+        "total_veces_arrendado": 3
+      }
+    ]
+  },
+  {
+    "_id": "TV6002",
+    "color": "Amarillo",
+    "motor": "3.2",
+    "anio": 2021,
+    "marca": "Scania",
+    "tipo": {
+      "codigo": "E",
+      "nombre": "Tolva"
+    },
+    "valor_arriendo_dia": 50000,
+    "valor_garantia_dia": 100000,
+    "empleado_responsable": {
+      "numrun": 9256727,
+      "nombre": "PAULA FERNANDEZ TORO"
+    },
+    "historial_anual": []
+  }
+]

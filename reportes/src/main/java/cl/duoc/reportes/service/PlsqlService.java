@@ -82,6 +82,29 @@ public class PlsqlService {
         return valorCamion(patente);
     }
 
+    /** fn_promedio_arriendos: función SIN parámetros llamada desde una sentencia SQL. */
+    public Map<String, Object> promedioArriendos() {
+        Double promedio = jdbc.queryForObject("SELECT pkg_truck_rental.fn_promedio_arriendos FROM dual", Double.class);
+        return fila("promedioArriendos", promedio);
+    }
+
+    /** Bitácora LOG_PROCESO: pr_registrar_log (privado) y trigger de sentencia trg_control_camion. */
+    public List<Map<String, Object>> logProcesos() {
+        return jdbc.query("""
+                SELECT proceso, tipo, estado, filas, mensaje, usuario_bd, fecha
+                  FROM log_proceso
+                 ORDER BY id_log DESC
+                 FETCH FIRST 30 ROWS ONLY""",
+                (rs, i) -> fila(
+                        "proceso", rs.getString("proceso"),
+                        "tipo", rs.getString("tipo"),
+                        "estado", rs.getString("estado"),
+                        "filas", rs.getObject("filas") == null ? null : rs.getInt("filas"),
+                        "mensaje", rs.getString("mensaje"),
+                        "usuario", rs.getString("usuario_bd"),
+                        "fecha", rs.getTimestamp("fecha")));
+    }
+
     /** Registros que deja el trigger trg_auditoria_tarifa. */
     public List<Map<String, Object>> auditoria() {
         return jdbc.query("""

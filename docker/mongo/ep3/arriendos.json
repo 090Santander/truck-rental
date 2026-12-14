@@ -1,0 +1,2272 @@
+[
+  {
+    "_id": 1,
+    "nro_patente": "AXDD23",
+    "numrun_cli": 13417378,
+    "cliente_nombre": "IGNACIO FUENTES RIVERA",
+    "valor_arriendo_dia": 60000,
+    "fecha_inicio": {
+      "$date": "2024-01-09T00:00:00Z"
+    },
+    "dias_solicitados": 8,
+    "fecha_devolucion": {
+      "$date": "2024-01-18T00:00:00Z"
+    }
+  },
+  {
+    "_id": 2,
+    "nro_patente": "FR2001",
+    "numrun_cli": 11020380,
+    "cliente_nombre": "FRANCISCA MARTINEZ SOTO",
+    "valor_arriendo_dia": 24000,
+    "fecha_inicio": {
+      "$date": "2024-01-12T00:00:00Z"
+    },
+    "dias_solicitados": 4,
+    "fecha_devolucion": {
+      "$date": "2024-01-20T00:00:00Z"
+    }
+  },
+  {
+    "_id": 3,
+    "nro_patente": "TL4001",
+    "numrun_cli": 8990539,
+    "cliente_nombre": "CLAUDIA NAVARRO RODRIGUEZ",
+    "valor_arriendo_dia": 38000,
+    "fecha_inicio": {
+      "$date": "2024-01-16T00:00:00Z"
+    },
+    "dias_solicitados": 7,
+    "fecha_devolucion": {
+      "$date": "2024-01-31T00:00:00Z"
+    }
+  },
+  {
+    "_id": 4,
+    "nro_patente": "FR2001",
+    "numrun_cli": 17377341,
+    "cliente_nombre": "CONSTANZA ARAYA PIZARRO",
+    "valor_arriendo_dia": 24000,
+    "fecha_inicio": {
+      "$date": "2024-01-18T00:00:00Z"
+    },
+    "dias_solicitados": 3,
+    "fecha_devolucion": {
+      "$date": "2024-01-29T00:00:00Z"
+    }
+  },
+  {
+    "_id": 5,
+    "nro_patente": "FR2002",
+    "numrun_cli": 8990539,
+    "cliente_nombre": "CLAUDIA NAVARRO RODRIGUEZ",
+    "valor_arriendo_dia": 24000,
+    "fecha_inicio": {
+      "$date": "2024-01-19T00:00:00Z"
+    },
+    "dias_solicitados": 5,
+    "fecha_devolucion": {
+      "$date": "2024-01-28T00:00:00Z"
+    }
+  },
+  {
+    "_id": 6,
+    "nro_patente": "AA1001",
+    "numrun_cli": 10639521,
+    "cliente_nombre": "MIGUEL UVAL RIQUELME",
+    "valor_arriendo_dia": 23000,
+    "fecha_inicio": {
+      "$date": "2024-01-19T00:00:00Z"
+    },
+    "dias_solicitados": 6,
+    "fecha_devolucion": {
+      "$date": "2024-01-25T00:00:00Z"
+    }
+  },
+  {
+    "_id": 7,
+    "nro_patente": "VR1003",
+    "numrun_cli": 10380198,
+    "cliente_nombre": "PAOLA FLORES OLIVARES",
+    "valor_arriendo_dia": 27000,
+    "fecha_inicio": {
+      "$date": "2024-02-04T00:00:00Z"
+    },
+    "dias_solicitados": 4,
+    "fecha_devolucion": {
+      "$date": "2024-02-09T00:00:00Z"
+    }
+  },
+  {
+    "_id": 8,
+    "nro_patente": "TY1003",
+    "numrun_cli": 17823253,
+    "cliente_nombre": "VICTOR ALVAREZ ROJAS",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2024-02-11T00:00:00Z"
+    },
+    "dias_solicitados": 6,
+    "fecha_devolucion": {
+      "$date": "2024-02-25T00:00:00Z"
+    }
+  },
+  {
+    "_id": 9,
+    "nro_patente": "TL4002",
+    "numrun_cli": 14677296,
+    "cliente_nombre": "MANUEL ARAYA TORO",
+    "valor_arriendo_dia": 40000,
+    "fecha_inicio": {
+      "$date": "2024-02-20T00:00:00Z"
+    },
+    "dias_solicitados": 10,
+    "fecha_devolucion": {
+      "$date": "2024-03-05T00:00:00Z"
+    }
+  },
+  {
+    "_id": 10,
+    "nro_patente": "AXDD23",
+    "numrun_cli": 14423411,
+    "cliente_nombre": "GONZALO CONTRERAS TORRES",
+    "valor_arriendo_dia": 60000,
+    "fecha_inicio": {
+      "$date": "2024-02-22T00:00:00Z"
+    },
+    "dias_solicitados": 8,
+    "fecha_devolucion": {
+      "$date": "2024-03-09T00:00:00Z"
+    }
+  },
+  {
+    "_id": 11,
+    "nro_patente": "AXDD23",
+    "numrun_cli": 16813649,
+    "cliente_nombre": "PATRICIA RODRIGUEZ VALENZUELA",
+    "valor_arriendo_dia": 60000,
+    "fecha_inicio": {
+      "$date": "2024-02-28T00:00:00Z"
+    },
+    "dias_solicitados": 7,
+    "fecha_devolucion": {
+      "$date": "2024-03-06T00:00:00Z"
+    }
+  },
+  {
+    "_id": 12,
+    "nro_patente": "AXDD23",
+    "numrun_cli": 11351293,
+    "cliente_nombre": "ISIDORA VALENZUELA MORALES",
+    "valor_arriendo_dia": 60000,
+    "fecha_inicio": {
+      "$date": "2024-02-29T00:00:00Z"
+    },
+    "dias_solicitados": 8,
+    "fecha_devolucion": {
+      "$date": "2024-03-08T00:00:00Z"
+    }
+  },
+  {
+    "_id": 13,
+    "nro_patente": "GHJK45",
+    "numrun_cli": 14707191,
+    "cliente_nombre": "DIEGO FLORES ESPINOZA",
+    "valor_arriendo_dia": 60000,
+    "fecha_inicio": {
+      "$date": "2024-03-15T00:00:00Z"
+    },
+    "dias_solicitados": 6,
+    "fecha_devolucion": {
+      "$date": "2024-03-21T00:00:00Z"
+    }
+  },
+  {
+    "_id": 14,
+    "nro_patente": "TV6001",
+    "numrun_cli": 20375864,
+    "cliente_nombre": "CAMILA SANCHEZ CASTRO",
+    "valor_arriendo_dia": 48000,
+    "fecha_inicio": {
+      "$date": "2024-03-28T00:00:00Z"
+    },
+    "dias_solicitados": 10,
+    "fecha_devolucion": {
+      "$date": "2024-04-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": 15,
+    "nro_patente": "VR1003",
+    "numrun_cli": 19377648,
+    "cliente_nombre": "DANIELA TAPIA VASQUEZ",
+    "valor_arriendo_dia": 27000,
+    "fecha_inicio": {
+      "$date": "2024-03-28T00:00:00Z"
+    },
+    "dias_solicitados": 10,
+    "fecha_devolucion": {
+      "$date": "2024-04-07T00:00:00Z"
+    }
+  },
+  {
+    "_id": 16,
+    "nro_patente": "QRST89",
+    "numrun_cli": 16973623,
+    "cliente_nombre": "ANDRES RIQUELME CARRASCO",
+    "valor_arriendo_dia": 60000,
+    "fecha_inicio": {
+      "$date": "2024-04-03T00:00:00Z"
+    },
+    "dias_solicitados": 6,
+    "fecha_devolucion": {
+      "$date": "2024-04-13T00:00:00Z"
+    }
+  },
+  {
+    "_id": 17,
+    "nro_patente": "TL4002",
+    "numrun_cli": 18703572,
+    "cliente_nombre": "MARIA CORTES HERNANDEZ",
+    "valor_arriendo_dia": 40000,
+    "fecha_inicio": {
+      "$date": "2024-04-07T00:00:00Z"
+    },
+    "dias_solicitados": 10,
+    "fecha_devolucion": {
+      "$date": "2024-04-17T00:00:00Z"
+    }
+  },
+  {
+    "_id": 18,
+    "nro_patente": "CT5002",
+    "numrun_cli": 7967359,
+    "cliente_nombre": "PATRICIO FIGUEROA RODRIGUEZ",
+    "valor_arriendo_dia": 20000,
+    "fecha_inicio": {
+      "$date": "2024-04-10T00:00:00Z"
+    },
+    "dias_solicitados": 9,
+    "fecha_devolucion": {
+      "$date": "2024-04-19T00:00:00Z"
+    }
+  },
+  {
+    "_id": 19,
+    "nro_patente": "FFDD23",
+    "numrun_cli": 17823253,
+    "cliente_nombre": "VICTOR ALVAREZ ROJAS",
+    "valor_arriendo_dia": 60000,
+    "fecha_inicio": {
+      "$date": "2024-04-13T00:00:00Z"
+    },
+    "dias_solicitados": 3,
+    "fecha_devolucion": {
+      "$date": "2024-04-20T00:00:00Z"
+    }
+  },
+  {
+    "_id": 20,
+    "nro_patente": "QRST89",
+    "numrun_cli": 17377341,
+    "cliente_nombre": "CONSTANZA ARAYA PIZARRO",
+    "valor_arriendo_dia": 60000,
+    "fecha_inicio": {
+      "$date": "2024-04-16T00:00:00Z"
+    },
+    "dias_solicitados": 10,
+    "fecha_devolucion": {
+      "$date": "2024-05-04T00:00:00Z"
+    }
+  },
+  {
+    "_id": 21,
+    "nro_patente": "KJ2201",
+    "numrun_cli": 8990539,
+    "cliente_nombre": "CLAUDIA NAVARRO RODRIGUEZ",
+    "valor_arriendo_dia": 52000,
+    "fecha_inicio": {
+      "$date": "2024-04-22T00:00:00Z"
+    },
+    "dias_solicitados": 9,
+    "fecha_devolucion": {
+      "$date": "2024-05-02T00:00:00Z"
+    }
+  },
+  {
+    "_id": 22,
+    "nro_patente": "VR1003",
+    "numrun_cli": 11606964,
+    "cliente_nombre": "CAROLINA SANCHEZ TORRES",
+    "valor_arriendo_dia": 27000,
+    "fecha_inicio": {
+      "$date": "2024-04-24T00:00:00Z"
+    },
+    "dias_solicitados": 2,
+    "fecha_devolucion": {
+      "$date": "2024-04-26T00:00:00Z"
+    }
+  },
+  {
+    "_id": 23,
+    "nro_patente": "NM3307",
+    "numrun_cli": 13106103,
+    "cliente_nombre": "ANDREA NAVARRO VERA",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2024-05-04T00:00:00Z"
+    },
+    "dias_solicitados": 6,
+    "fecha_devolucion": {
+      "$date": "2024-05-10T00:00:00Z"
+    }
+  },
+  {
+    "_id": 24,
+    "nro_patente": "AHEW11",
+    "numrun_cli": 14707191,
+    "cliente_nombre": "DIEGO FLORES ESPINOZA",
+    "valor_arriendo_dia": 35000,
+    "fecha_inicio": {
+      "$date": "2024-05-10T00:00:00Z"
+    },
+    "dias_solicitados": 1,
+    "fecha_devolucion": {
+      "$date": "2024-05-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": 25,
+    "nro_patente": "TY1003",
+    "numrun_cli": 17984386,
+    "cliente_nombre": "ISIDORA FLORES CONTRERAS",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2024-05-16T00:00:00Z"
+    },
+    "dias_solicitados": 8,
+    "fecha_devolucion": {
+      "$date": "2024-05-24T00:00:00Z"
+    }
+  },
+  {
+    "_id": 26,
+    "nro_patente": "TR3002",
+    "numrun_cli": 20375864,
+    "cliente_nombre": "CAMILA SANCHEZ CASTRO",
+    "valor_arriendo_dia": 26000,
+    "fecha_inicio": {
+      "$date": "2024-05-21T00:00:00Z"
+    },
+    "dias_solicitados": 3,
+    "fecha_devolucion": {
+      "$date": "2024-05-24T00:00:00Z"
+    }
+  },
+  {
+    "_id": 27,
+    "nro_patente": "AHEW11",
+    "numrun_cli": 9740298,
+    "cliente_nombre": "MONICA GALLARDO MIRANDA",
+    "valor_arriendo_dia": 35000,
+    "fecha_inicio": {
+      "$date": "2024-05-21T00:00:00Z"
+    },
+    "dias_solicitados": 4,
+    "fecha_devolucion": {
+      "$date": "2024-05-27T00:00:00Z"
+    }
+  },
+  {
+    "_id": 28,
+    "nro_patente": "BT1002",
+    "numrun_cli": 17984386,
+    "cliente_nombre": "ISIDORA FLORES CONTRERAS",
+    "valor_arriendo_dia": 19000,
+    "fecha_inicio": {
+      "$date": "2024-05-26T00:00:00Z"
+    },
+    "dias_solicitados": 6,
+    "fecha_devolucion": {
+      "$date": "2024-06-05T00:00:00Z"
+    }
+  },
+  {
+    "_id": 29,
+    "nro_patente": "AA1001",
+    "numrun_cli": 14677296,
+    "cliente_nombre": "MANUEL ARAYA TORO",
+    "valor_arriendo_dia": 23000,
+    "fecha_inicio": {
+      "$date": "2024-05-28T00:00:00Z"
+    },
+    "dias_solicitados": 9,
+    "fecha_devolucion": {
+      "$date": "2024-06-06T00:00:00Z"
+    }
+  },
+  {
+    "_id": 30,
+    "nro_patente": "VR1003",
+    "numrun_cli": 10380198,
+    "cliente_nombre": "PAOLA FLORES OLIVARES",
+    "valor_arriendo_dia": 27000,
+    "fecha_inicio": {
+      "$date": "2024-05-29T00:00:00Z"
+    },
+    "dias_solicitados": 5,
+    "fecha_devolucion": {
+      "$date": "2024-06-03T00:00:00Z"
+    }
+  },
+  {
+    "_id": 31,
+    "nro_patente": "VR1003",
+    "numrun_cli": 12267593,
+    "cliente_nombre": "VERONICA BRAVO FLORES",
+    "valor_arriendo_dia": 27000,
+    "fecha_inicio": {
+      "$date": "2024-05-30T00:00:00Z"
+    },
+    "dias_solicitados": 6,
+    "fecha_devolucion": {
+      "$date": "2024-06-05T00:00:00Z"
+    }
+  },
+  {
+    "_id": 32,
+    "nro_patente": "AHEW11",
+    "numrun_cli": 13417378,
+    "cliente_nombre": "IGNACIO FUENTES RIVERA",
+    "valor_arriendo_dia": 35000,
+    "fecha_inicio": {
+      "$date": "2024-06-12T00:00:00Z"
+    },
+    "dias_solicitados": 8,
+    "fecha_devolucion": {
+      "$date": "2024-06-20T00:00:00Z"
+    }
+  },
+  {
+    "_id": 33,
+    "nro_patente": "TV6001",
+    "numrun_cli": 16813649,
+    "cliente_nombre": "PATRICIA RODRIGUEZ VALENZUELA",
+    "valor_arriendo_dia": 48000,
+    "fecha_inicio": {
+      "$date": "2024-06-17T00:00:00Z"
+    },
+    "dias_solicitados": 5,
+    "fecha_devolucion": {
+      "$date": "2024-06-22T00:00:00Z"
+    }
+  },
+  {
+    "_id": 34,
+    "nro_patente": "BC1002",
+    "numrun_cli": 7110384,
+    "cliente_nombre": "BENJAMIN MARTINEZ VASQUEZ",
+    "valor_arriendo_dia": 24000,
+    "fecha_inicio": {
+      "$date": "2024-06-22T00:00:00Z"
+    },
+    "dias_solicitados": 10,
+    "fecha_devolucion": {
+      "$date": "2024-07-02T00:00:00Z"
+    }
+  },
+  {
+    "_id": 35,
+    "nro_patente": "TY1003",
+    "numrun_cli": 8990539,
+    "cliente_nombre": "CLAUDIA NAVARRO RODRIGUEZ",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2024-06-26T00:00:00Z"
+    },
+    "dias_solicitados": 5,
+    "fecha_devolucion": {
+      "$date": "2024-07-09T00:00:00Z"
+    }
+  },
+  {
+    "_id": 36,
+    "nro_patente": "TV6001",
+    "numrun_cli": 17984386,
+    "cliente_nombre": "ISIDORA FLORES CONTRERAS",
+    "valor_arriendo_dia": 48000,
+    "fecha_inicio": {
+      "$date": "2024-06-27T00:00:00Z"
+    },
+    "dias_solicitados": 9,
+    "fecha_devolucion": {
+      "$date": "2024-07-06T00:00:00Z"
+    }
+  },
+  {
+    "_id": 37,
+    "nro_patente": "VR1003",
+    "numrun_cli": 14208692,
+    "cliente_nombre": "TOMAS RAMIREZ SILVA",
+    "valor_arriendo_dia": 27000,
+    "fecha_inicio": {
+      "$date": "2024-06-29T00:00:00Z"
+    },
+    "dias_solicitados": 5,
+    "fecha_devolucion": {
+      "$date": "2024-07-05T00:00:00Z"
+    }
+  },
+  {
+    "_id": 38,
+    "nro_patente": "FFDD23",
+    "numrun_cli": 17089731,
+    "cliente_nombre": "PEDRO PARRA MUÑOZ",
+    "valor_arriendo_dia": 60000,
+    "fecha_inicio": {
+      "$date": "2024-06-29T00:00:00Z"
+    },
+    "dias_solicitados": 1,
+    "fecha_devolucion": {
+      "$date": "2024-07-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": 39,
+    "nro_patente": "AHEW11",
+    "numrun_cli": 20927508,
+    "cliente_nombre": "ALEJANDRO JARA ARAYA",
+    "valor_arriendo_dia": 35000,
+    "fecha_inicio": {
+      "$date": "2024-07-04T00:00:00Z"
+    },
+    "dias_solicitados": 8,
+    "fecha_devolucion": {
+      "$date": "2024-07-13T00:00:00Z"
+    }
+  },
+  {
+    "_id": 40,
+    "nro_patente": "AXDD23",
+    "numrun_cli": 16105823,
+    "cliente_nombre": "CLAUDIA RIQUELME FERNANDEZ",
+    "valor_arriendo_dia": 60000,
+    "fecha_inicio": {
+      "$date": "2024-07-06T00:00:00Z"
+    },
+    "dias_solicitados": 9,
+    "fecha_devolucion": {
+      "$date": "2024-07-17T00:00:00Z"
+    }
+  },
+  {
+    "_id": 41,
+    "nro_patente": "BT1002",
+    "numrun_cli": 10639521,
+    "cliente_nombre": "MIGUEL UVAL RIQUELME",
+    "valor_arriendo_dia": 19000,
+    "fecha_inicio": {
+      "$date": "2024-07-09T00:00:00Z"
+    },
+    "dias_solicitados": 10,
+    "fecha_devolucion": {
+      "$date": "2024-07-20T00:00:00Z"
+    }
+  },
+  {
+    "_id": 42,
+    "nro_patente": "AA1001",
+    "numrun_cli": 12267593,
+    "cliente_nombre": "VERONICA BRAVO FLORES",
+    "valor_arriendo_dia": 23000,
+    "fecha_inicio": {
+      "$date": "2024-07-11T00:00:00Z"
+    },
+    "dias_solicitados": 10,
+    "fecha_devolucion": {
+      "$date": "2024-07-21T00:00:00Z"
+    }
+  },
+  {
+    "_id": 43,
+    "nro_patente": "FFDD23",
+    "numrun_cli": 7348164,
+    "cliente_nombre": "GONZALO PIZARRO CARRASCO",
+    "valor_arriendo_dia": 60000,
+    "fecha_inicio": {
+      "$date": "2024-07-16T00:00:00Z"
+    },
+    "dias_solicitados": 3,
+    "fecha_devolucion": {
+      "$date": "2024-07-21T00:00:00Z"
+    }
+  },
+  {
+    "_id": 44,
+    "nro_patente": "TY1003",
+    "numrun_cli": 10375369,
+    "cliente_nombre": "CLAUDIA CONTRERAS MORALES",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2024-08-11T00:00:00Z"
+    },
+    "dias_solicitados": 6,
+    "fecha_devolucion": {
+      "$date": "2024-08-19T00:00:00Z"
+    }
+  },
+  {
+    "_id": 45,
+    "nro_patente": "VR1003",
+    "numrun_cli": 14423411,
+    "cliente_nombre": "GONZALO CONTRERAS TORRES",
+    "valor_arriendo_dia": 27000,
+    "fecha_inicio": {
+      "$date": "2024-08-21T00:00:00Z"
+    },
+    "dias_solicitados": 3,
+    "fecha_devolucion": {
+      "$date": "2024-08-24T00:00:00Z"
+    }
+  },
+  {
+    "_id": 46,
+    "nro_patente": "TY1003",
+    "numrun_cli": 9740298,
+    "cliente_nombre": "MONICA GALLARDO MIRANDA",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2024-08-22T00:00:00Z"
+    },
+    "dias_solicitados": 9,
+    "fecha_devolucion": {
+      "$date": "2024-09-02T00:00:00Z"
+    }
+  },
+  {
+    "_id": 47,
+    "nro_patente": "AA1001",
+    "numrun_cli": 9747653,
+    "cliente_nombre": "MATIAS VALENZUELA GALLARDO",
+    "valor_arriendo_dia": 23000,
+    "fecha_inicio": {
+      "$date": "2024-08-30T00:00:00Z"
+    },
+    "dias_solicitados": 5,
+    "fecha_devolucion": {
+      "$date": "2024-09-04T00:00:00Z"
+    }
+  },
+  {
+    "_id": 48,
+    "nro_patente": "TY1003",
+    "numrun_cli": 19377648,
+    "cliente_nombre": "DANIELA TAPIA VASQUEZ",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2024-09-02T00:00:00Z"
+    },
+    "dias_solicitados": 9,
+    "fecha_devolucion": {
+      "$date": "2024-09-11T00:00:00Z"
+    }
+  },
+  {
+    "_id": 49,
+    "nro_patente": "VR1003",
+    "numrun_cli": 17984386,
+    "cliente_nombre": "ISIDORA FLORES CONTRERAS",
+    "valor_arriendo_dia": 27000,
+    "fecha_inicio": {
+      "$date": "2024-09-06T00:00:00Z"
+    },
+    "dias_solicitados": 3,
+    "fecha_devolucion": {
+      "$date": "2024-09-09T00:00:00Z"
+    }
+  },
+  {
+    "_id": 50,
+    "nro_patente": "TL4002",
+    "numrun_cli": 11606964,
+    "cliente_nombre": "CAROLINA SANCHEZ TORRES",
+    "valor_arriendo_dia": 40000,
+    "fecha_inicio": {
+      "$date": "2024-09-12T00:00:00Z"
+    },
+    "dias_solicitados": 4,
+    "fecha_devolucion": {
+      "$date": "2024-09-16T00:00:00Z"
+    }
+  },
+  {
+    "_id": 51,
+    "nro_patente": "TR3002",
+    "numrun_cli": 11020380,
+    "cliente_nombre": "FRANCISCA MARTINEZ SOTO",
+    "valor_arriendo_dia": 26000,
+    "fecha_inicio": {
+      "$date": "2024-09-14T00:00:00Z"
+    },
+    "dias_solicitados": 8,
+    "fecha_devolucion": {
+      "$date": "2024-09-24T00:00:00Z"
+    }
+  },
+  {
+    "_id": 52,
+    "nro_patente": "LMNP67",
+    "numrun_cli": 13417378,
+    "cliente_nombre": "IGNACIO FUENTES RIVERA",
+    "valor_arriendo_dia": 60000,
+    "fecha_inicio": {
+      "$date": "2024-09-29T00:00:00Z"
+    },
+    "dias_solicitados": 6,
+    "fecha_devolucion": {
+      "$date": "2024-10-07T00:00:00Z"
+    }
+  },
+  {
+    "_id": 53,
+    "nro_patente": "TL4002",
+    "numrun_cli": 7110384,
+    "cliente_nombre": "BENJAMIN MARTINEZ VASQUEZ",
+    "valor_arriendo_dia": 40000,
+    "fecha_inicio": {
+      "$date": "2024-10-02T00:00:00Z"
+    },
+    "dias_solicitados": 7,
+    "fecha_devolucion": {
+      "$date": "2024-10-10T00:00:00Z"
+    }
+  },
+  {
+    "_id": 54,
+    "nro_patente": "TY1003",
+    "numrun_cli": 17377341,
+    "cliente_nombre": "CONSTANZA ARAYA PIZARRO",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2024-10-02T00:00:00Z"
+    },
+    "dias_solicitados": 6,
+    "fecha_devolucion": {
+      "$date": "2024-10-08T00:00:00Z"
+    }
+  },
+  {
+    "_id": 55,
+    "nro_patente": "AHEW11",
+    "numrun_cli": 13417378,
+    "cliente_nombre": "IGNACIO FUENTES RIVERA",
+    "valor_arriendo_dia": 35000,
+    "fecha_inicio": {
+      "$date": "2024-10-10T00:00:00Z"
+    },
+    "dias_solicitados": 5,
+    "fecha_devolucion": {
+      "$date": "2024-10-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": 56,
+    "nro_patente": "AXDD23",
+    "numrun_cli": 8886556,
+    "cliente_nombre": "XIMENA SANCHEZ MIRANDA",
+    "valor_arriendo_dia": 60000,
+    "fecha_inicio": {
+      "$date": "2024-10-13T00:00:00Z"
+    },
+    "dias_solicitados": 7,
+    "fecha_devolucion": {
+      "$date": "2024-10-22T00:00:00Z"
+    }
+  },
+  {
+    "_id": 57,
+    "nro_patente": "VR1003",
+    "numrun_cli": 20375864,
+    "cliente_nombre": "CAMILA SANCHEZ CASTRO",
+    "valor_arriendo_dia": 27000,
+    "fecha_inicio": {
+      "$date": "2024-10-15T00:00:00Z"
+    },
+    "dias_solicitados": 6,
+    "fecha_devolucion": {
+      "$date": "2024-10-22T00:00:00Z"
+    }
+  },
+  {
+    "_id": 58,
+    "nro_patente": "TL4001",
+    "numrun_cli": 19712163,
+    "cliente_nombre": "MAURICIO FLORES OLIVARES",
+    "valor_arriendo_dia": 38000,
+    "fecha_inicio": {
+      "$date": "2024-10-19T00:00:00Z"
+    },
+    "dias_solicitados": 1,
+    "fecha_devolucion": {
+      "$date": "2024-10-24T00:00:00Z"
+    }
+  },
+  {
+    "_id": 59,
+    "nro_patente": "TY1003",
+    "numrun_cli": 9838837,
+    "cliente_nombre": "MANUEL DIAZ PIZARRO",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2024-11-02T00:00:00Z"
+    },
+    "dias_solicitados": 7,
+    "fecha_devolucion": {
+      "$date": "2024-11-11T00:00:00Z"
+    }
+  },
+  {
+    "_id": 60,
+    "nro_patente": "VR1003",
+    "numrun_cli": 12267593,
+    "cliente_nombre": "VERONICA BRAVO FLORES",
+    "valor_arriendo_dia": 27000,
+    "fecha_inicio": {
+      "$date": "2024-11-02T00:00:00Z"
+    },
+    "dias_solicitados": 7,
+    "fecha_devolucion": {
+      "$date": "2024-11-17T00:00:00Z"
+    }
+  },
+  {
+    "_id": 61,
+    "nro_patente": "TY1003",
+    "numrun_cli": 19377648,
+    "cliente_nombre": "DANIELA TAPIA VASQUEZ",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2024-11-23T00:00:00Z"
+    },
+    "dias_solicitados": 7,
+    "fecha_devolucion": {
+      "$date": "2024-12-02T00:00:00Z"
+    }
+  },
+  {
+    "_id": 62,
+    "nro_patente": "TY1003",
+    "numrun_cli": 14946815,
+    "cliente_nombre": "ISIDORA PIZARRO NAVARRO",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2024-12-02T00:00:00Z"
+    },
+    "dias_solicitados": 7,
+    "fecha_devolucion": {
+      "$date": "2024-12-10T00:00:00Z"
+    }
+  },
+  {
+    "_id": 63,
+    "nro_patente": "TL4002",
+    "numrun_cli": 17089731,
+    "cliente_nombre": "PEDRO PARRA MUÑOZ",
+    "valor_arriendo_dia": 40000,
+    "fecha_inicio": {
+      "$date": "2024-12-07T00:00:00Z"
+    },
+    "dias_solicitados": 3,
+    "fecha_devolucion": {
+      "$date": "2024-12-14T00:00:00Z"
+    }
+  },
+  {
+    "_id": 64,
+    "nro_patente": "TY1003",
+    "numrun_cli": 18167980,
+    "cliente_nombre": "JAVIERA MORALES NAVARRO",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2024-12-18T00:00:00Z"
+    },
+    "dias_solicitados": 6,
+    "fecha_devolucion": {
+      "$date": "2024-12-28T00:00:00Z"
+    }
+  },
+  {
+    "_id": 65,
+    "nro_patente": "TY1003",
+    "numrun_cli": 17984386,
+    "cliente_nombre": "ISIDORA FLORES CONTRERAS",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2024-12-25T00:00:00Z"
+    },
+    "dias_solicitados": 7,
+    "fecha_devolucion": {
+      "$date": "2025-01-09T00:00:00Z"
+    }
+  },
+  {
+    "_id": 66,
+    "nro_patente": "AHEW11",
+    "numrun_cli": 17823253,
+    "cliente_nombre": "VICTOR ALVAREZ ROJAS",
+    "valor_arriendo_dia": 35000,
+    "fecha_inicio": {
+      "$date": "2025-01-29T00:00:00Z"
+    },
+    "dias_solicitados": 5,
+    "fecha_devolucion": {
+      "$date": "2025-02-03T00:00:00Z"
+    }
+  },
+  {
+    "_id": 67,
+    "nro_patente": "TV6001",
+    "numrun_cli": 14707191,
+    "cliente_nombre": "DIEGO FLORES ESPINOZA",
+    "valor_arriendo_dia": 48000,
+    "fecha_inicio": {
+      "$date": "2025-02-06T00:00:00Z"
+    },
+    "dias_solicitados": 2,
+    "fecha_devolucion": {
+      "$date": "2025-02-16T00:00:00Z"
+    }
+  },
+  {
+    "_id": 68,
+    "nro_patente": "AHEW11",
+    "numrun_cli": 18470240,
+    "cliente_nombre": "MARIA CASTRO ROJAS",
+    "valor_arriendo_dia": 35000,
+    "fecha_inicio": {
+      "$date": "2025-02-07T00:00:00Z"
+    },
+    "dias_solicitados": 10,
+    "fecha_devolucion": {
+      "$date": "2025-02-19T00:00:00Z"
+    }
+  },
+  {
+    "_id": 69,
+    "nro_patente": "AXDD23",
+    "numrun_cli": 14169192,
+    "cliente_nombre": "ISIDORA FERNANDEZ HERNANDEZ",
+    "valor_arriendo_dia": 60000,
+    "fecha_inicio": {
+      "$date": "2025-02-11T00:00:00Z"
+    },
+    "dias_solicitados": 9,
+    "fecha_devolucion": {
+      "$date": "2025-02-20T00:00:00Z"
+    }
+  },
+  {
+    "_id": 70,
+    "nro_patente": "VR1003",
+    "numrun_cli": 13417378,
+    "cliente_nombre": "IGNACIO FUENTES RIVERA",
+    "valor_arriendo_dia": 27000,
+    "fecha_inicio": {
+      "$date": "2025-02-20T00:00:00Z"
+    },
+    "dias_solicitados": 8,
+    "fecha_devolucion": {
+      "$date": "2025-03-02T00:00:00Z"
+    }
+  },
+  {
+    "_id": 71,
+    "nro_patente": "QRST89",
+    "numrun_cli": 10536637,
+    "cliente_nombre": "PAULA PARRA CAMPOS",
+    "valor_arriendo_dia": 60000,
+    "fecha_inicio": {
+      "$date": "2025-02-27T00:00:00Z"
+    },
+    "dias_solicitados": 9,
+    "fecha_devolucion": {
+      "$date": "2025-03-12T00:00:00Z"
+    }
+  },
+  {
+    "_id": 72,
+    "nro_patente": "AHEW11",
+    "numrun_cli": 14208692,
+    "cliente_nombre": "TOMAS RAMIREZ SILVA",
+    "valor_arriendo_dia": 35000,
+    "fecha_inicio": {
+      "$date": "2025-03-04T00:00:00Z"
+    },
+    "dias_solicitados": 5,
+    "fecha_devolucion": {
+      "$date": "2025-03-09T00:00:00Z"
+    }
+  },
+  {
+    "_id": 73,
+    "nro_patente": "TY1003",
+    "numrun_cli": 16105823,
+    "cliente_nombre": "CLAUDIA RIQUELME FERNANDEZ",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2025-03-06T00:00:00Z"
+    },
+    "dias_solicitados": 3,
+    "fecha_devolucion": {
+      "$date": "2025-03-09T00:00:00Z"
+    }
+  },
+  {
+    "_id": 74,
+    "nro_patente": "TV6001",
+    "numrun_cli": 19637840,
+    "cliente_nombre": "CAMILA RAMIREZ GONZALEZ",
+    "valor_arriendo_dia": 48000,
+    "fecha_inicio": {
+      "$date": "2025-03-21T00:00:00Z"
+    },
+    "dias_solicitados": 8,
+    "fecha_devolucion": {
+      "$date": "2025-04-02T00:00:00Z"
+    }
+  },
+  {
+    "_id": 75,
+    "nro_patente": "TY1003",
+    "numrun_cli": 14677296,
+    "cliente_nombre": "MANUEL ARAYA TORO",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2025-04-05T00:00:00Z"
+    },
+    "dias_solicitados": 7,
+    "fecha_devolucion": {
+      "$date": "2025-04-20T00:00:00Z"
+    }
+  },
+  {
+    "_id": 76,
+    "nro_patente": "AA1001",
+    "numrun_cli": 10639521,
+    "cliente_nombre": "MIGUEL UVAL RIQUELME",
+    "valor_arriendo_dia": 23000,
+    "fecha_inicio": {
+      "$date": "2025-04-15T00:00:00Z"
+    },
+    "dias_solicitados": 2,
+    "fecha_devolucion": {
+      "$date": "2025-04-17T00:00:00Z"
+    }
+  },
+  {
+    "_id": 77,
+    "nro_patente": "TY1003",
+    "numrun_cli": 20375864,
+    "cliente_nombre": "CAMILA SANCHEZ CASTRO",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2025-04-25T00:00:00Z"
+    },
+    "dias_solicitados": 3,
+    "fecha_devolucion": {
+      "$date": "2025-05-06T00:00:00Z"
+    }
+  },
+  {
+    "_id": 78,
+    "nro_patente": "TR3001",
+    "numrun_cli": 14677296,
+    "cliente_nombre": "MANUEL ARAYA TORO",
+    "valor_arriendo_dia": 25000,
+    "fecha_inicio": {
+      "$date": "2025-04-26T00:00:00Z"
+    },
+    "dias_solicitados": 3,
+    "fecha_devolucion": {
+      "$date": "2025-04-29T00:00:00Z"
+    }
+  },
+  {
+    "_id": 79,
+    "nro_patente": "TY1003",
+    "numrun_cli": 11606964,
+    "cliente_nombre": "CAROLINA SANCHEZ TORRES",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2025-05-20T00:00:00Z"
+    },
+    "dias_solicitados": 2,
+    "fecha_devolucion": {
+      "$date": "2025-05-22T00:00:00Z"
+    }
+  },
+  {
+    "_id": 80,
+    "nro_patente": "AA1001",
+    "numrun_cli": 17377341,
+    "cliente_nombre": "CONSTANZA ARAYA PIZARRO",
+    "valor_arriendo_dia": 23000,
+    "fecha_inicio": {
+      "$date": "2025-06-07T00:00:00Z"
+    },
+    "dias_solicitados": 6,
+    "fecha_devolucion": {
+      "$date": "2025-06-13T00:00:00Z"
+    }
+  },
+  {
+    "_id": 81,
+    "nro_patente": "AA1001",
+    "numrun_cli": 11351293,
+    "cliente_nombre": "ISIDORA VALENZUELA MORALES",
+    "valor_arriendo_dia": 23000,
+    "fecha_inicio": {
+      "$date": "2025-06-10T00:00:00Z"
+    },
+    "dias_solicitados": 5,
+    "fecha_devolucion": {
+      "$date": "2025-06-19T00:00:00Z"
+    }
+  },
+  {
+    "_id": 82,
+    "nro_patente": "TY1003",
+    "numrun_cli": 14707191,
+    "cliente_nombre": "DIEGO FLORES ESPINOZA",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2025-06-10T00:00:00Z"
+    },
+    "dias_solicitados": 8,
+    "fecha_devolucion": {
+      "$date": "2025-06-19T00:00:00Z"
+    }
+  },
+  {
+    "_id": 83,
+    "nro_patente": "VR1003",
+    "numrun_cli": 13877410,
+    "cliente_nombre": "RODRIGO SEPULVEDA ARAYA",
+    "valor_arriendo_dia": 27000,
+    "fecha_inicio": {
+      "$date": "2025-06-20T00:00:00Z"
+    },
+    "dias_solicitados": 4,
+    "fecha_devolucion": {
+      "$date": "2025-06-24T00:00:00Z"
+    }
+  },
+  {
+    "_id": 84,
+    "nro_patente": "AHEW11",
+    "numrun_cli": 17984386,
+    "cliente_nombre": "ISIDORA FLORES CONTRERAS",
+    "valor_arriendo_dia": 35000,
+    "fecha_inicio": {
+      "$date": "2025-06-25T00:00:00Z"
+    },
+    "dias_solicitados": 3,
+    "fecha_devolucion": {
+      "$date": "2025-06-28T00:00:00Z"
+    }
+  },
+  {
+    "_id": 85,
+    "nro_patente": "AA1001",
+    "numrun_cli": 11075364,
+    "cliente_nombre": "RICARDO PIZARRO HERNANDEZ",
+    "valor_arriendo_dia": 23000,
+    "fecha_inicio": {
+      "$date": "2025-07-05T00:00:00Z"
+    },
+    "dias_solicitados": 1,
+    "fecha_devolucion": {
+      "$date": "2025-07-07T00:00:00Z"
+    }
+  },
+  {
+    "_id": 86,
+    "nro_patente": "TY1003",
+    "numrun_cli": 8990539,
+    "cliente_nombre": "CLAUDIA NAVARRO RODRIGUEZ",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2025-07-15T00:00:00Z"
+    },
+    "dias_solicitados": 6,
+    "fecha_devolucion": {
+      "$date": "2025-07-21T00:00:00Z"
+    }
+  },
+  {
+    "_id": 87,
+    "nro_patente": "BC1002",
+    "numrun_cli": 11606964,
+    "cliente_nombre": "CAROLINA SANCHEZ TORRES",
+    "valor_arriendo_dia": 24000,
+    "fecha_inicio": {
+      "$date": "2025-07-24T00:00:00Z"
+    },
+    "dias_solicitados": 6,
+    "fecha_devolucion": {
+      "$date": "2025-08-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": 88,
+    "nro_patente": "TY1003",
+    "numrun_cli": 11020380,
+    "cliente_nombre": "FRANCISCA MARTINEZ SOTO",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2025-07-28T00:00:00Z"
+    },
+    "dias_solicitados": 10,
+    "fecha_devolucion": {
+      "$date": "2025-08-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": 89,
+    "nro_patente": "TL4002",
+    "numrun_cli": 17984386,
+    "cliente_nombre": "ISIDORA FLORES CONTRERAS",
+    "valor_arriendo_dia": 40000,
+    "fecha_inicio": {
+      "$date": "2025-07-30T00:00:00Z"
+    },
+    "dias_solicitados": 7,
+    "fecha_devolucion": {
+      "$date": "2025-08-06T00:00:00Z"
+    }
+  },
+  {
+    "_id": 90,
+    "nro_patente": "TY1003",
+    "numrun_cli": 8886556,
+    "cliente_nombre": "XIMENA SANCHEZ MIRANDA",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2025-08-20T00:00:00Z"
+    },
+    "dias_solicitados": 1,
+    "fecha_devolucion": {
+      "$date": "2025-08-22T00:00:00Z"
+    }
+  },
+  {
+    "_id": 91,
+    "nro_patente": "TV6001",
+    "numrun_cli": 18649781,
+    "cliente_nombre": "JAVIERA FIGUEROA SEPULVEDA",
+    "valor_arriendo_dia": 48000,
+    "fecha_inicio": {
+      "$date": "2025-09-03T00:00:00Z"
+    },
+    "dias_solicitados": 10,
+    "fecha_devolucion": {
+      "$date": "2025-09-21T00:00:00Z"
+    }
+  },
+  {
+    "_id": 92,
+    "nro_patente": "FR2002",
+    "numrun_cli": 13417378,
+    "cliente_nombre": "IGNACIO FUENTES RIVERA",
+    "valor_arriendo_dia": 24000,
+    "fecha_inicio": {
+      "$date": "2025-09-06T00:00:00Z"
+    },
+    "dias_solicitados": 2,
+    "fecha_devolucion": {
+      "$date": "2025-09-10T00:00:00Z"
+    }
+  },
+  {
+    "_id": 93,
+    "nro_patente": "AHEW11",
+    "numrun_cli": 10380198,
+    "cliente_nombre": "PAOLA FLORES OLIVARES",
+    "valor_arriendo_dia": 35000,
+    "fecha_inicio": {
+      "$date": "2025-09-10T00:00:00Z"
+    },
+    "dias_solicitados": 1,
+    "fecha_devolucion": {
+      "$date": "2025-09-11T00:00:00Z"
+    }
+  },
+  {
+    "_id": 94,
+    "nro_patente": "TY1003",
+    "numrun_cli": 19712163,
+    "cliente_nombre": "MAURICIO FLORES OLIVARES",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2025-09-12T00:00:00Z"
+    },
+    "dias_solicitados": 10,
+    "fecha_devolucion": {
+      "$date": "2025-09-30T00:00:00Z"
+    }
+  },
+  {
+    "_id": 95,
+    "nro_patente": "GHJK45",
+    "numrun_cli": 17984386,
+    "cliente_nombre": "ISIDORA FLORES CONTRERAS",
+    "valor_arriendo_dia": 60000,
+    "fecha_inicio": {
+      "$date": "2025-09-19T00:00:00Z"
+    },
+    "dias_solicitados": 1,
+    "fecha_devolucion": {
+      "$date": "2025-09-20T00:00:00Z"
+    }
+  },
+  {
+    "_id": 96,
+    "nro_patente": "VR1003",
+    "numrun_cli": 9740298,
+    "cliente_nombre": "MONICA GALLARDO MIRANDA",
+    "valor_arriendo_dia": 27000,
+    "fecha_inicio": {
+      "$date": "2025-09-29T00:00:00Z"
+    },
+    "dias_solicitados": 5,
+    "fecha_devolucion": {
+      "$date": "2025-10-05T00:00:00Z"
+    }
+  },
+  {
+    "_id": 97,
+    "nro_patente": "FFDD23",
+    "numrun_cli": 18167980,
+    "cliente_nombre": "JAVIERA MORALES NAVARRO",
+    "valor_arriendo_dia": 60000,
+    "fecha_inicio": {
+      "$date": "2025-10-04T00:00:00Z"
+    },
+    "dias_solicitados": 6,
+    "fecha_devolucion": {
+      "$date": "2025-10-12T00:00:00Z"
+    }
+  },
+  {
+    "_id": 98,
+    "nro_patente": "AHEW11",
+    "numrun_cli": 11075364,
+    "cliente_nombre": "RICARDO PIZARRO HERNANDEZ",
+    "valor_arriendo_dia": 35000,
+    "fecha_inicio": {
+      "$date": "2025-10-04T00:00:00Z"
+    },
+    "dias_solicitados": 5,
+    "fecha_devolucion": {
+      "$date": "2025-10-17T00:00:00Z"
+    }
+  },
+  {
+    "_id": 99,
+    "nro_patente": "TL4001",
+    "numrun_cli": 19712163,
+    "cliente_nombre": "MAURICIO FLORES OLIVARES",
+    "valor_arriendo_dia": 38000,
+    "fecha_inicio": {
+      "$date": "2025-10-08T00:00:00Z"
+    },
+    "dias_solicitados": 4,
+    "fecha_devolucion": {
+      "$date": "2025-10-20T00:00:00Z"
+    }
+  },
+  {
+    "_id": 100,
+    "nro_patente": "FFDD23",
+    "numrun_cli": 13877410,
+    "cliente_nombre": "RODRIGO SEPULVEDA ARAYA",
+    "valor_arriendo_dia": 60000,
+    "fecha_inicio": {
+      "$date": "2025-10-11T00:00:00Z"
+    },
+    "dias_solicitados": 3,
+    "fecha_devolucion": {
+      "$date": "2025-10-14T00:00:00Z"
+    }
+  },
+  {
+    "_id": 101,
+    "nro_patente": "AA1001",
+    "numrun_cli": 10639521,
+    "cliente_nombre": "MIGUEL UVAL RIQUELME",
+    "valor_arriendo_dia": 23000,
+    "fecha_inicio": {
+      "$date": "2025-10-12T00:00:00Z"
+    },
+    "dias_solicitados": 7,
+    "fecha_devolucion": {
+      "$date": "2025-10-23T00:00:00Z"
+    }
+  },
+  {
+    "_id": 102,
+    "nro_patente": "TL4002",
+    "numrun_cli": 11020380,
+    "cliente_nombre": "FRANCISCA MARTINEZ SOTO",
+    "valor_arriendo_dia": 40000,
+    "fecha_inicio": {
+      "$date": "2025-10-15T00:00:00Z"
+    },
+    "dias_solicitados": 10,
+    "fecha_devolucion": {
+      "$date": "2025-11-02T00:00:00Z"
+    }
+  },
+  {
+    "_id": 103,
+    "nro_patente": "AHEW11",
+    "numrun_cli": 14946815,
+    "cliente_nombre": "ISIDORA PIZARRO NAVARRO",
+    "valor_arriendo_dia": 35000,
+    "fecha_inicio": {
+      "$date": "2025-10-24T00:00:00Z"
+    },
+    "dias_solicitados": 2,
+    "fecha_devolucion": {
+      "$date": "2025-10-27T00:00:00Z"
+    }
+  },
+  {
+    "_id": 104,
+    "nro_patente": "FR2001",
+    "numrun_cli": 8886556,
+    "cliente_nombre": "XIMENA SANCHEZ MIRANDA",
+    "valor_arriendo_dia": 24000,
+    "fecha_inicio": {
+      "$date": "2025-11-07T00:00:00Z"
+    },
+    "dias_solicitados": 3,
+    "fecha_devolucion": {
+      "$date": "2025-11-11T00:00:00Z"
+    }
+  },
+  {
+    "_id": 105,
+    "nro_patente": "AHEW11",
+    "numrun_cli": 13877410,
+    "cliente_nombre": "RODRIGO SEPULVEDA ARAYA",
+    "valor_arriendo_dia": 35000,
+    "fecha_inicio": {
+      "$date": "2025-11-30T00:00:00Z"
+    },
+    "dias_solicitados": 7,
+    "fecha_devolucion": {
+      "$date": "2025-12-09T00:00:00Z"
+    }
+  },
+  {
+    "_id": 106,
+    "nro_patente": "FFDD23",
+    "numrun_cli": 10380198,
+    "cliente_nombre": "PAOLA FLORES OLIVARES",
+    "valor_arriendo_dia": 60000,
+    "fecha_inicio": {
+      "$date": "2025-12-03T00:00:00Z"
+    },
+    "dias_solicitados": 6,
+    "fecha_devolucion": {
+      "$date": "2025-12-09T00:00:00Z"
+    }
+  },
+  {
+    "_id": 107,
+    "nro_patente": "BT1002",
+    "numrun_cli": 13877410,
+    "cliente_nombre": "RODRIGO SEPULVEDA ARAYA",
+    "valor_arriendo_dia": 19000,
+    "fecha_inicio": {
+      "$date": "2025-12-10T00:00:00Z"
+    },
+    "dias_solicitados": 6,
+    "fecha_devolucion": {
+      "$date": "2025-12-16T00:00:00Z"
+    }
+  },
+  {
+    "_id": 108,
+    "nro_patente": "BT1002",
+    "numrun_cli": 18755731,
+    "cliente_nombre": "FELIPE MIRANDA CASTILLO",
+    "valor_arriendo_dia": 19000,
+    "fecha_inicio": {
+      "$date": "2025-12-12T00:00:00Z"
+    },
+    "dias_solicitados": 10,
+    "fecha_devolucion": {
+      "$date": "2025-12-23T00:00:00Z"
+    }
+  },
+  {
+    "_id": 109,
+    "nro_patente": "VR1003",
+    "numrun_cli": 11606964,
+    "cliente_nombre": "CAROLINA SANCHEZ TORRES",
+    "valor_arriendo_dia": 27000,
+    "fecha_inicio": {
+      "$date": "2025-12-12T00:00:00Z"
+    },
+    "dias_solicitados": 6,
+    "fecha_devolucion": {
+      "$date": "2025-12-26T00:00:00Z"
+    }
+  },
+  {
+    "_id": 110,
+    "nro_patente": "AHEW11",
+    "numrun_cli": 14707191,
+    "cliente_nombre": "DIEGO FLORES ESPINOZA",
+    "valor_arriendo_dia": 35000,
+    "fecha_inicio": {
+      "$date": "2025-12-13T00:00:00Z"
+    },
+    "dias_solicitados": 10,
+    "fecha_devolucion": {
+      "$date": "2025-12-27T00:00:00Z"
+    }
+  },
+  {
+    "_id": 111,
+    "nro_patente": "AHEW11",
+    "numrun_cli": 9740298,
+    "cliente_nombre": "MONICA GALLARDO MIRANDA",
+    "valor_arriendo_dia": 35000,
+    "fecha_inicio": {
+      "$date": "2025-12-14T00:00:00Z"
+    },
+    "dias_solicitados": 8,
+    "fecha_devolucion": {
+      "$date": "2025-12-22T00:00:00Z"
+    }
+  },
+  {
+    "_id": 112,
+    "nro_patente": "AHEW11",
+    "numrun_cli": 10375369,
+    "cliente_nombre": "CLAUDIA CONTRERAS MORALES",
+    "valor_arriendo_dia": 35000,
+    "fecha_inicio": {
+      "$date": "2025-12-17T00:00:00Z"
+    },
+    "dias_solicitados": 9,
+    "fecha_devolucion": {
+      "$date": "2025-12-26T00:00:00Z"
+    }
+  },
+  {
+    "_id": 113,
+    "nro_patente": "TL4001",
+    "numrun_cli": 17377341,
+    "cliente_nombre": "CONSTANZA ARAYA PIZARRO",
+    "valor_arriendo_dia": 38000,
+    "fecha_inicio": {
+      "$date": "2025-12-28T00:00:00Z"
+    },
+    "dias_solicitados": 4,
+    "fecha_devolucion": {
+      "$date": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": 114,
+    "nro_patente": "TY1003",
+    "numrun_cli": 17089731,
+    "cliente_nombre": "PEDRO PARRA MUÑOZ",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2025-12-28T00:00:00Z"
+    },
+    "dias_solicitados": 9,
+    "fecha_devolucion": {
+      "$date": "2026-01-14T00:00:00Z"
+    }
+  },
+  {
+    "_id": 115,
+    "nro_patente": "VR1003",
+    "numrun_cli": 14707191,
+    "cliente_nombre": "DIEGO FLORES ESPINOZA",
+    "valor_arriendo_dia": 27000,
+    "fecha_inicio": {
+      "$date": "2025-12-29T00:00:00Z"
+    },
+    "dias_solicitados": 9,
+    "fecha_devolucion": {
+      "$date": "2026-01-09T00:00:00Z"
+    }
+  },
+  {
+    "_id": 116,
+    "nro_patente": "KJ2201",
+    "numrun_cli": 11351293,
+    "cliente_nombre": "ISIDORA VALENZUELA MORALES",
+    "valor_arriendo_dia": 52000,
+    "fecha_inicio": {
+      "$date": "2026-01-07T00:00:00Z"
+    },
+    "dias_solicitados": 7,
+    "fecha_devolucion": {
+      "$date": "2026-01-14T00:00:00Z"
+    }
+  },
+  {
+    "_id": 117,
+    "nro_patente": "TY1003",
+    "numrun_cli": 16105823,
+    "cliente_nombre": "CLAUDIA RIQUELME FERNANDEZ",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2026-01-13T00:00:00Z"
+    },
+    "dias_solicitados": 9,
+    "fecha_devolucion": {
+      "$date": "2026-01-26T00:00:00Z"
+    }
+  },
+  {
+    "_id": 118,
+    "nro_patente": "QRST89",
+    "numrun_cli": 14946815,
+    "cliente_nombre": "ISIDORA PIZARRO NAVARRO",
+    "valor_arriendo_dia": 60000,
+    "fecha_inicio": {
+      "$date": "2026-01-18T00:00:00Z"
+    },
+    "dias_solicitados": 10,
+    "fecha_devolucion": {
+      "$date": "2026-01-30T00:00:00Z"
+    }
+  },
+  {
+    "_id": 119,
+    "nro_patente": "AXDD23",
+    "numrun_cli": 17377341,
+    "cliente_nombre": "CONSTANZA ARAYA PIZARRO",
+    "valor_arriendo_dia": 60000,
+    "fecha_inicio": {
+      "$date": "2026-01-19T00:00:00Z"
+    },
+    "dias_solicitados": 9,
+    "fecha_devolucion": {
+      "$date": "2026-02-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": 120,
+    "nro_patente": "TL4001",
+    "numrun_cli": 11020380,
+    "cliente_nombre": "FRANCISCA MARTINEZ SOTO",
+    "valor_arriendo_dia": 38000,
+    "fecha_inicio": {
+      "$date": "2026-01-27T00:00:00Z"
+    },
+    "dias_solicitados": 2,
+    "fecha_devolucion": {
+      "$date": "2026-01-31T00:00:00Z"
+    }
+  },
+  {
+    "_id": 121,
+    "nro_patente": "VR1003",
+    "numrun_cli": 16813649,
+    "cliente_nombre": "PATRICIA RODRIGUEZ VALENZUELA",
+    "valor_arriendo_dia": 27000,
+    "fecha_inicio": {
+      "$date": "2026-01-29T00:00:00Z"
+    },
+    "dias_solicitados": 1,
+    "fecha_devolucion": {
+      "$date": "2026-02-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": 122,
+    "nro_patente": "AXDD23",
+    "numrun_cli": 19759194,
+    "cliente_nombre": "CAROLINA HERRERA JARA",
+    "valor_arriendo_dia": 60000,
+    "fecha_inicio": {
+      "$date": "2026-02-22T00:00:00Z"
+    },
+    "dias_solicitados": 10,
+    "fecha_devolucion": {
+      "$date": "2026-03-08T00:00:00Z"
+    }
+  },
+  {
+    "_id": 123,
+    "nro_patente": "FR2002",
+    "numrun_cli": 19759194,
+    "cliente_nombre": "CAROLINA HERRERA JARA",
+    "valor_arriendo_dia": 24000,
+    "fecha_inicio": {
+      "$date": "2026-02-25T00:00:00Z"
+    },
+    "dias_solicitados": 9,
+    "fecha_devolucion": {
+      "$date": "2026-03-14T00:00:00Z"
+    }
+  },
+  {
+    "_id": 124,
+    "nro_patente": "FR2002",
+    "numrun_cli": 18167980,
+    "cliente_nombre": "JAVIERA MORALES NAVARRO",
+    "valor_arriendo_dia": 24000,
+    "fecha_inicio": {
+      "$date": "2026-03-02T00:00:00Z"
+    },
+    "dias_solicitados": 9,
+    "fecha_devolucion": {
+      "$date": "2026-03-11T00:00:00Z"
+    }
+  },
+  {
+    "_id": 125,
+    "nro_patente": "TY1003",
+    "numrun_cli": 13877410,
+    "cliente_nombre": "RODRIGO SEPULVEDA ARAYA",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2026-03-07T00:00:00Z"
+    },
+    "dias_solicitados": 3,
+    "fecha_devolucion": {
+      "$date": "2026-03-14T00:00:00Z"
+    }
+  },
+  {
+    "_id": 126,
+    "nro_patente": "TY1003",
+    "numrun_cli": 17984386,
+    "cliente_nombre": "ISIDORA FLORES CONTRERAS",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2026-03-10T00:00:00Z"
+    },
+    "dias_solicitados": 3,
+    "fecha_devolucion": {
+      "$date": "2026-03-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": 127,
+    "nro_patente": "TR3002",
+    "numrun_cli": 8990539,
+    "cliente_nombre": "CLAUDIA NAVARRO RODRIGUEZ",
+    "valor_arriendo_dia": 26000,
+    "fecha_inicio": {
+      "$date": "2026-03-11T00:00:00Z"
+    },
+    "dias_solicitados": 8,
+    "fecha_devolucion": {
+      "$date": "2026-03-21T00:00:00Z"
+    }
+  },
+  {
+    "_id": 128,
+    "nro_patente": "VR1003",
+    "numrun_cli": 8990539,
+    "cliente_nombre": "CLAUDIA NAVARRO RODRIGUEZ",
+    "valor_arriendo_dia": 27000,
+    "fecha_inicio": {
+      "$date": "2026-03-15T00:00:00Z"
+    },
+    "dias_solicitados": 9,
+    "fecha_devolucion": {
+      "$date": "2026-03-28T00:00:00Z"
+    }
+  },
+  {
+    "_id": 129,
+    "nro_patente": "TR3001",
+    "numrun_cli": 12267593,
+    "cliente_nombre": "VERONICA BRAVO FLORES",
+    "valor_arriendo_dia": 25000,
+    "fecha_inicio": {
+      "$date": "2026-03-26T00:00:00Z"
+    },
+    "dias_solicitados": 3,
+    "fecha_devolucion": {
+      "$date": "2026-04-06T00:00:00Z"
+    }
+  },
+  {
+    "_id": 130,
+    "nro_patente": "AHEW11",
+    "numrun_cli": 14946815,
+    "cliente_nombre": "ISIDORA PIZARRO NAVARRO",
+    "valor_arriendo_dia": 35000,
+    "fecha_inicio": {
+      "$date": "2026-03-27T00:00:00Z"
+    },
+    "dias_solicitados": 2,
+    "fecha_devolucion": {
+      "$date": "2026-03-30T00:00:00Z"
+    }
+  },
+  {
+    "_id": 131,
+    "nro_patente": "BT1002",
+    "numrun_cli": 10639521,
+    "cliente_nombre": "MIGUEL UVAL RIQUELME",
+    "valor_arriendo_dia": 19000,
+    "fecha_inicio": {
+      "$date": "2026-04-08T00:00:00Z"
+    },
+    "dias_solicitados": 5,
+    "fecha_devolucion": {
+      "$date": "2026-04-17T00:00:00Z"
+    }
+  },
+  {
+    "_id": 132,
+    "nro_patente": "BC1002",
+    "numrun_cli": 8990539,
+    "cliente_nombre": "CLAUDIA NAVARRO RODRIGUEZ",
+    "valor_arriendo_dia": 24000,
+    "fecha_inicio": {
+      "$date": "2026-04-19T00:00:00Z"
+    },
+    "dias_solicitados": 10,
+    "fecha_devolucion": {
+      "$date": "2026-04-29T00:00:00Z"
+    }
+  },
+  {
+    "_id": 133,
+    "nro_patente": "TV6001",
+    "numrun_cli": 9784458,
+    "cliente_nombre": "GONZALO SAAVEDRA FUENTES",
+    "valor_arriendo_dia": 48000,
+    "fecha_inicio": {
+      "$date": "2026-04-20T00:00:00Z"
+    },
+    "dias_solicitados": 9,
+    "fecha_devolucion": {
+      "$date": "2026-04-29T00:00:00Z"
+    }
+  },
+  {
+    "_id": 134,
+    "nro_patente": "AXDD23",
+    "numrun_cli": 17823253,
+    "cliente_nombre": "VICTOR ALVAREZ ROJAS",
+    "valor_arriendo_dia": 60000,
+    "fecha_inicio": {
+      "$date": "2026-05-15T00:00:00Z"
+    },
+    "dias_solicitados": 3,
+    "fecha_devolucion": {
+      "$date": "2026-05-18T00:00:00Z"
+    }
+  },
+  {
+    "_id": 135,
+    "nro_patente": "TV6001",
+    "numrun_cli": 18649781,
+    "cliente_nombre": "JAVIERA FIGUEROA SEPULVEDA",
+    "valor_arriendo_dia": 48000,
+    "fecha_inicio": {
+      "$date": "2026-05-16T00:00:00Z"
+    },
+    "dias_solicitados": 1,
+    "fecha_devolucion": {
+      "$date": "2026-05-17T00:00:00Z"
+    }
+  },
+  {
+    "_id": 136,
+    "nro_patente": "TY1003",
+    "numrun_cli": 13106103,
+    "cliente_nombre": "ANDREA NAVARRO VERA",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2026-05-28T00:00:00Z"
+    },
+    "dias_solicitados": 6,
+    "fecha_devolucion": {
+      "$date": "2026-06-05T00:00:00Z"
+    }
+  },
+  {
+    "_id": 137,
+    "nro_patente": "TY1003",
+    "numrun_cli": 7248982,
+    "cliente_nombre": "CLAUDIA CARRASCO GUTIERREZ",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2026-05-30T00:00:00Z"
+    },
+    "dias_solicitados": 9,
+    "fecha_devolucion": {
+      "$date": "2026-06-09T00:00:00Z"
+    }
+  },
+  {
+    "_id": 138,
+    "nro_patente": "FFDD23",
+    "numrun_cli": 13417378,
+    "cliente_nombre": "IGNACIO FUENTES RIVERA",
+    "valor_arriendo_dia": 60000,
+    "fecha_inicio": {
+      "$date": "2026-06-06T00:00:00Z"
+    },
+    "dias_solicitados": 9,
+    "fecha_devolucion": {
+      "$date": "2026-06-16T00:00:00Z"
+    }
+  },
+  {
+    "_id": 139,
+    "nro_patente": "FR2002",
+    "numrun_cli": 7110384,
+    "cliente_nombre": "BENJAMIN MARTINEZ VASQUEZ",
+    "valor_arriendo_dia": 24000,
+    "fecha_inicio": {
+      "$date": "2026-06-19T00:00:00Z"
+    },
+    "dias_solicitados": 4,
+    "fecha_devolucion": {
+      "$date": "2026-06-25T00:00:00Z"
+    }
+  },
+  {
+    "_id": 140,
+    "nro_patente": "TL4002",
+    "numrun_cli": 18703572,
+    "cliente_nombre": "MARIA CORTES HERNANDEZ",
+    "valor_arriendo_dia": 40000,
+    "fecha_inicio": {
+      "$date": "2026-06-20T00:00:00Z"
+    },
+    "dias_solicitados": 4,
+    "fecha_devolucion": {
+      "$date": "2026-06-26T00:00:00Z"
+    }
+  },
+  {
+    "_id": 141,
+    "nro_patente": "TY1003",
+    "numrun_cli": 14707191,
+    "cliente_nombre": "DIEGO FLORES ESPINOZA",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2026-06-21T00:00:00Z"
+    },
+    "dias_solicitados": 10,
+    "fecha_devolucion": {
+      "$date": "2026-07-02T00:00:00Z"
+    }
+  },
+  {
+    "_id": 142,
+    "nro_patente": "TL4002",
+    "numrun_cli": 13106103,
+    "cliente_nombre": "ANDREA NAVARRO VERA",
+    "valor_arriendo_dia": 40000,
+    "fecha_inicio": {
+      "$date": "2026-06-29T00:00:00Z"
+    },
+    "dias_solicitados": 3,
+    "fecha_devolucion": {
+      "$date": "2026-07-03T00:00:00Z"
+    }
+  },
+  {
+    "_id": 143,
+    "nro_patente": "AXDD23",
+    "numrun_cli": 17984386,
+    "cliente_nombre": "ISIDORA FLORES CONTRERAS",
+    "valor_arriendo_dia": 60000,
+    "fecha_inicio": {
+      "$date": "2026-07-03T00:00:00Z"
+    },
+    "dias_solicitados": 9,
+    "fecha_devolucion": {
+      "$date": "2026-07-12T00:00:00Z"
+    }
+  },
+  {
+    "_id": 144,
+    "nro_patente": "TY1003",
+    "numrun_cli": 12267593,
+    "cliente_nombre": "VERONICA BRAVO FLORES",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2026-07-12T00:00:00Z"
+    },
+    "dias_solicitados": 10,
+    "fecha_devolucion": {
+      "$date": "2026-07-22T00:00:00Z"
+    }
+  },
+  {
+    "_id": 145,
+    "nro_patente": "VR1003",
+    "numrun_cli": 7986608,
+    "cliente_nombre": "CAROLINA FIGUEROA SEPULVEDA",
+    "valor_arriendo_dia": 27000,
+    "fecha_inicio": {
+      "$date": "2026-07-16T00:00:00Z"
+    },
+    "dias_solicitados": 10,
+    "fecha_devolucion": {
+      "$date": "2026-07-26T00:00:00Z"
+    }
+  },
+  {
+    "_id": 146,
+    "nro_patente": "AHEW11",
+    "numrun_cli": 17823253,
+    "cliente_nombre": "VICTOR ALVAREZ ROJAS",
+    "valor_arriendo_dia": 35000,
+    "fecha_inicio": {
+      "$date": "2026-07-25T00:00:00Z"
+    },
+    "dias_solicitados": 5,
+    "fecha_devolucion": {
+      "$date": "2026-07-30T00:00:00Z"
+    }
+  },
+  {
+    "_id": 147,
+    "nro_patente": "TY1003",
+    "numrun_cli": 13106103,
+    "cliente_nombre": "ANDREA NAVARRO VERA",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2026-08-04T00:00:00Z"
+    },
+    "dias_solicitados": 6,
+    "fecha_devolucion": {
+      "$date": "2026-08-10T00:00:00Z"
+    }
+  },
+  {
+    "_id": 148,
+    "nro_patente": "VR1003",
+    "numrun_cli": 17984386,
+    "cliente_nombre": "ISIDORA FLORES CONTRERAS",
+    "valor_arriendo_dia": 27000,
+    "fecha_inicio": {
+      "$date": "2026-08-13T00:00:00Z"
+    },
+    "dias_solicitados": 3,
+    "fecha_devolucion": {
+      "$date": "2026-08-16T00:00:00Z"
+    }
+  },
+  {
+    "_id": 149,
+    "nro_patente": "TY1003",
+    "numrun_cli": 17377341,
+    "cliente_nombre": "CONSTANZA ARAYA PIZARRO",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2026-08-14T00:00:00Z"
+    },
+    "dias_solicitados": 9,
+    "fecha_devolucion": {
+      "$date": "2026-08-23T00:00:00Z"
+    }
+  },
+  {
+    "_id": 150,
+    "nro_patente": "TL4002",
+    "numrun_cli": 9747653,
+    "cliente_nombre": "MATIAS VALENZUELA GALLARDO",
+    "valor_arriendo_dia": 40000,
+    "fecha_inicio": {
+      "$date": "2026-08-19T00:00:00Z"
+    },
+    "dias_solicitados": 5,
+    "fecha_devolucion": {
+      "$date": "2026-08-24T00:00:00Z"
+    }
+  },
+  {
+    "_id": 151,
+    "nro_patente": "TY1003",
+    "numrun_cli": 17089731,
+    "cliente_nombre": "PEDRO PARRA MUÑOZ",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2026-08-20T00:00:00Z"
+    },
+    "dias_solicitados": 1,
+    "fecha_devolucion": {
+      "$date": "2026-08-21T00:00:00Z"
+    }
+  },
+  {
+    "_id": 152,
+    "nro_patente": "AHEW11",
+    "numrun_cli": 12267593,
+    "cliente_nombre": "VERONICA BRAVO FLORES",
+    "valor_arriendo_dia": 35000,
+    "fecha_inicio": {
+      "$date": "2026-08-20T00:00:00Z"
+    },
+    "dias_solicitados": 10,
+    "fecha_devolucion": {
+      "$date": "2026-09-07T00:00:00Z"
+    }
+  },
+  {
+    "_id": 153,
+    "nro_patente": "AHEW11",
+    "numrun_cli": 11075364,
+    "cliente_nombre": "RICARDO PIZARRO HERNANDEZ",
+    "valor_arriendo_dia": 35000,
+    "fecha_inicio": {
+      "$date": "2026-08-24T00:00:00Z"
+    },
+    "dias_solicitados": 2,
+    "fecha_devolucion": {
+      "$date": "2026-08-26T00:00:00Z"
+    }
+  },
+  {
+    "_id": 154,
+    "nro_patente": "TY1003",
+    "numrun_cli": 14946815,
+    "cliente_nombre": "ISIDORA PIZARRO NAVARRO",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2026-08-31T00:00:00Z"
+    },
+    "dias_solicitados": 8,
+    "fecha_devolucion": {
+      "$date": "2026-09-10T00:00:00Z"
+    }
+  },
+  {
+    "_id": 155,
+    "nro_patente": "TR3002",
+    "numrun_cli": 14423411,
+    "cliente_nombre": "GONZALO CONTRERAS TORRES",
+    "valor_arriendo_dia": 26000,
+    "fecha_inicio": {
+      "$date": "2026-09-17T00:00:00Z"
+    },
+    "dias_solicitados": 7,
+    "fecha_devolucion": {
+      "$date": "2026-09-24T00:00:00Z"
+    }
+  },
+  {
+    "_id": 156,
+    "nro_patente": "BT1002",
+    "numrun_cli": 10639521,
+    "cliente_nombre": "MIGUEL UVAL RIQUELME",
+    "valor_arriendo_dia": 19000,
+    "fecha_inicio": {
+      "$date": "2026-10-03T00:00:00Z"
+    },
+    "dias_solicitados": 5,
+    "fecha_devolucion": {
+      "$date": "2026-10-12T00:00:00Z"
+    }
+  },
+  {
+    "_id": 157,
+    "nro_patente": "AXDD23",
+    "numrun_cli": 20927508,
+    "cliente_nombre": "ALEJANDRO JARA ARAYA",
+    "valor_arriendo_dia": 60000,
+    "fecha_inicio": {
+      "$date": "2026-10-08T00:00:00Z"
+    },
+    "dias_solicitados": 6,
+    "fecha_devolucion": {
+      "$date": "2026-10-22T00:00:00Z"
+    }
+  },
+  {
+    "_id": 158,
+    "nro_patente": "VR1003",
+    "numrun_cli": 18755731,
+    "cliente_nombre": "FELIPE MIRANDA CASTILLO",
+    "valor_arriendo_dia": 27000,
+    "fecha_inicio": {
+      "$date": "2026-10-09T00:00:00Z"
+    },
+    "dias_solicitados": 7,
+    "fecha_devolucion": {
+      "$date": "2026-10-20T00:00:00Z"
+    }
+  },
+  {
+    "_id": 159,
+    "nro_patente": "BT1002",
+    "numrun_cli": 13877410,
+    "cliente_nombre": "RODRIGO SEPULVEDA ARAYA",
+    "valor_arriendo_dia": 19000,
+    "fecha_inicio": {
+      "$date": "2026-10-24T00:00:00Z"
+    },
+    "dias_solicitados": 4,
+    "fecha_devolucion": {
+      "$date": "2026-10-29T00:00:00Z"
+    }
+  },
+  {
+    "_id": 160,
+    "nro_patente": "TV6001",
+    "numrun_cli": 7248982,
+    "cliente_nombre": "CLAUDIA CARRASCO GUTIERREZ",
+    "valor_arriendo_dia": 48000,
+    "fecha_inicio": {
+      "$date": "2026-10-25T00:00:00Z"
+    },
+    "dias_solicitados": 3
+  },
+  {
+    "_id": 161,
+    "nro_patente": "BT1002",
+    "numrun_cli": 14707191,
+    "cliente_nombre": "DIEGO FLORES ESPINOZA",
+    "valor_arriendo_dia": 19000,
+    "fecha_inicio": {
+      "$date": "2026-10-27T00:00:00Z"
+    },
+    "dias_solicitados": 5
+  },
+  {
+    "_id": 162,
+    "nro_patente": "TY1003",
+    "numrun_cli": 11606964,
+    "cliente_nombre": "CAROLINA SANCHEZ TORRES",
+    "valor_arriendo_dia": 21000,
+    "fecha_inicio": {
+      "$date": "2026-11-01T00:00:00Z"
+    },
+    "dias_solicitados": 1
+  },
+  {
+    "_id": 163,
+    "nro_patente": "TL4001",
+    "numrun_cli": 9740298,
+    "cliente_nombre": "MONICA GALLARDO MIRANDA",
+    "valor_arriendo_dia": 38000,
+    "fecha_inicio": {
+      "$date": "2026-11-10T00:00:00Z"
+    },
+    "dias_solicitados": 10
+  }
+]

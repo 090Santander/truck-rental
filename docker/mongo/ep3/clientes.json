@@ -1,0 +1,2342 @@
+[
+  {
+    "_id": 10639521,
+    "dv": "0",
+    "nombre": {
+      "primer": "MIGUEL",
+      "segundo": "ANGEL",
+      "ap_paterno": "UVAL",
+      "ap_materno": "RIQUELME"
+    },
+    "direccion": "SAN PABLO 7545 B/2 DPTO. 12",
+    "comuna": "La Reina",
+    "telefonos": {
+      "celular": 55285702,
+      "fijo": 26439756
+    },
+    "renta": 300000,
+    "fecha_nacimiento": {
+      "$date": "1971-12-20T00:00:00Z"
+    },
+    "categoria": "PLATINUM",
+    "estado_civil": "VIUDO"
+  },
+  {
+    "_id": 12459100,
+    "dv": "4",
+    "nombre": {
+      "primer": "SERGIO",
+      "ap_paterno": "POBLETE",
+      "ap_materno": "ROJAS"
+    },
+    "direccion": "MANUEL MONTT 2256",
+    "comuna": "Las Condes",
+    "telefonos": {
+      "celular": 83725459
+    },
+    "renta": 850000,
+    "fecha_nacimiento": {
+      "$date": "1980-04-02T00:00:00Z"
+    },
+    "categoria": "PLATINUM",
+    "estado_civil": "CASADO"
+  },
+  {
+    "_id": 14234526,
+    "dv": "K",
+    "nombre": {
+      "primer": "ERIC",
+      "ap_paterno": "MARTINEZ",
+      "ap_materno": "SOTO"
+    },
+    "direccion": "IRARRAZAVAL 4313",
+    "comuna": "La Reina",
+    "telefonos": {
+      "celular": 65321710
+    },
+    "renta": 620000,
+    "fecha_nacimiento": {
+      "$date": "1988-07-15T00:00:00Z"
+    },
+    "categoria": "GOLD",
+    "estado_civil": "SOLTERO"
+  },
+  {
+    "_id": 9798844,
+    "dv": "1",
+    "nombre": {
+      "primer": "JUAN",
+      "segundo": "PABLO",
+      "ap_paterno": "MALTRAIN",
+      "ap_materno": "DIAZ"
+    },
+    "direccion": "LAS PARCELAS 8550",
+    "comuna": "Las Condes",
+    "telefonos": {
+      "celular": 65906072
+    },
+    "renta": 1100000,
+    "fecha_nacimiento": {
+      "$date": "1965-01-30T00:00:00Z"
+    },
+    "categoria": "PLATINUM",
+    "estado_civil": "CASADO"
+  },
+  {
+    "_id": 15112903,
+    "dv": "6",
+    "nombre": {
+      "primer": "PAULA",
+      "segundo": "ANDREA",
+      "ap_paterno": "CASTRO",
+      "ap_materno": "LEIVA"
+    },
+    "direccion": "GRECIA 5922",
+    "comuna": "Providencia",
+    "telefonos": {
+      "celular": 83568103,
+      "fijo": 23115797
+    },
+    "renta": 780000,
+    "fecha_nacimiento": {
+      "$date": "1984-11-03T00:00:00Z"
+    },
+    "categoria": "GOLD",
+    "estado_civil": "CASADA"
+  },
+  {
+    "_id": 13877410,
+    "dv": "3",
+    "nombre": {
+      "primer": "RODRIGO",
+      "ap_paterno": "SEPULVEDA",
+      "ap_materno": "ARAYA"
+    },
+    "direccion": "AV. VICUÑA MACKENNA 4119",
+    "comuna": "Maipú",
+    "telefonos": {
+      "celular": 58594095,
+      "fijo": 24100036
+    },
+    "renta": 560000,
+    "fecha_nacimiento": {
+      "$date": "1979-06-18T00:00:00Z"
+    },
+    "categoria": "PLATA",
+    "estado_civil": "CASADO"
+  },
+  {
+    "_id": 17654221,
+    "dv": "9",
+    "nombre": {
+      "primer": "DANIELA",
+      "segundo": "IGNACIA",
+      "ap_paterno": "MORALES",
+      "ap_materno": "PIZARRO"
+    },
+    "direccion": "LAS PARCELAS 3494",
+    "comuna": "Ñuñoa",
+    "telefonos": {
+      "celular": 90856256,
+      "fijo": 25302771
+    },
+    "renta": 610000,
+    "fecha_nacimiento": {
+      "$date": "1992-02-27T00:00:00Z"
+    },
+    "categoria": "PLATA",
+    "estado_civil": "SOLTERA"
+  },
+  {
+    "_id": 11908732,
+    "dv": "5",
+    "nombre": {
+      "primer": "FRANCISCO",
+      "ap_paterno": "VERGARA",
+      "ap_materno": "TORO"
+    },
+    "direccion": "IRARRAZAVAL 7292",
+    "comuna": "San Miguel",
+    "telefonos": {
+      "celular": 57329574
+    },
+    "renta": 480000,
+    "fecha_nacimiento": {
+      "$date": "1975-08-09T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "DIVORCIADO"
+  },
+  {
+    "_id": 16788210,
+    "dv": "2",
+    "nombre": {
+      "primer": "CAMILA",
+      "ap_paterno": "FUENTES",
+      "ap_materno": "DIAZ"
+    },
+    "direccion": "AV. MATTA 7535",
+    "comuna": "Maipú",
+    "telefonos": {
+      "celular": 93318292
+    },
+    "renta": 450000,
+    "fecha_nacimiento": {
+      "$date": "1995-09-09T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "SOLTERA"
+  },
+  {
+    "_id": 18220331,
+    "dv": "7",
+    "nombre": {
+      "primer": "VALENTINA",
+      "segundo": "PAZ",
+      "ap_paterno": "ROJAS",
+      "ap_materno": "MUÑOZ"
+    },
+    "direccion": "LOS LEONES 1127",
+    "comuna": "Ñuñoa",
+    "telefonos": {
+      "celular": 55689762,
+      "fijo": 22754469
+    },
+    "renta": 520000,
+    "fecha_nacimiento": {
+      "$date": "1998-03-21T00:00:00Z"
+    },
+    "categoria": "PLATA",
+    "estado_civil": "SOLTERA"
+  },
+  {
+    "_id": 19003114,
+    "dv": "8",
+    "nombre": {
+      "primer": "TOMAS",
+      "ap_paterno": "HERRERA",
+      "ap_materno": "GALLARDO"
+    },
+    "direccion": "GRAN AVENIDA 3307",
+    "comuna": "Puente Alto",
+    "telefonos": {
+      "celular": 54367613,
+      "fijo": 29678965
+    },
+    "renta": 400000,
+    "fecha_nacimiento": {
+      "$date": "2000-05-14T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "SOLTERO"
+  },
+  {
+    "_id": 12765098,
+    "dv": "1",
+    "nombre": {
+      "primer": "CAROLINA",
+      "ap_paterno": "NAVARRO",
+      "ap_materno": "SOTO"
+    },
+    "direccion": "LAS PARCELAS 9612",
+    "comuna": "Vitacura",
+    "telefonos": {
+      "celular": 98610895
+    },
+    "renta": 930000,
+    "fecha_nacimiento": {
+      "$date": "1982-10-22T00:00:00Z"
+    },
+    "categoria": "GOLD",
+    "estado_civil": "CASADA"
+  },
+  {
+    "_id": 7110384,
+    "dv": "6",
+    "nombre": {
+      "primer": "BENJAMIN",
+      "segundo": "MANUEL",
+      "ap_paterno": "MARTINEZ",
+      "ap_materno": "VASQUEZ"
+    },
+    "direccion": "LAS PARCELAS 4687",
+    "comuna": "Recoleta",
+    "telefonos": {
+      "celular": 50983237,
+      "fijo": 23196044
+    },
+    "renta": 370000,
+    "fecha_nacimiento": {
+      "$date": "1982-01-15T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "CASADO"
+  },
+  {
+    "_id": 16973623,
+    "dv": "5",
+    "nombre": {
+      "primer": "ANDRES",
+      "ap_paterno": "RIQUELME",
+      "ap_materno": "CARRASCO"
+    },
+    "direccion": "LOS LEONES 1752",
+    "comuna": "Independencia",
+    "telefonos": {
+      "celular": 51820728,
+      "fijo": 26407971
+    },
+    "renta": 550000,
+    "fecha_nacimiento": {
+      "$date": "1994-01-28T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "CASADO"
+  },
+  {
+    "_id": 12409829,
+    "dv": "7",
+    "nombre": {
+      "primer": "FERNANDA",
+      "ap_paterno": "TORO",
+      "ap_materno": "MORALES"
+    },
+    "direccion": "MANUEL MONTT 6744",
+    "comuna": "Recoleta",
+    "telefonos": {
+      "celular": 52544796,
+      "fijo": 22290042
+    },
+    "renta": 1090000,
+    "fecha_nacimiento": {
+      "$date": "1966-12-13T00:00:00Z"
+    },
+    "categoria": "PLATINUM",
+    "estado_civil": "CASADA"
+  },
+  {
+    "_id": 9886667,
+    "dv": "1",
+    "nombre": {
+      "primer": "VICTOR",
+      "ap_paterno": "PIZARRO",
+      "ap_materno": "OLIVARES"
+    },
+    "direccion": "ARICA 190",
+    "comuna": "Providencia",
+    "telefonos": {
+      "celular": 90269299
+    },
+    "renta": 440000,
+    "fecha_nacimiento": {
+      "$date": "1990-09-22T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "DIVORCIADO"
+  },
+  {
+    "_id": 9988960,
+    "dv": "8",
+    "nombre": {
+      "primer": "VERONICA",
+      "ap_paterno": "FERNANDEZ",
+      "ap_materno": "PIZARRO"
+    },
+    "direccion": "AV. MATTA 9576",
+    "comuna": "La Reina",
+    "telefonos": {
+      "celular": 56120772
+    },
+    "renta": 600000,
+    "fecha_nacimiento": {
+      "$date": "1974-03-01T00:00:00Z"
+    },
+    "categoria": "GOLD",
+    "estado_civil": "VIUDA"
+  },
+  {
+    "_id": 19090328,
+    "dv": "1",
+    "nombre": {
+      "primer": "CATALINA",
+      "ap_paterno": "ARAYA",
+      "ap_materno": "TAPIA"
+    },
+    "direccion": "TOBALABA 2416",
+    "comuna": "La Reina",
+    "telefonos": {
+      "celular": 78034865,
+      "fijo": 26606355
+    },
+    "renta": 870000,
+    "fecha_nacimiento": {
+      "$date": "1976-09-14T00:00:00Z"
+    },
+    "categoria": "GOLD",
+    "estado_civil": "SOLTERA"
+  },
+  {
+    "_id": 18792961,
+    "dv": "K",
+    "nombre": {
+      "primer": "XIMENA",
+      "segundo": "MARIA",
+      "ap_paterno": "RIQUELME",
+      "ap_materno": "HERRERA"
+    },
+    "direccion": "AV. MATTA 9052",
+    "comuna": "Puente Alto",
+    "telefonos": {
+      "celular": 57835547
+    },
+    "renta": 800000,
+    "fecha_nacimiento": {
+      "$date": "1990-10-13T00:00:00Z"
+    },
+    "categoria": "PLATINUM",
+    "estado_civil": "VIUDA"
+  },
+  {
+    "_id": 20375864,
+    "dv": "2",
+    "nombre": {
+      "primer": "CAMILA",
+      "ap_paterno": "SANCHEZ",
+      "ap_materno": "CASTRO"
+    },
+    "direccion": "LOS LEONES 3578",
+    "comuna": "Maipú",
+    "telefonos": {
+      "celular": 88448681,
+      "fijo": 26447405
+    },
+    "renta": 680000,
+    "fecha_nacimiento": {
+      "$date": "1972-02-10T00:00:00Z"
+    },
+    "categoria": "PLATA",
+    "estado_civil": "DIVORCIADA"
+  },
+  {
+    "_id": 17706074,
+    "dv": "7",
+    "nombre": {
+      "primer": "CARLOS",
+      "ap_paterno": "LEIVA",
+      "ap_materno": "GONZALEZ"
+    },
+    "direccion": "LOS LEONES 6112",
+    "comuna": "San Miguel",
+    "telefonos": {
+      "celular": 82170695
+    },
+    "renta": 410000,
+    "fecha_nacimiento": {
+      "$date": "1991-02-16T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "DIVORCIADO"
+  },
+  {
+    "_id": 12554694,
+    "dv": "3",
+    "nombre": {
+      "primer": "MONICA",
+      "ap_paterno": "MARTINEZ",
+      "ap_materno": "LEIVA"
+    },
+    "direccion": "AV. MATTA 8727",
+    "comuna": "La Florida",
+    "telefonos": {
+      "celular": 81985943
+    },
+    "renta": 870000,
+    "fecha_nacimiento": {
+      "$date": "1973-09-10T00:00:00Z"
+    },
+    "categoria": "GOLD",
+    "estado_civil": "DIVORCIADA"
+  },
+  {
+    "_id": 19210438,
+    "dv": "6",
+    "nombre": {
+      "primer": "JUAN",
+      "ap_paterno": "FUENTES",
+      "ap_materno": "RAMIREZ"
+    },
+    "direccion": "GRAN AVENIDA 6859",
+    "comuna": "Ñuñoa",
+    "telefonos": {
+      "celular": 99038053,
+      "fijo": 23290964
+    },
+    "renta": 540000,
+    "fecha_nacimiento": {
+      "$date": "2003-01-05T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "CASADO"
+  },
+  {
+    "_id": 9838837,
+    "dv": "0",
+    "nombre": {
+      "primer": "MANUEL",
+      "segundo": "PEDRO",
+      "ap_paterno": "DIAZ",
+      "ap_materno": "PIZARRO"
+    },
+    "direccion": "AV. OSSA 7187",
+    "comuna": "Providencia",
+    "telefonos": {
+      "celular": 84906411,
+      "fijo": 24839211
+    },
+    "renta": 620000,
+    "fecha_nacimiento": {
+      "$date": "1998-05-07T00:00:00Z"
+    },
+    "categoria": "PLATA",
+    "estado_civil": "DIVORCIADO"
+  },
+  {
+    "_id": 8886556,
+    "dv": "1",
+    "nombre": {
+      "primer": "XIMENA",
+      "ap_paterno": "SANCHEZ",
+      "ap_materno": "MIRANDA"
+    },
+    "direccion": "SAN PABLO 978",
+    "comuna": "Providencia",
+    "telefonos": {
+      "celular": 97933194,
+      "fijo": 29857893
+    },
+    "renta": 1800000,
+    "fecha_nacimiento": {
+      "$date": "1984-12-11T00:00:00Z"
+    },
+    "categoria": "PLATINUM",
+    "estado_civil": "SOLTERA"
+  },
+  {
+    "_id": 17823253,
+    "dv": "3",
+    "nombre": {
+      "primer": "VICTOR",
+      "ap_paterno": "ALVAREZ",
+      "ap_materno": "ROJAS"
+    },
+    "direccion": "PEDRO DE VALDIVIA 1745",
+    "comuna": "Quilicura",
+    "telefonos": {
+      "celular": 92250724,
+      "fijo": 28377679
+    },
+    "renta": 930000,
+    "fecha_nacimiento": {
+      "$date": "1976-04-13T00:00:00Z"
+    },
+    "categoria": "GOLD",
+    "estado_civil": "SOLTERO"
+  },
+  {
+    "_id": 12065709,
+    "dv": "7",
+    "nombre": {
+      "primer": "SEBASTIAN",
+      "segundo": "ANDRES",
+      "ap_paterno": "MORALES",
+      "ap_materno": "FLORES"
+    },
+    "direccion": "IRARRAZAVAL 8969",
+    "comuna": "Providencia",
+    "telefonos": {
+      "celular": 90226017
+    },
+    "renta": 860000,
+    "fecha_nacimiento": {
+      "$date": "1996-05-23T00:00:00Z"
+    },
+    "categoria": "GOLD",
+    "estado_civil": "CASADO"
+  },
+  {
+    "_id": 17089731,
+    "dv": "5",
+    "nombre": {
+      "primer": "PEDRO",
+      "ap_paterno": "PARRA",
+      "ap_materno": "MUÑOZ"
+    },
+    "direccion": "GRECIA 6909",
+    "comuna": "Vitacura",
+    "telefonos": {
+      "celular": 82317640
+    },
+    "renta": 420000,
+    "fecha_nacimiento": {
+      "$date": "1995-07-12T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "CASADO"
+  },
+  {
+    "_id": 20927508,
+    "dv": "2",
+    "nombre": {
+      "primer": "ALEJANDRO",
+      "ap_paterno": "JARA",
+      "ap_materno": "ARAYA"
+    },
+    "direccion": "LAS PARCELAS 4747",
+    "comuna": "Vitacura",
+    "telefonos": {
+      "celular": 80431720,
+      "fijo": 24556134
+    },
+    "renta": 1200000,
+    "fecha_nacimiento": {
+      "$date": "1977-02-28T00:00:00Z"
+    },
+    "categoria": "PLATINUM",
+    "estado_civil": "SOLTERO"
+  },
+  {
+    "_id": 6245988,
+    "dv": "3",
+    "nombre": {
+      "primer": "BENJAMIN",
+      "segundo": "VICTOR",
+      "ap_paterno": "FERNANDEZ",
+      "ap_materno": "SILVA"
+    },
+    "direccion": "AV. VICUÑA MACKENNA 291",
+    "comuna": "Las Condes",
+    "telefonos": {
+      "celular": 84737849,
+      "fijo": 22406351
+    },
+    "renta": 630000,
+    "fecha_nacimiento": {
+      "$date": "1977-09-14T00:00:00Z"
+    },
+    "categoria": "PLATA",
+    "estado_civil": "VIUDO"
+  },
+  {
+    "_id": 17269864,
+    "dv": "6",
+    "nombre": {
+      "primer": "MAURICIO",
+      "ap_paterno": "HERRERA",
+      "ap_materno": "SAAVEDRA"
+    },
+    "direccion": "PEDRO DE VALDIVIA 103",
+    "comuna": "Santiago",
+    "telefonos": {
+      "celular": 92399276
+    },
+    "renta": 1080000,
+    "fecha_nacimiento": {
+      "$date": "1978-12-12T00:00:00Z"
+    },
+    "categoria": "GOLD",
+    "estado_civil": "DIVORCIADO"
+  },
+  {
+    "_id": 17590248,
+    "dv": "1",
+    "nombre": {
+      "primer": "RODRIGO",
+      "segundo": "TOMAS",
+      "ap_paterno": "VASQUEZ",
+      "ap_materno": "BRAVO"
+    },
+    "direccion": "AV. PAJARITOS 6727",
+    "comuna": "Maipú",
+    "telefonos": {
+      "celular": 71837838
+    },
+    "renta": 530000,
+    "fecha_nacimiento": {
+      "$date": "1988-11-25T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "SOLTERO"
+  },
+  {
+    "_id": 12267593,
+    "dv": "9",
+    "nombre": {
+      "primer": "VERONICA",
+      "ap_paterno": "BRAVO",
+      "ap_materno": "FLORES"
+    },
+    "direccion": "LOS LEONES 6963",
+    "comuna": "Macul",
+    "telefonos": {
+      "celular": 59627027,
+      "fijo": 28971838
+    },
+    "renta": 1470000,
+    "fecha_nacimiento": {
+      "$date": "1992-01-18T00:00:00Z"
+    },
+    "categoria": "PLATINUM",
+    "estado_civil": "SOLTERA"
+  },
+  {
+    "_id": 14677296,
+    "dv": "K",
+    "nombre": {
+      "primer": "MANUEL",
+      "segundo": "CRISTIAN",
+      "ap_paterno": "ARAYA",
+      "ap_materno": "TORO"
+    },
+    "direccion": "PEDRO DE VALDIVIA 2932",
+    "comuna": "Maipú",
+    "telefonos": {
+      "celular": 71375681,
+      "fijo": 26467169
+    },
+    "renta": 780000,
+    "fecha_nacimiento": {
+      "$date": "1963-09-13T00:00:00Z"
+    },
+    "categoria": "GOLD",
+    "estado_civil": "CASADO"
+  },
+  {
+    "_id": 7348164,
+    "dv": "3",
+    "nombre": {
+      "primer": "GONZALO",
+      "ap_paterno": "PIZARRO",
+      "ap_materno": "CARRASCO"
+    },
+    "direccion": "AV. MATTA 8817",
+    "comuna": "San Miguel",
+    "telefonos": {
+      "celular": 80968508,
+      "fijo": 22194943
+    },
+    "renta": 480000,
+    "fecha_nacimiento": {
+      "$date": "1988-07-17T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "SOLTERO"
+  },
+  {
+    "_id": 7967359,
+    "dv": "5",
+    "nombre": {
+      "primer": "PATRICIO",
+      "ap_paterno": "FIGUEROA",
+      "ap_materno": "RODRIGUEZ"
+    },
+    "direccion": "ARICA 4352",
+    "comuna": "Puente Alto",
+    "telefonos": {
+      "celular": 79539635,
+      "fijo": 24073919
+    },
+    "renta": 710000,
+    "fecha_nacimiento": {
+      "$date": "1998-10-02T00:00:00Z"
+    },
+    "categoria": "GOLD",
+    "estado_civil": "CASADO"
+  },
+  {
+    "_id": 15877124,
+    "dv": "1",
+    "nombre": {
+      "primer": "LORENA",
+      "ap_paterno": "RIQUELME",
+      "ap_materno": "SANCHEZ"
+    },
+    "direccion": "LOS LEONES 597",
+    "comuna": "Recoleta",
+    "telefonos": {
+      "celular": 57637642,
+      "fijo": 23387182
+    },
+    "renta": 430000,
+    "fecha_nacimiento": {
+      "$date": "1993-05-03T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "SOLTERA"
+  },
+  {
+    "_id": 18470240,
+    "dv": "1",
+    "nombre": {
+      "primer": "MARIA",
+      "segundo": "SANDRA",
+      "ap_paterno": "CASTRO",
+      "ap_materno": "ROJAS"
+    },
+    "direccion": "AV. OSSA 3983",
+    "comuna": "Ñuñoa",
+    "telefonos": {
+      "celular": 82703543,
+      "fijo": 26245784
+    },
+    "renta": 750000,
+    "fecha_nacimiento": {
+      "$date": "1964-12-22T00:00:00Z"
+    },
+    "categoria": "PLATA",
+    "estado_civil": "DIVORCIADA"
+  },
+  {
+    "_id": 20679302,
+    "dv": "3",
+    "nombre": {
+      "primer": "FRANCISCO",
+      "segundo": "CARLOS",
+      "ap_paterno": "MORALES",
+      "ap_materno": "GARCIA"
+    },
+    "direccion": "LAS PARCELAS 6269",
+    "comuna": "Providencia",
+    "telefonos": {
+      "celular": 80259828
+    },
+    "renta": 340000,
+    "fecha_nacimiento": {
+      "$date": "1963-01-20T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "DIVORCIADO"
+  },
+  {
+    "_id": 17195803,
+    "dv": "2",
+    "nombre": {
+      "primer": "JORGE",
+      "segundo": "TOMAS",
+      "ap_paterno": "SANCHEZ",
+      "ap_materno": "HERRERA"
+    },
+    "direccion": "PEDRO DE VALDIVIA 469",
+    "comuna": "Ñuñoa",
+    "telefonos": {
+      "celular": 98523980,
+      "fijo": 26569445
+    },
+    "renta": 1260000,
+    "fecha_nacimiento": {
+      "$date": "1973-11-08T00:00:00Z"
+    },
+    "categoria": "PLATINUM",
+    "estado_civil": "DIVORCIADO"
+  },
+  {
+    "_id": 15454738,
+    "dv": "K",
+    "nombre": {
+      "primer": "XIMENA",
+      "segundo": "VERONICA",
+      "ap_paterno": "RAMIREZ",
+      "ap_materno": "SILVA"
+    },
+    "direccion": "LAS PARCELAS 6574",
+    "comuna": "Ñuñoa",
+    "telefonos": {
+      "celular": 86504858
+    },
+    "renta": 660000,
+    "fecha_nacimiento": {
+      "$date": "2003-05-18T00:00:00Z"
+    },
+    "categoria": "GOLD",
+    "estado_civil": "DIVORCIADA"
+  },
+  {
+    "_id": 7433610,
+    "dv": "8",
+    "nombre": {
+      "primer": "TOMAS",
+      "ap_paterno": "GOMEZ",
+      "ap_materno": "PARRA"
+    },
+    "direccion": "GRAN AVENIDA 7934",
+    "comuna": "Quilicura",
+    "telefonos": {
+      "celular": 60344658,
+      "fijo": 24730912
+    },
+    "renta": 720000,
+    "fecha_nacimiento": {
+      "$date": "1970-06-06T00:00:00Z"
+    },
+    "categoria": "GOLD",
+    "estado_civil": "CASADO"
+  },
+  {
+    "_id": 11075364,
+    "dv": "0",
+    "nombre": {
+      "primer": "RICARDO",
+      "segundo": "FRANCISCO",
+      "ap_paterno": "PIZARRO",
+      "ap_materno": "HERNANDEZ"
+    },
+    "direccion": "LAS PARCELAS 429",
+    "comuna": "La Florida",
+    "telefonos": {
+      "celular": 78374876
+    },
+    "renta": 530000,
+    "fecha_nacimiento": {
+      "$date": "1978-12-11T00:00:00Z"
+    },
+    "categoria": "PLATA",
+    "estado_civil": "VIUDO"
+  },
+  {
+    "_id": 11343727,
+    "dv": "8",
+    "nombre": {
+      "primer": "VALENTINA",
+      "ap_paterno": "GUTIERREZ",
+      "ap_materno": "CORTES"
+    },
+    "direccion": "MANUEL MONTT 9899",
+    "comuna": "Independencia",
+    "telefonos": {
+      "celular": 60440989
+    },
+    "renta": 360000,
+    "fecha_nacimiento": {
+      "$date": "1961-07-26T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "CASADA"
+  },
+  {
+    "_id": 18830975,
+    "dv": "5",
+    "nombre": {
+      "primer": "CLAUDIA",
+      "segundo": "VALENTINA",
+      "ap_paterno": "FERNANDEZ",
+      "ap_materno": "SEPULVEDA"
+    },
+    "direccion": "TOBALABA 5284",
+    "comuna": "Macul",
+    "telefonos": {
+      "celular": 75348022,
+      "fijo": 26616865
+    },
+    "renta": 660000,
+    "fecha_nacimiento": {
+      "$date": "1969-07-10T00:00:00Z"
+    },
+    "categoria": "GOLD",
+    "estado_civil": "SOLTERA"
+  },
+  {
+    "_id": 20766071,
+    "dv": "K",
+    "nombre": {
+      "primer": "DANIELA",
+      "ap_paterno": "PARRA",
+      "ap_materno": "GOMEZ"
+    },
+    "direccion": "LAS PARCELAS 2044",
+    "comuna": "Estación Central",
+    "telefonos": {
+      "celular": 75757656
+    },
+    "renta": 1470000,
+    "fecha_nacimiento": {
+      "$date": "1999-04-12T00:00:00Z"
+    },
+    "categoria": "PLATINUM",
+    "estado_civil": "CASADA"
+  },
+  {
+    "_id": 17377341,
+    "dv": "2",
+    "nombre": {
+      "primer": "CONSTANZA",
+      "segundo": "MACARENA",
+      "ap_paterno": "ARAYA",
+      "ap_materno": "PIZARRO"
+    },
+    "direccion": "MANUEL MONTT 1852",
+    "comuna": "Santiago",
+    "telefonos": {
+      "celular": 53832195
+    },
+    "renta": 390000,
+    "fecha_nacimiento": {
+      "$date": "1984-03-09T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "DIVORCIADA"
+  },
+  {
+    "_id": 9784458,
+    "dv": "5",
+    "nombre": {
+      "primer": "GONZALO",
+      "ap_paterno": "SAAVEDRA",
+      "ap_materno": "FUENTES"
+    },
+    "direccion": "IRARRAZAVAL 8890",
+    "comuna": "La Florida",
+    "telefonos": {
+      "celular": 54921971,
+      "fijo": 22776401
+    },
+    "renta": 640000,
+    "fecha_nacimiento": {
+      "$date": "1975-04-23T00:00:00Z"
+    },
+    "categoria": "PLATA",
+    "estado_civil": "DIVORCIADO"
+  },
+  {
+    "_id": 19352135,
+    "dv": "5",
+    "nombre": {
+      "primer": "VERONICA",
+      "ap_paterno": "REYES",
+      "ap_materno": "PIZARRO"
+    },
+    "direccion": "LOS LEONES 7164",
+    "comuna": "Recoleta",
+    "telefonos": {
+      "celular": 64140665,
+      "fijo": 23983968
+    },
+    "renta": 1660000,
+    "fecha_nacimiento": {
+      "$date": "1989-10-16T00:00:00Z"
+    },
+    "categoria": "PLATINUM",
+    "estado_civil": "VIUDA"
+  },
+  {
+    "_id": 18256468,
+    "dv": "0",
+    "nombre": {
+      "primer": "VICENTE",
+      "segundo": "LUIS",
+      "ap_paterno": "VALENZUELA",
+      "ap_materno": "RODRIGUEZ"
+    },
+    "direccion": "IRARRAZAVAL 2656",
+    "comuna": "La Reina",
+    "telefonos": {
+      "celular": 99280762
+    },
+    "renta": 1050000,
+    "fecha_nacimiento": {
+      "$date": "1992-03-02T00:00:00Z"
+    },
+    "categoria": "PLATINUM",
+    "estado_civil": "SOLTERO"
+  },
+  {
+    "_id": 19377648,
+    "dv": "5",
+    "nombre": {
+      "primer": "DANIELA",
+      "segundo": "MONICA",
+      "ap_paterno": "TAPIA",
+      "ap_materno": "VASQUEZ"
+    },
+    "direccion": "AV. PAJARITOS 3147",
+    "comuna": "Puente Alto",
+    "telefonos": {
+      "celular": 84277044,
+      "fijo": 22328335
+    },
+    "renta": 540000,
+    "fecha_nacimiento": {
+      "$date": "2003-08-15T00:00:00Z"
+    },
+    "categoria": "PLATA",
+    "estado_civil": "VIUDA"
+  },
+  {
+    "_id": 15011979,
+    "dv": "0",
+    "nombre": {
+      "primer": "JORGE",
+      "segundo": "CARLOS",
+      "ap_paterno": "ESPINOZA",
+      "ap_materno": "FERNANDEZ"
+    },
+    "direccion": "IRARRAZAVAL 3203",
+    "comuna": "Vitacura",
+    "telefonos": {
+      "celular": 97497159,
+      "fijo": 27151314
+    },
+    "renta": 520000,
+    "fecha_nacimiento": {
+      "$date": "1997-05-16T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "SOLTERO"
+  },
+  {
+    "_id": 11351293,
+    "dv": "8",
+    "nombre": {
+      "primer": "ISIDORA",
+      "ap_paterno": "VALENZUELA",
+      "ap_materno": "MORALES"
+    },
+    "direccion": "SAN PABLO 9875",
+    "comuna": "Quilicura",
+    "telefonos": {
+      "celular": 85759614,
+      "fijo": 24848881
+    },
+    "renta": 840000,
+    "fecha_nacimiento": {
+      "$date": "1979-04-10T00:00:00Z"
+    },
+    "categoria": "GOLD",
+    "estado_civil": "CASADA"
+  },
+  {
+    "_id": 11020380,
+    "dv": "2",
+    "nombre": {
+      "primer": "FRANCISCA",
+      "ap_paterno": "MARTINEZ",
+      "ap_materno": "SOTO"
+    },
+    "direccion": "AV. VICUÑA MACKENNA 9916",
+    "comuna": "La Reina",
+    "telefonos": {
+      "celular": 69508068,
+      "fijo": 27564188
+    },
+    "renta": 630000,
+    "fecha_nacimiento": {
+      "$date": "1974-02-11T00:00:00Z"
+    },
+    "categoria": "GOLD",
+    "estado_civil": "CASADA"
+  },
+  {
+    "_id": 7986608,
+    "dv": "3",
+    "nombre": {
+      "primer": "CAROLINA",
+      "ap_paterno": "FIGUEROA",
+      "ap_materno": "SEPULVEDA"
+    },
+    "direccion": "GRECIA 1811",
+    "comuna": "Ñuñoa",
+    "telefonos": {
+      "celular": 56660085,
+      "fijo": 25997177
+    },
+    "renta": 1690000,
+    "fecha_nacimiento": {
+      "$date": "1998-08-07T00:00:00Z"
+    },
+    "categoria": "PLATINUM",
+    "estado_civil": "SOLTERA"
+  },
+  {
+    "_id": 19436885,
+    "dv": "2",
+    "nombre": {
+      "primer": "CONSTANZA",
+      "segundo": "LORENA",
+      "ap_paterno": "PARRA",
+      "ap_materno": "CONTRERAS"
+    },
+    "direccion": "AV. MATTA 398",
+    "comuna": "Maipú",
+    "telefonos": {
+      "celular": 95350761
+    },
+    "renta": 380000,
+    "fecha_nacimiento": {
+      "$date": "1992-03-10T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "DIVORCIADA"
+  },
+  {
+    "_id": 10481878,
+    "dv": "1",
+    "nombre": {
+      "primer": "GONZALO",
+      "segundo": "ALEJANDRO",
+      "ap_paterno": "REYES",
+      "ap_materno": "PIZARRO"
+    },
+    "direccion": "AV. VICUÑA MACKENNA 6727",
+    "comuna": "Providencia",
+    "telefonos": {
+      "celular": 71834882,
+      "fijo": 23448571
+    },
+    "renta": 660000,
+    "fecha_nacimiento": {
+      "$date": "1978-02-07T00:00:00Z"
+    },
+    "categoria": "PLATA",
+    "estado_civil": "VIUDO"
+  },
+  {
+    "_id": 14707191,
+    "dv": "4",
+    "nombre": {
+      "primer": "DIEGO",
+      "ap_paterno": "FLORES",
+      "ap_materno": "ESPINOZA"
+    },
+    "direccion": "ARICA 6159",
+    "comuna": "Independencia",
+    "telefonos": {
+      "celular": 96025731,
+      "fijo": 28639487
+    },
+    "renta": 970000,
+    "fecha_nacimiento": {
+      "$date": "1973-05-21T00:00:00Z"
+    },
+    "categoria": "PLATINUM",
+    "estado_civil": "VIUDO"
+  },
+  {
+    "_id": 13351027,
+    "dv": "3",
+    "nombre": {
+      "primer": "OSCAR",
+      "ap_paterno": "TORRES",
+      "ap_materno": "GONZALEZ"
+    },
+    "direccion": "AV. VICUÑA MACKENNA 7499",
+    "comuna": "Providencia",
+    "telefonos": {
+      "celular": 53785966,
+      "fijo": 28430559
+    },
+    "renta": 820000,
+    "fecha_nacimiento": {
+      "$date": "1983-10-13T00:00:00Z"
+    },
+    "categoria": "GOLD",
+    "estado_civil": "CASADO"
+  },
+  {
+    "_id": 13683941,
+    "dv": "1",
+    "nombre": {
+      "primer": "JAVIERA",
+      "segundo": "ROSA",
+      "ap_paterno": "GALLARDO",
+      "ap_materno": "CARRASCO"
+    },
+    "direccion": "PEDRO DE VALDIVIA 9872",
+    "comuna": "Providencia",
+    "telefonos": {
+      "celular": 86600894
+    },
+    "renta": 1130000,
+    "fecha_nacimiento": {
+      "$date": "1971-08-21T00:00:00Z"
+    },
+    "categoria": "PLATINUM",
+    "estado_civil": "SOLTERA"
+  },
+  {
+    "_id": 19759194,
+    "dv": "3",
+    "nombre": {
+      "primer": "CAROLINA",
+      "ap_paterno": "HERRERA",
+      "ap_materno": "JARA"
+    },
+    "direccion": "ARICA 6539",
+    "comuna": "San Miguel",
+    "telefonos": {
+      "celular": 98794282
+    },
+    "renta": 1240000,
+    "fecha_nacimiento": {
+      "$date": "1999-04-24T00:00:00Z"
+    },
+    "categoria": "PLATINUM",
+    "estado_civil": "SOLTERA"
+  },
+  {
+    "_id": 14994187,
+    "dv": "8",
+    "nombre": {
+      "primer": "HECTOR",
+      "segundo": "PATRICIO",
+      "ap_paterno": "GONZALEZ",
+      "ap_materno": "HERNANDEZ"
+    },
+    "direccion": "GRAN AVENIDA 1047",
+    "comuna": "Maipú",
+    "telefonos": {
+      "celular": 55651579
+    },
+    "renta": 440000,
+    "fecha_nacimiento": {
+      "$date": "1985-09-01T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "VIUDO"
+  },
+  {
+    "_id": 7201945,
+    "dv": "8",
+    "nombre": {
+      "primer": "VERONICA",
+      "segundo": "PAULA",
+      "ap_paterno": "RIQUELME",
+      "ap_materno": "MUÑOZ"
+    },
+    "direccion": "AV. PAJARITOS 5064",
+    "comuna": "Estación Central",
+    "telefonos": {
+      "celular": 76459481
+    },
+    "renta": 610000,
+    "fecha_nacimiento": {
+      "$date": "1988-01-10T00:00:00Z"
+    },
+    "categoria": "PLATA",
+    "estado_civil": "DIVORCIADA"
+  },
+  {
+    "_id": 19285010,
+    "dv": "K",
+    "nombre": {
+      "primer": "TOMAS",
+      "segundo": "CRISTIAN",
+      "ap_paterno": "PIZARRO",
+      "ap_materno": "SOTO"
+    },
+    "direccion": "TOBALABA 1305",
+    "comuna": "Quilicura",
+    "telefonos": {
+      "celular": 67848001
+    },
+    "renta": 690000,
+    "fecha_nacimiento": {
+      "$date": "1977-02-28T00:00:00Z"
+    },
+    "categoria": "PLATA",
+    "estado_civil": "VIUDO"
+  },
+  {
+    "_id": 10005464,
+    "dv": "7",
+    "nombre": {
+      "primer": "RODRIGO",
+      "segundo": "JUAN",
+      "ap_paterno": "CAMPOS",
+      "ap_materno": "HERNANDEZ"
+    },
+    "direccion": "GRAN AVENIDA 3415",
+    "comuna": "Las Condes",
+    "telefonos": {
+      "celular": 98720862,
+      "fijo": 22653026
+    },
+    "renta": 700000,
+    "fecha_nacimiento": {
+      "$date": "1987-05-24T00:00:00Z"
+    },
+    "categoria": "GOLD",
+    "estado_civil": "DIVORCIADO"
+  },
+  {
+    "_id": 7248982,
+    "dv": "9",
+    "nombre": {
+      "primer": "CLAUDIA",
+      "ap_paterno": "CARRASCO",
+      "ap_materno": "GUTIERREZ"
+    },
+    "direccion": "AV. VICUÑA MACKENNA 4225",
+    "comuna": "Ñuñoa",
+    "telefonos": {
+      "celular": 56587514
+    },
+    "renta": 540000,
+    "fecha_nacimiento": {
+      "$date": "1991-10-24T00:00:00Z"
+    },
+    "categoria": "PLATA",
+    "estado_civil": "VIUDA"
+  },
+  {
+    "_id": 17984386,
+    "dv": "2",
+    "nombre": {
+      "primer": "ISIDORA",
+      "ap_paterno": "FLORES",
+      "ap_materno": "CONTRERAS"
+    },
+    "direccion": "AV. OSSA 7413",
+    "comuna": "Ñuñoa",
+    "telefonos": {
+      "celular": 64480159,
+      "fijo": 26663201
+    },
+    "renta": 730000,
+    "fecha_nacimiento": {
+      "$date": "1989-05-15T00:00:00Z"
+    },
+    "categoria": "GOLD",
+    "estado_civil": "SOLTERA"
+  },
+  {
+    "_id": 13786844,
+    "dv": "K",
+    "nombre": {
+      "primer": "FELIPE",
+      "ap_paterno": "DIAZ",
+      "ap_materno": "ALVAREZ"
+    },
+    "direccion": "AV. OSSA 5074",
+    "comuna": "Maipú",
+    "telefonos": {
+      "celular": 84726592,
+      "fijo": 28948222
+    },
+    "renta": 1490000,
+    "fecha_nacimiento": {
+      "$date": "1981-03-25T00:00:00Z"
+    },
+    "categoria": "PLATINUM",
+    "estado_civil": "SOLTERO"
+  },
+  {
+    "_id": 13301067,
+    "dv": "K",
+    "nombre": {
+      "primer": "ELENA",
+      "ap_paterno": "FLORES",
+      "ap_materno": "PARRA"
+    },
+    "direccion": "TOBALABA 2996",
+    "comuna": "La Florida",
+    "telefonos": {
+      "celular": 79980832,
+      "fijo": 25103198
+    },
+    "renta": 460000,
+    "fecha_nacimiento": {
+      "$date": "1961-09-20T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "VIUDA"
+  },
+  {
+    "_id": 10881497,
+    "dv": "7",
+    "nombre": {
+      "primer": "SEBASTIAN",
+      "segundo": "DIEGO",
+      "ap_paterno": "JARA",
+      "ap_materno": "HERRERA"
+    },
+    "direccion": "IRARRAZAVAL 932",
+    "comuna": "Recoleta",
+    "telefonos": {
+      "celular": 79946039
+    },
+    "renta": 1100000,
+    "fecha_nacimiento": {
+      "$date": "1970-02-06T00:00:00Z"
+    },
+    "categoria": "GOLD",
+    "estado_civil": "CASADO"
+  },
+  {
+    "_id": 19712163,
+    "dv": "7",
+    "nombre": {
+      "primer": "MAURICIO",
+      "segundo": "MANUEL",
+      "ap_paterno": "FLORES",
+      "ap_materno": "OLIVARES"
+    },
+    "direccion": "GRECIA 7880",
+    "comuna": "Las Condes",
+    "telefonos": {
+      "celular": 64613392
+    },
+    "renta": 700000,
+    "fecha_nacimiento": {
+      "$date": "1961-09-07T00:00:00Z"
+    },
+    "categoria": "PLATA",
+    "estado_civil": "VIUDO"
+  },
+  {
+    "_id": 9572511,
+    "dv": "2",
+    "nombre": {
+      "primer": "RODRIGO",
+      "segundo": "HECTOR",
+      "ap_paterno": "LOPEZ",
+      "ap_materno": "NAVARRO"
+    },
+    "direccion": "TOBALABA 5675",
+    "comuna": "Recoleta",
+    "telefonos": {
+      "celular": 98341178,
+      "fijo": 23154040
+    },
+    "renta": 360000,
+    "fecha_nacimiento": {
+      "$date": "1982-10-08T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "CASADO"
+  },
+  {
+    "_id": 20463689,
+    "dv": "3",
+    "nombre": {
+      "primer": "VICENTE",
+      "ap_paterno": "FIGUEROA",
+      "ap_materno": "REYES"
+    },
+    "direccion": "PEDRO DE VALDIVIA 8249",
+    "comuna": "Ñuñoa",
+    "telefonos": {
+      "celular": 52651078
+    },
+    "renta": 510000,
+    "fecha_nacimiento": {
+      "$date": "1993-11-14T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "SOLTERO"
+  },
+  {
+    "_id": 19637840,
+    "dv": "5",
+    "nombre": {
+      "primer": "CAMILA",
+      "ap_paterno": "RAMIREZ",
+      "ap_materno": "GONZALEZ"
+    },
+    "direccion": "ARICA 3712",
+    "comuna": "La Reina",
+    "telefonos": {
+      "celular": 57347790
+    },
+    "renta": 390000,
+    "fecha_nacimiento": {
+      "$date": "1976-03-25T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "SOLTERA"
+  },
+  {
+    "_id": 11606964,
+    "dv": "4",
+    "nombre": {
+      "primer": "CAROLINA",
+      "ap_paterno": "SANCHEZ",
+      "ap_materno": "TORRES"
+    },
+    "direccion": "LAS PARCELAS 4693",
+    "comuna": "San Miguel",
+    "telefonos": {
+      "celular": 96324941
+    },
+    "renta": 920000,
+    "fecha_nacimiento": {
+      "$date": "1981-10-19T00:00:00Z"
+    },
+    "categoria": "GOLD",
+    "estado_civil": "SOLTERA"
+  },
+  {
+    "_id": 16813649,
+    "dv": "8",
+    "nombre": {
+      "primer": "PATRICIA",
+      "segundo": "CAMILA",
+      "ap_paterno": "RODRIGUEZ",
+      "ap_materno": "VALENZUELA"
+    },
+    "direccion": "GRAN AVENIDA 531",
+    "comuna": "Macul",
+    "telefonos": {
+      "celular": 79713266,
+      "fijo": 25706544
+    },
+    "renta": 680000,
+    "fecha_nacimiento": {
+      "$date": "1986-06-20T00:00:00Z"
+    },
+    "categoria": "PLATA",
+    "estado_civil": "CASADA"
+  },
+  {
+    "_id": 17028546,
+    "dv": "8",
+    "nombre": {
+      "primer": "JAVIERA",
+      "segundo": "CONSTANZA",
+      "ap_paterno": "OLIVARES",
+      "ap_materno": "RODRIGUEZ"
+    },
+    "direccion": "AV. VICUÑA MACKENNA 6905",
+    "comuna": "Independencia",
+    "telefonos": {
+      "celular": 88738287
+    },
+    "renta": 610000,
+    "fecha_nacimiento": {
+      "$date": "1981-03-11T00:00:00Z"
+    },
+    "categoria": "PLATA",
+    "estado_civil": "VIUDA"
+  },
+  {
+    "_id": 9539769,
+    "dv": "7",
+    "nombre": {
+      "primer": "VALENTINA",
+      "ap_paterno": "LEIVA",
+      "ap_materno": "VERGARA"
+    },
+    "direccion": "ARICA 1064",
+    "comuna": "Maipú",
+    "telefonos": {
+      "celular": 76934591,
+      "fijo": 27603129
+    },
+    "renta": 520000,
+    "fecha_nacimiento": {
+      "$date": "1988-01-17T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "SOLTERA"
+  },
+  {
+    "_id": 9810571,
+    "dv": "9",
+    "nombre": {
+      "primer": "XIMENA",
+      "segundo": "PATRICIA",
+      "ap_paterno": "CONTRERAS",
+      "ap_materno": "LOPEZ"
+    },
+    "direccion": "MANUEL MONTT 5493",
+    "comuna": "Providencia",
+    "telefonos": {
+      "celular": 79299547
+    },
+    "renta": 930000,
+    "fecha_nacimiento": {
+      "$date": "1962-06-27T00:00:00Z"
+    },
+    "categoria": "PLATINUM",
+    "estado_civil": "SOLTERA"
+  },
+  {
+    "_id": 12623504,
+    "dv": "6",
+    "nombre": {
+      "primer": "PAOLA",
+      "ap_paterno": "CAMPOS",
+      "ap_materno": "ROJAS"
+    },
+    "direccion": "ARICA 619",
+    "comuna": "Puente Alto",
+    "telefonos": {
+      "celular": 71287419
+    },
+    "renta": 320000,
+    "fecha_nacimiento": {
+      "$date": "1961-03-11T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "VIUDA"
+  },
+  {
+    "_id": 10536637,
+    "dv": "K",
+    "nombre": {
+      "primer": "PAULA",
+      "segundo": "CLAUDIA",
+      "ap_paterno": "PARRA",
+      "ap_materno": "CAMPOS"
+    },
+    "direccion": "TOBALABA 6278",
+    "comuna": "Peñalolén",
+    "telefonos": {
+      "celular": 75938450
+    },
+    "renta": 980000,
+    "fecha_nacimiento": {
+      "$date": "1992-07-05T00:00:00Z"
+    },
+    "categoria": "PLATINUM",
+    "estado_civil": "DIVORCIADA"
+  },
+  {
+    "_id": 12767586,
+    "dv": "4",
+    "nombre": {
+      "primer": "VERONICA",
+      "segundo": "FRANCISCA",
+      "ap_paterno": "ESPINOZA",
+      "ap_materno": "TORO"
+    },
+    "direccion": "PEDRO DE VALDIVIA 1859",
+    "comuna": "Vitacura",
+    "telefonos": {
+      "celular": 70932756,
+      "fijo": 24452934
+    },
+    "renta": 450000,
+    "fecha_nacimiento": {
+      "$date": "1973-06-21T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "CASADA"
+  },
+  {
+    "_id": 14169192,
+    "dv": "9",
+    "nombre": {
+      "primer": "ISIDORA",
+      "segundo": "SANDRA",
+      "ap_paterno": "FERNANDEZ",
+      "ap_materno": "HERNANDEZ"
+    },
+    "direccion": "AV. PAJARITOS 8603",
+    "comuna": "San Miguel",
+    "telefonos": {
+      "celular": 53863111
+    },
+    "renta": 450000,
+    "fecha_nacimiento": {
+      "$date": "1962-08-21T00:00:00Z"
+    },
+    "categoria": "PLATA",
+    "estado_civil": "CASADA"
+  },
+  {
+    "_id": 8990539,
+    "dv": "7",
+    "nombre": {
+      "primer": "CLAUDIA",
+      "ap_paterno": "NAVARRO",
+      "ap_materno": "RODRIGUEZ"
+    },
+    "direccion": "GRECIA 9348",
+    "comuna": "Vitacura",
+    "telefonos": {
+      "celular": 99306906,
+      "fijo": 29655076
+    },
+    "renta": 680000,
+    "fecha_nacimiento": {
+      "$date": "1965-09-09T00:00:00Z"
+    },
+    "categoria": "PLATA",
+    "estado_civil": "DIVORCIADA"
+  },
+  {
+    "_id": 15148716,
+    "dv": "5",
+    "nombre": {
+      "primer": "PAOLA",
+      "segundo": "CATALINA",
+      "ap_paterno": "CASTRO",
+      "ap_materno": "CARRASCO"
+    },
+    "direccion": "GRAN AVENIDA 141",
+    "comuna": "Vitacura",
+    "telefonos": {
+      "celular": 78672417
+    },
+    "renta": 730000,
+    "fecha_nacimiento": {
+      "$date": "1989-04-08T00:00:00Z"
+    },
+    "categoria": "PLATA",
+    "estado_civil": "VIUDA"
+  },
+  {
+    "_id": 16105823,
+    "dv": "8",
+    "nombre": {
+      "primer": "CLAUDIA",
+      "ap_paterno": "RIQUELME",
+      "ap_materno": "FERNANDEZ"
+    },
+    "direccion": "IRARRAZAVAL 1856",
+    "comuna": "Vitacura",
+    "telefonos": {
+      "celular": 95345765,
+      "fijo": 25553883
+    },
+    "renta": 440000,
+    "fecha_nacimiento": {
+      "$date": "1998-04-15T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "DIVORCIADA"
+  },
+  {
+    "_id": 9747653,
+    "dv": "5",
+    "nombre": {
+      "primer": "MATIAS",
+      "segundo": "RODRIGO",
+      "ap_paterno": "VALENZUELA",
+      "ap_materno": "GALLARDO"
+    },
+    "direccion": "LOS LEONES 7174",
+    "comuna": "Ñuñoa",
+    "telefonos": {
+      "celular": 58598344
+    },
+    "renta": 1440000,
+    "fecha_nacimiento": {
+      "$date": "1985-04-06T00:00:00Z"
+    },
+    "categoria": "PLATINUM",
+    "estado_civil": "VIUDO"
+  },
+  {
+    "_id": 7550850,
+    "dv": "6",
+    "nombre": {
+      "primer": "ANDREA",
+      "segundo": "SANDRA",
+      "ap_paterno": "RIVERA",
+      "ap_materno": "VERGARA"
+    },
+    "direccion": "AV. OSSA 4026",
+    "comuna": "San Miguel",
+    "telefonos": {
+      "celular": 85090417,
+      "fijo": 22831251
+    },
+    "renta": 1320000,
+    "fecha_nacimiento": {
+      "$date": "2002-07-22T00:00:00Z"
+    },
+    "categoria": "PLATINUM",
+    "estado_civil": "DIVORCIADA"
+  },
+  {
+    "_id": 19037462,
+    "dv": "9",
+    "nombre": {
+      "primer": "XIMENA",
+      "segundo": "PAULA",
+      "ap_paterno": "GUTIERREZ",
+      "ap_materno": "DIAZ"
+    },
+    "direccion": "GRAN AVENIDA 774",
+    "comuna": "Recoleta",
+    "telefonos": {
+      "celular": 67773485,
+      "fijo": 24564962
+    },
+    "renta": 360000,
+    "fecha_nacimiento": {
+      "$date": "1969-01-05T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "CASADA"
+  },
+  {
+    "_id": 7719430,
+    "dv": "4",
+    "nombre": {
+      "primer": "CATALINA",
+      "segundo": "VERONICA",
+      "ap_paterno": "SEPULVEDA",
+      "ap_materno": "ESPINOZA"
+    },
+    "direccion": "AV. PAJARITOS 7738",
+    "comuna": "San Miguel",
+    "telefonos": {
+      "celular": 67911107
+    },
+    "renta": 380000,
+    "fecha_nacimiento": {
+      "$date": "1968-04-21T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "DIVORCIADA"
+  },
+  {
+    "_id": 18755731,
+    "dv": "3",
+    "nombre": {
+      "primer": "FELIPE",
+      "ap_paterno": "MIRANDA",
+      "ap_materno": "CASTILLO"
+    },
+    "direccion": "AV. OSSA 6573",
+    "comuna": "La Reina",
+    "telefonos": {
+      "celular": 70165593,
+      "fijo": 26869989
+    },
+    "renta": 400000,
+    "fecha_nacimiento": {
+      "$date": "1972-06-26T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "DIVORCIADO"
+  },
+  {
+    "_id": 9740298,
+    "dv": "1",
+    "nombre": {
+      "primer": "MONICA",
+      "segundo": "PATRICIA",
+      "ap_paterno": "GALLARDO",
+      "ap_materno": "MIRANDA"
+    },
+    "direccion": "SAN PABLO 5057",
+    "comuna": "Santiago",
+    "telefonos": {
+      "celular": 65851233
+    },
+    "renta": 410000,
+    "fecha_nacimiento": {
+      "$date": "1983-03-01T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "VIUDA"
+  },
+  {
+    "_id": 9798079,
+    "dv": "9",
+    "nombre": {
+      "primer": "JORGE",
+      "segundo": "FRANCISCO",
+      "ap_paterno": "RIVERA",
+      "ap_materno": "VERA"
+    },
+    "direccion": "LAS PARCELAS 7709",
+    "comuna": "Puente Alto",
+    "telefonos": {
+      "celular": 69039251,
+      "fijo": 27519447
+    },
+    "renta": 970000,
+    "fecha_nacimiento": {
+      "$date": "1995-12-20T00:00:00Z"
+    },
+    "categoria": "GOLD",
+    "estado_civil": "DIVORCIADO"
+  },
+  {
+    "_id": 11186235,
+    "dv": "4",
+    "nombre": {
+      "primer": "MACARENA",
+      "segundo": "MARIA",
+      "ap_paterno": "NUÑEZ",
+      "ap_materno": "PIZARRO"
+    },
+    "direccion": "AV. VICUÑA MACKENNA 4791",
+    "comuna": "Santiago",
+    "telefonos": {
+      "celular": 94320911,
+      "fijo": 26276947
+    },
+    "renta": 520000,
+    "fecha_nacimiento": {
+      "$date": "1988-04-21T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "CASADA"
+  },
+  {
+    "_id": 20074286,
+    "dv": "9",
+    "nombre": {
+      "primer": "OSCAR",
+      "segundo": "GONZALO",
+      "ap_paterno": "SEPULVEDA",
+      "ap_materno": "ESPINOZA"
+    },
+    "direccion": "AV. VICUÑA MACKENNA 2032",
+    "comuna": "Peñalolén",
+    "telefonos": {
+      "celular": 87288780,
+      "fijo": 28557388
+    },
+    "renta": 1260000,
+    "fecha_nacimiento": {
+      "$date": "1967-07-12T00:00:00Z"
+    },
+    "categoria": "PLATINUM",
+    "estado_civil": "CASADO"
+  },
+  {
+    "_id": 10380198,
+    "dv": "2",
+    "nombre": {
+      "primer": "PAOLA",
+      "ap_paterno": "FLORES",
+      "ap_materno": "OLIVARES"
+    },
+    "direccion": "IRARRAZAVAL 5193",
+    "comuna": "Recoleta",
+    "telefonos": {
+      "celular": 67141968,
+      "fijo": 29316635
+    },
+    "renta": 1020000,
+    "fecha_nacimiento": {
+      "$date": "1992-05-26T00:00:00Z"
+    },
+    "categoria": "GOLD",
+    "estado_civil": "VIUDA"
+  },
+  {
+    "_id": 14423411,
+    "dv": "1",
+    "nombre": {
+      "primer": "GONZALO",
+      "ap_paterno": "CONTRERAS",
+      "ap_materno": "TORRES"
+    },
+    "direccion": "IRARRAZAVAL 6766",
+    "comuna": "Maipú",
+    "telefonos": {
+      "celular": 76383549
+    },
+    "renta": 440000,
+    "fecha_nacimiento": {
+      "$date": "1999-12-05T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "CASADO"
+  },
+  {
+    "_id": 13417378,
+    "dv": "5",
+    "nombre": {
+      "primer": "IGNACIO",
+      "segundo": "PEDRO",
+      "ap_paterno": "FUENTES",
+      "ap_materno": "RIVERA"
+    },
+    "direccion": "GRAN AVENIDA 1722",
+    "comuna": "Puente Alto",
+    "telefonos": {
+      "celular": 95566544,
+      "fijo": 26163825
+    },
+    "renta": 710000,
+    "fecha_nacimiento": {
+      "$date": "1978-11-02T00:00:00Z"
+    },
+    "categoria": "GOLD",
+    "estado_civil": "CASADO"
+  },
+  {
+    "_id": 15211118,
+    "dv": "5",
+    "nombre": {
+      "primer": "JORGE",
+      "ap_paterno": "MOLINA",
+      "ap_materno": "SANCHEZ"
+    },
+    "direccion": "ARICA 6049",
+    "comuna": "Santiago",
+    "telefonos": {
+      "celular": 92547086
+    },
+    "renta": 530000,
+    "fecha_nacimiento": {
+      "$date": "1976-08-17T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "DIVORCIADO"
+  },
+  {
+    "_id": 14208692,
+    "dv": "1",
+    "nombre": {
+      "primer": "TOMAS",
+      "segundo": "MATIAS",
+      "ap_paterno": "RAMIREZ",
+      "ap_materno": "SILVA"
+    },
+    "direccion": "SAN PABLO 9922",
+    "comuna": "Independencia",
+    "telefonos": {
+      "celular": 56815109,
+      "fijo": 25304830
+    },
+    "renta": 590000,
+    "fecha_nacimiento": {
+      "$date": "1990-12-09T00:00:00Z"
+    },
+    "categoria": "PLATA",
+    "estado_civil": "SOLTERO"
+  },
+  {
+    "_id": 17194893,
+    "dv": "2",
+    "nombre": {
+      "primer": "JUAN",
+      "ap_paterno": "BRAVO",
+      "ap_materno": "GONZALEZ"
+    },
+    "direccion": "AV. OSSA 1775",
+    "comuna": "La Reina",
+    "telefonos": {
+      "celular": 58496755,
+      "fijo": 22943374
+    },
+    "renta": 350000,
+    "fecha_nacimiento": {
+      "$date": "1960-12-03T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "CASADO"
+  },
+  {
+    "_id": 18649781,
+    "dv": "3",
+    "nombre": {
+      "primer": "JAVIERA",
+      "segundo": "LORENA",
+      "ap_paterno": "FIGUEROA",
+      "ap_materno": "SEPULVEDA"
+    },
+    "direccion": "IRARRAZAVAL 5671",
+    "comuna": "Puente Alto",
+    "telefonos": {
+      "celular": 87219554
+    },
+    "renta": 940000,
+    "fecha_nacimiento": {
+      "$date": "1976-03-18T00:00:00Z"
+    },
+    "categoria": "GOLD",
+    "estado_civil": "CASADA"
+  },
+  {
+    "_id": 10919204,
+    "dv": "K",
+    "nombre": {
+      "primer": "FRANCISCA",
+      "segundo": "CAMILA",
+      "ap_paterno": "FERNANDEZ",
+      "ap_materno": "SILVA"
+    },
+    "direccion": "TOBALABA 3832",
+    "comuna": "La Florida",
+    "telefonos": {
+      "celular": 77323357,
+      "fijo": 29022122
+    },
+    "renta": 560000,
+    "fecha_nacimiento": {
+      "$date": "1982-12-18T00:00:00Z"
+    },
+    "categoria": "PLATA",
+    "estado_civil": "VIUDA"
+  },
+  {
+    "_id": 18167980,
+    "dv": "8",
+    "nombre": {
+      "primer": "JAVIERA",
+      "segundo": "LORENA",
+      "ap_paterno": "MORALES",
+      "ap_materno": "NAVARRO"
+    },
+    "direccion": "GRECIA 6655",
+    "comuna": "La Reina",
+    "telefonos": {
+      "celular": 53385411,
+      "fijo": 22689096
+    },
+    "renta": 690000,
+    "fecha_nacimiento": {
+      "$date": "1963-11-09T00:00:00Z"
+    },
+    "categoria": "GOLD",
+    "estado_civil": "SOLTERA"
+  },
+  {
+    "_id": 6171631,
+    "dv": "9",
+    "nombre": {
+      "primer": "PATRICIA",
+      "segundo": "MACARENA",
+      "ap_paterno": "REYES",
+      "ap_materno": "PEREZ"
+    },
+    "direccion": "SAN PABLO 6440",
+    "comuna": "Puente Alto",
+    "telefonos": {
+      "celular": 58767337,
+      "fijo": 27350025
+    },
+    "renta": 490000,
+    "fecha_nacimiento": {
+      "$date": "1995-01-10T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "SOLTERA"
+  },
+  {
+    "_id": 14946815,
+    "dv": "3",
+    "nombre": {
+      "primer": "ISIDORA",
+      "ap_paterno": "PIZARRO",
+      "ap_materno": "NAVARRO"
+    },
+    "direccion": "IRARRAZAVAL 7825",
+    "comuna": "La Reina",
+    "telefonos": {
+      "celular": 65806107,
+      "fijo": 23938193
+    },
+    "renta": 790000,
+    "fecha_nacimiento": {
+      "$date": "1975-09-04T00:00:00Z"
+    },
+    "categoria": "GOLD",
+    "estado_civil": "VIUDA"
+  },
+  {
+    "_id": 13106103,
+    "dv": "K",
+    "nombre": {
+      "primer": "ANDREA",
+      "segundo": "XIMENA",
+      "ap_paterno": "NAVARRO",
+      "ap_materno": "VERA"
+    },
+    "direccion": "TOBALABA 2873",
+    "comuna": "Independencia",
+    "telefonos": {
+      "celular": 70787864,
+      "fijo": 27047641
+    },
+    "renta": 480000,
+    "fecha_nacimiento": {
+      "$date": "1969-10-11T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "DIVORCIADA"
+  },
+  {
+    "_id": 18703572,
+    "dv": "4",
+    "nombre": {
+      "primer": "MARIA",
+      "segundo": "LORENA",
+      "ap_paterno": "CORTES",
+      "ap_materno": "HERNANDEZ"
+    },
+    "direccion": "AV. PAJARITOS 1811",
+    "comuna": "Macul",
+    "telefonos": {
+      "celular": 98510381,
+      "fijo": 27437214
+    },
+    "renta": 360000,
+    "fecha_nacimiento": {
+      "$date": "1962-01-17T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "VIUDA"
+  },
+  {
+    "_id": 17053393,
+    "dv": "3",
+    "nombre": {
+      "primer": "LUIS",
+      "segundo": "PATRICIO",
+      "ap_paterno": "CAMPOS",
+      "ap_materno": "VERA"
+    },
+    "direccion": "AV. VICUÑA MACKENNA 7817",
+    "comuna": "Peñalolén",
+    "telefonos": {
+      "celular": 89624603,
+      "fijo": 26177127
+    },
+    "renta": 520000,
+    "fecha_nacimiento": {
+      "$date": "2002-07-04T00:00:00Z"
+    },
+    "categoria": "PLATA",
+    "estado_civil": "SOLTERO"
+  },
+  {
+    "_id": 19515058,
+    "dv": "3",
+    "nombre": {
+      "primer": "CAROLINA",
+      "ap_paterno": "GONZALEZ",
+      "ap_materno": "CASTRO"
+    },
+    "direccion": "MANUEL MONTT 7771",
+    "comuna": "Providencia",
+    "telefonos": {
+      "celular": 97243521
+    },
+    "renta": 1580000,
+    "fecha_nacimiento": {
+      "$date": "1993-08-09T00:00:00Z"
+    },
+    "categoria": "PLATINUM",
+    "estado_civil": "VIUDA"
+  },
+  {
+    "_id": 10375369,
+    "dv": "4",
+    "nombre": {
+      "primer": "CLAUDIA",
+      "ap_paterno": "CONTRERAS",
+      "ap_materno": "MORALES"
+    },
+    "direccion": "PEDRO DE VALDIVIA 3544",
+    "comuna": "Recoleta",
+    "telefonos": {
+      "celular": 64014077,
+      "fijo": 26237459
+    },
+    "renta": 350000,
+    "fecha_nacimiento": {
+      "$date": "1986-11-05T00:00:00Z"
+    },
+    "categoria": "BRONCE",
+    "estado_civil": "VIUDA"
+  }
+]

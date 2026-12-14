@@ -1,6 +1,6 @@
 -- =====================================================================
 -- TRUCK RENTAL · Esquema relacional (Oracle) · 17 tablas del negocio
--- + 3 tablas de resultados que llenan los procedimientos PL/SQL
+-- + 4 tablas de resultados y control que llenan los objetos PL/SQL
 -- Se ejecuta automáticamente la primera vez que se crea el contenedor.
 -- =====================================================================
 CONNECT truck/truck123@//localhost:1521/FREEPDB1
@@ -175,4 +175,17 @@ CREATE TABLE auditoria_tarifa (
     valor_nuevo     NUMBER(8),
     usuario_bd      VARCHAR2(30),
     fecha_cambio    DATE
+);
+
+-- Bitacora: la llenan el procedimiento privado pr_registrar_log (tipo PROCEDIMIENTO)
+-- y el trigger de sentencia trg_control_camion (tipo SENTENCIA)
+CREATE TABLE log_proceso (
+    id_log      NUMBER GENERATED ALWAYS AS IDENTITY CONSTRAINT pk_log_proceso PRIMARY KEY,
+    proceso     VARCHAR2(40)  NOT NULL,
+    tipo        VARCHAR2(15)  NOT NULL,
+    estado      VARCHAR2(10)  NOT NULL,
+    filas       NUMBER(6),
+    mensaje     VARCHAR2(400),
+    usuario_bd  VARCHAR2(30),
+    fecha       DATE
 );

@@ -1,0 +1,67 @@
+[
+  {
+    "_id": "comisiones",
+    "tramos": [
+      {
+        "id_tramo": 1,
+        "monto_inferior": 1,
+        "monto_superior": 200000,
+        "valor_comision": 10000
+      },
+      {
+        "id_tramo": 2,
+        "monto_inferior": 200001,
+        "monto_superior": 400000,
+        "valor_comision": 20000
+      },
+      {
+        "id_tramo": 3,
+        "monto_inferior": 400001,
+        "monto_superior": 600000,
+        "valor_comision": 30000
+      },
+      {
+        "id_tramo": 4,
+        "monto_inferior": 600001,
+        "monto_superior": 800000,
+        "valor_comision": 40000
+      },
+      {
+        "id_tramo": 5,
+        "monto_inferior": 800001,
+        "monto_superior": 99999999,
+        "valor_comision": 50000
+      }
+    ]
+  },
+  {
+    "_id": "multas",
+    "tramos": [
+      {
+        "dia_ini_atraso": 1,
+        "dia_fin_atraso": 5,
+        "monto": 30000
+      },
+      {
+        "dia_ini_atraso": 6,
+        "dia_fin_atraso": 10,
+        "monto": 40000
+      },
+      {
+        "dia_ini_atraso": 11,
+        "dia_fin_atraso": 15,
+        "monto": 50000
+      },
+      {
+        "dia_ini_atraso": 16,
+        "dia_fin_atraso": 20,
+        "monto": 60000
+      },
+      {
+        "dia_ini_atraso": 21,
+        "dia_fin_atraso": 50,
+        "monto": 100000
+      }
+    ]
+  }
+]
